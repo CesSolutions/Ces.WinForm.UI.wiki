@@ -4,7 +4,7 @@
 رسم خط افقی و عمودی.
 <br/>
 <br/>
-![image](https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/def299c6-4877-4949-8cfa-51fc5d6159b3)
+![CesLine](https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa)
 <br/>
 <br/>
 ویژگی ها:

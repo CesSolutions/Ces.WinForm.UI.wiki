@@ -13,5 +13,5 @@
 <li><b>CesUnderlineType :</b> نوع خط رسم شده زیر متن.</li>
 <li><b>CesUnderlineThickness :</b> ضخامت زیرخط.</li>
 <li><b>CesUnderlineColor :</b> رنگ زیرخط.</li>
-<ul>
+</ul>
 </div>

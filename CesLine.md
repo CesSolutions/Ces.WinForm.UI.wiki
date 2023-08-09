@@ -1,5 +1,5 @@
 <div dir="rtl">
-<h2>توضیح</h2>
+<h1>توضیح</h1>
 رسم خط افقی و عمودی.
 <div align="center">
 <img 
@@ -7,7 +7,7 @@ src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65c
 width="300" 
 height="300">
 </div>
-<h2>ویژگی ها</h2>
+<h1>ویژگی ها</h1>
 <b>cesBackColor :</b> تعیین رنگ پس زمینه کنترل.
 <br/>
 <b>cesLineColor :</b> تعیین رنگ خط.

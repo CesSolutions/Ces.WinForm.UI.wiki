@@ -3,12 +3,9 @@
 رسم خط افقی و عمودی.
 
 <div align="center">
-<img 
-src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa"
-width="300" 
-height="300">
-
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa">
 </div>
+
 <h1>ویژگی ها</h1>
 <ul>
 <li><b>cesBackColor :</b> تعیین رنگ پس زمینه کنترل.</li>

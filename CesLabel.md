@@ -1,6 +1,8 @@
 <div dir="rtl">
 <h1>توضیح</h1>
+<p>
 این کنترل مشابه کنترل Label در ویندوز می باشد ولی امکان آن را دارد که بتوانید متن را بچرخانید و یک خط زیر آن رسم کنید.
+</p>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/96410531-a1e7-4041-bf95-8ce27d7e7c4d">

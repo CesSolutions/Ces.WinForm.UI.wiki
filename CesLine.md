@@ -1,6 +1,8 @@
 <div dir="rtl">
 <h1>توضیح</h1>
+<p>
 رسم خط افقی و عمودی.
+</p>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa">

@@ -3,8 +3,8 @@
 <h1>توضیح</h1>
 جهت نمایش میزان پیشرفت عملیات استفاد همی شود و در دو نوع است که در ToolBox دو کنترل با نام های زیر وجود دارد:
 <ul>
-<li><b>Linear : </b>نمایش نوار پیشرفت بصورت افقی.</li>
-<li><b>Circular : </b>نمایش نوار پیشرفت بصورت دایره ای.</li> 
+<li><b>CesLinearProgressBar : </b>نمایش نوار پیشرفت بصورت افقی.</li>
+<li><b>CesCircularProgressBar : </b>نمایش نوار پیشرفت بصورت دایره ای.</li> 
 </ul>
 
 <div align="center">
@@ -20,5 +20,17 @@
 <li><b>CesBarColor : </b>رنگ قسمتی که به تناسب پیشرفت کار تکمیل می شود.</li>
 <li><b>CesProgressPrecision : </b>تعیین تعداد ارقام اعشار در نمایش درصد پیشرفت کار.</li>
 <li><b>CesShowProgress : </b>اگر مقدار این ویژگی true باشد درصد پیشرفت نمایش داده خواهد شد.</li>
+</ul>
+
+
+<h1>ویژگی های CesLinearProgressBar</h1>
+<ul>
+<li><b>CesProgressLocation : </b>تعیین موقعیت نمایش درصد پیشرفت که می تواند یکی از گزینه های Left, Right و Center باشد.</li>
+</ul>
+
+<h1>ویژگی های CesCircularProgressBar</h1>
+<ul>
+<li><b>CesBarThickness: </b>ضخامت خط دایره ای شکلی که مقدار پیشرفت را نمایش می دهد.</li>
+<li><b>CesBarUnfilledColor : </b>رنگ بخشی از کنترل که هوز نوار پیشرفت وارد آن ناحیه نشده است.</li>
 </ul>
 </div>

@@ -1,6 +1,7 @@
 <div dir="rtl">
 <h1>توضیح</h1>
 <p>
+انتخای تاریخ یک ComboBox می باشد که در زمان باز شدن همان کنترل CesCalendar را نمایش می دهد و تمامی ویژگی های CesCalendar را نیز دارا می باشد.
 </p>
 
 <div align="center">

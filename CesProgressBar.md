@@ -31,6 +31,6 @@
 <h1>ویژگی های CesCircularProgressBar</h1>
 <ul>
 <li><b>CesBarThickness: </b>ضخامت خط دایره ای شکلی که مقدار پیشرفت را نمایش می دهد.</li>
-<li><b>CesBarUnfilledColor : </b>رنگ بخشی از کنترل که هوز نوار پیشرفت وارد آن ناحیه نشده است.</li>
+<li><b>CesBarUnfilledColor : </b>رنگ بخشی از کنترل که هنوز نوار پیشرفت وارد آن ناحیه نشده است.</li>
 </ul>
 </div>

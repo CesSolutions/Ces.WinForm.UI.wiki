@@ -64,22 +64,22 @@
             InitializeComponent();
         }
 
-        IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> a = 
-                new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
+        IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
+            new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            a.Clear();
+            source.Clear();
 
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\001-file.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\add.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\arrow-back-1-icon.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\Arrow-download-2-icon.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
-            a.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\001-file.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\add.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\arrow-back-1-icon.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\Arrow-download-2-icon.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
 
-            this.cesSimpleComboBox1.CesSource = a;
+            this.cesSimpleComboBox1.CesSource = source;
         }
     }
 ```

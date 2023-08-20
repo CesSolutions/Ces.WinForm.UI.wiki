@@ -9,4 +9,19 @@
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/ebe0de40-83bf-4478-9944-cc3f7ea2565f">
 </div>
 
+<h1>ویژگی ها</h1>
+<ul>
+<li><b>CesItemMargin : </b>تنظیم فاصله آیتم ها</li>
+<li><b>CesItemHeight : </b>ارتفاع آیتم ها</li>
+<li><b>CesImageWidth : </b>عرض تصویر هر آیتم</li>
+<li><b>CesShowIndicator : </b>نمایش نشانگر رنگی در کنار آیتمی که ماوس روی آن قرار گیرد. در این مواقع آیتم Highlight نخواهد شد.</li>
+<li><b>CesShowImage : </b>امکان نمایش تصویر برای هر آیتم</li>
+<li><b>CesAlignToRight : </b>تراز منوی باز شوند از سمت راست کنترل.</li>
+<li><b>CesPopupSize : </b>تعیین اندازه اولیه برای منوی باز شونده.</li>
+<li><b>CesSource : </b>تخصیص یک لیست از نوع CesSimpleComboBox.</li>
+<li><b>CesSelectedItem : </b>آیتم انتخاب شده از نوع CesSimpleComboBox.</li>
+<li><b>CesAdjustPopupToParentWidth : </b>نمایش منوی بازشوند با عرض هم تراز با کنترل. در این مواقع اندازه تعیین شده اعمال نخواهد شد.</li>
+<li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
+</ul>
+
 </div>

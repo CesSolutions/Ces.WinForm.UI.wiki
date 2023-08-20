@@ -86,3 +86,28 @@
 <div dir="rtl">
 <p>در حالت ساده می توان فقط متن را مشخص کرد</p>
 </div>
+```csharp    
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
+            new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            source.Clear();
+
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item1"));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item2"));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item3"));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item4"));
+            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item5"));
+
+            this.cesSimpleComboBox1.CesSource = source;
+        }
+    }
+```

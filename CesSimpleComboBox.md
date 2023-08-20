@@ -84,8 +84,9 @@
     }
 ```
 <div dir="rtl">
-<p>در حالت ساده می توان فقط متن را مشخص کرد</p>
+<p>در حالت ساده می توان فقط متن را مشخص کرد:</p>
 </div>
+
 ```csharp    
     public partial class Form1 : Form
     {

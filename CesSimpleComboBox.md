@@ -24,6 +24,15 @@
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
 </ul>
 
+<h1>کلاس CesComboBoxItem</h1>
+<p>
+هر آیتم از کمبو باکس از نوع CesCombnoBoxItem می باشد که در سازنده این کلاس باید دو پارامتر از نوع CesSimpleComboBoxItem و CesComboBoxOptions تعریف شود.
+<p/>
+<ul>
+<li><b>CesItem : </b>ویژگی است که در پارامتر سازنده کلاس مقدار دهی می شود و از نوع CesSimpleComboBoxItem می باشد.</li>
+<li><b>CesOptions</b>در سازنده کلاس مقدار دهی می شود و از نوع CesComboBoxOptions می باشد.</li>
+</ul>
+
 <h1>کلاس CesSimpleComboBoxItem</h1>
 <p>
 هر یک از آیتم های کمبوباکس از نوع CesSimpleComboBox می باشد که دارای سه ویژگی است:

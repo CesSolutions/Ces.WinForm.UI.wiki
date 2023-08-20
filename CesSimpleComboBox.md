@@ -24,4 +24,13 @@
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
 </ul>
 
+<h1>کلاس CesSimpleComboBoxItem</h1>
+<p>
+هر یک از آیتم های کمبوباکس از نوع CesSimpleComboBox می باشد که دارای سه ویژگی است:
+</p>
+<ul>
+<li><b>Text : </b>متنی که باید نمایش داده شود.</li>
+<li><b>Value : </b>مقدار کلید هر آیتم.</li>
+<li><b>Image : </b>تعیین تصور برای آیتم.</li>
+</ul>
 </div>

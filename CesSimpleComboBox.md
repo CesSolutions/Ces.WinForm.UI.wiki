@@ -30,7 +30,7 @@
 <p/>
 <ul>
 <li><b>CesItem : </b>ویژگی است که در پارامتر سازنده کلاس مقدار دهی می شود و از نوع CesSimpleComboBoxItem می باشد.</li>
-<li><b>CesOptions</b>در سازنده کلاس مقدار دهی می شود و از نوع CesComboBoxOptions می باشد.</li>
+<li><b>CesOptions : </b>در سازنده کلاس مقدار دهی می شود و از نوع CesComboBoxOptions می باشد.</li>
 </ul>
 
 <h1>کلاس CesSimpleComboBoxItem</h1>
@@ -42,4 +42,15 @@
 <li><b>Value : </b>مقدار کلید هر آیتم.</li>
 <li><b>Image : </b>تعیین تصور برای آیتم.</li>
 </ul>
+
+<h1>کلاس CesComboBoxOptions</h1>
+<ul>
+<li><b>ShowIndicator : </b>امکان نمایش نشانگر بجای Highlught کردن آیتم در زمان حرکت ماوس روی هر آیتم.</li>
+<li><b>ShowImage : </b>امکان نمایش تصویر برای هر آیتم.</li>
+<li><b>Margin : </b>تعیین فاصله بین آیتم ها.</li>
+<li><b>ImageWidth : </b>تعیین پهنای تصویر هر آیتم.</li>
+<li><b>ItemHeight : </b>ارتفاع آیتم ها.</li>
+<li><b>ItemWidth : </b>تعیین پهنای آیتم ها.</li>
+</ul>
+
 </div>

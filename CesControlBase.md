@@ -12,13 +12,13 @@
 <h1>ویژگی ها</h1>
 ویژگی های گروه "Ces Focus Options"
 <ul>
-<li><b>CesHasFocus : </b></li>
-<li><b>CesFocusColor : </b></li>
+<li><b>CesHasFocus : </b>اگر مقدار این ویژگی برابر true باشد، کنترل در زمان دریافت فوکوس رنگ پس زمینه را به آنچه که برای این ویژگی تعیین شده تغییر خواهد داد.</li>
+<li><b>CesFocusColor : </b>رنگ پس زمینه کنترل در زمان دریافت فوکوس.</li>
 </ul>
 
 ویژگی های گروه "Ces Border Options"
 <ul>
-<li><b>ChildContainer : </b></li>
+<li><b>ChildContainer : </b>زمانی که یک کنترل از CesControlBase ارث بری می کند تنها یک کنترل می تواند به آن اضافه کند و در صورتی که نیاز باشد کنترل جدید از چندین کنترل تشکیل شود، باید تمامی کنترل های در داخل یک Panel قرار داده شوند و در متد سازنده کنترل جدید باید مقدار این ویژگی برابر Panel و یا تنها کنترل موجود در UserControl باشد.</li>
 <li><b>_initialControlHeight : </b></li>
 <li><b>CesPadding : </b></li>
 <li><b>CesHasNotification : </b></li>

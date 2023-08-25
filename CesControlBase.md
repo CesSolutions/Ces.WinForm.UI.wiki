@@ -16,8 +16,8 @@
 <li><b>CesFocusColor : </b></li>
 </ul>
 
-<ul>
 ویژگی های گروه "Ces Border Options"
+<ul>
 <li><b>ChildContainer : </b></li>
 <li><b>_initialControlHeight : </b></li>
 <li><b>CesPadding : </b></li>
@@ -30,8 +30,8 @@
 <li><b>CesBorderRadius : </b></li>
 </ul>
 
-<ul>
 ویژگی های گروه "Ces Title Options"
+<ul>
 <li><b>_titleTextSize : </b></li>
 <li><b>CesShowIcon : </b></li>
 <li><b>CesIcon : </b></li>

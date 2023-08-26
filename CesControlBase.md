@@ -55,6 +55,8 @@
 </ul>
 
 <h1>Enum ها</h1>
+</div>
+
 ```csharp
     public enum CesTitlePositionEnum
     {
@@ -65,4 +67,11 @@
     }
 ```
 
-</div>
+```csharp
+    public enum CesTitleContentAlignmentEnum
+    {
+        Left,
+        Center,
+        Right,
+    }
+```

@@ -62,8 +62,10 @@
 
 
 <h1>متدها</h1>
+چنانچه با تغییر مقادیر propertyها تغییرات اعمال نشد و یا چیدمان اجزای داخلی کنترل منظم نشدند می توانید از دو متد زیر اقدام به بروزرسانی کنترل نمایید.
 <ul>
-<li><b></b></li>
+<li><b>public void ApplyPropertyValue()</b></li>
+<li><b>public void ArrangeControls()</b></li>
 </ul>
 
 <h1>Enum ها</h1>

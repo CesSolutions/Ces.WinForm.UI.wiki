@@ -51,6 +51,9 @@
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6f8e8b3a-b829-4f00-b776-fde9c6104f41">
 </li>
 <li><b>CesTitleTextAlignment : ترازبندی متن که می تواند یکی از مقادیر CesTitleContentAlignmentEnum باشد.</b></li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/21fb2e11-7d79-4724-9974-a059acf5fad9">
+</li>
 <li><b>CesTitleAutoWidth : اگر مقدار این ویژگی برابر true باشد، عرض ناحیه عنوان بصورت خودکار تنظیم خواهد شد در غیر اینصورت عرض ناحیه عنوان مطابق با مقدار تنظیم شده نمایش داده خواهد شد.</b></li>
 <li><b>CesTitleWidth : تعیین عرض ناحیه عنوان.</b></li>
 <li><b>CesTitleAutoHeight : تعیین ارتفاع ناحیه عنوان بصورت خودکار.</b></li>

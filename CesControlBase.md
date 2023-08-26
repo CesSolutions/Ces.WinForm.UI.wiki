@@ -23,7 +23,10 @@
 <li><b>ChildContainer : </b>زمانی که یک کنترل از CesControlBase ارث بری می کند تنها یک کنترل می تواند به آن اضافه کند و در صورتی که نیاز باشد کنترل جدید از چندین کنترل تشکیل شود، باید تمامی کنترل های در داخل یک Panel قرار داده شوند و در متد سازنده کنترل جدید باید مقدار این ویژگی برابر Panel و یا تنها کنترل موجود در UserControl باشد.</li>
 <li><b>CesPadding : مقدار حاشیه داخلی اجزای کنترل.</b></li>
 <li><b>CesHasNotification : اگر مقدار این ویژگی برابر true باشد، کنترل رنگ حاشیه و عنان را مطابق رنگ تعیین شده برای این منظور تغییر خواهد داد تا زمانی که مقدار این ویژگی برابر false شود.</b></li>
-<li><b>CesNotificationColor : رنگ اعلان برای کنترلی که مقدار ویژگی HasNotification آن برابر true fhan.</b></li>
+<li><b>CesNotificationColor : رنگ اعلان برای کنترلی که مقدار ویژگی HasNotification آن برابر true باشد.</b></li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f3736ab2-762a-4d38-a12b-2d1c0e39eff6">
+</li>
 <li><b>CesAutoHeight : اگر مقدار این ویژگی برابر true باشد، کنترل ارتفاع خود را بصورت خودکار تنظیم خواهد کرد.</b></li>
 <li><b>CesBackColor : رنگ پس زمینه.</b></li>
 <li><b>CesBorderColor : رنگ حاشیه.</b></li>
@@ -35,12 +38,18 @@
 <ul>
 <li><b>CesShowIcon : این امکان وجود دارد که بجای نمایش متن عنوان از آیکن استفاده کرد.</b></li>
 <li><b>CesIcon : انتخاب یک آیکن برای نمایش بجای متن عنوان.</b></li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/502a840f-5d49-4735-864d-bcd8219378e8">
+</li>
 <li><b>CesShowTitle : امکان آن را فراهم خواهد کرد که آای کنترل دارای عنوان باشد یا خیر. برای نمایش عنوان از نوع متن و یا آیکن، مقدار این ویژگی باید true باشد.</b></li>
 <li><b>CesTitleBackground : رنگ پس زمینه ناحیه عنوان.</b></li>
 <li><b>CesTitleFont : فونت عنوان.</b></li>
 <li><b>CesTitleTextColor : رنگ متن عنوان.</b></li>
 <li><b>CesTitleText : متن عنوان.</b></li>
 <li><b>CesTitlePosition : موقعیت عنوان که می تواند یکی از مقادیر CesTitlePositionEnum باشد.</b></li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6f8e8b3a-b829-4f00-b776-fde9c6104f41">
+</li>
 <li><b>CesTitleTextAlignment : ترازبندی متن که می تواند یکی از مقادیر CesTitleContentAlignmentEnum باشد.</b></li>
 <li><b>CesTitleAutoWidth : اگر مقدار این ویژگی برابر true باشد، عرض ناحیه عنوان بصورت خودکار تنظیم خواهد شد در غیر اینصورت عرض ناحیه عنوان مطابق با مقدار تنظیم شده نمایش داده خواهد شد.</b></li>
 <li><b>CesTitleWidth : تعیین عرض ناحیه عنوان.</b></li>

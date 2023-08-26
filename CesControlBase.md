@@ -90,5 +90,5 @@
     }
 ```
 <div dir="rtl">
-<h1>چگونگی استفاده از CesControlBase</h1>
+<h1>استفاده از CesControlBase</h1>
 </div>

@@ -29,4 +29,20 @@
 <li><b>CesBorderRadius : </b>شعاع گوشه های دکمه.</li>
 </ul>
 
+<h1>لیست شمارشی </h1>
 </div>
+
+```csharp
+public enum ColorTemplateEnum
+{
+    None,
+    Black,
+    Dark,
+    Gray,
+    Green,
+    Blue,
+    Red,
+    Orange,
+    Yellow,
+}
+```

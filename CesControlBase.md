@@ -66,6 +66,7 @@
 <ul>
 <li><b>public void ApplyPropertyValue()</b></li>
 <li><b>public void ArrangeControls()</b></li>
+<li><b>public void GenerateBorder(Control control)</b></li>
 </ul>
 
 <h1>Enum ها</h1>
@@ -91,4 +92,16 @@
 ```
 <div dir="rtl">
 <h1>استفاده از CesControlBase</h1>
+چنانچه بخواهید UserControl سفارشی خود رار برپایه CesControlBase ایجاد کنید کافیست که کنترل جدید از CEsControlsBase ارث بری کند و متد سازنده نیز متغیر ChildContainer را مقدار دهی کنید.
+</div>
+
+```csharp
+        public CesDatePicker()
+        {
+            InitializeComponent();
+            ChildContainer = this.pnlChildControl;
+        } 
+```
+<div dir="rtl">
+حتما مقدار دهی ChildContainer باید بعد از متد InitializeComponent باشد. تا به اینجای کار شما کنترل سفارشی خود را برپایه CesControlBase ایجاد کرده اید. در کنترل جدید می تواند Peopertyهای خود را اضافه کنید و ویژگی های جددی به کنترل خود اضافه کنید. همچنین در صورت نیاز به بروزرسانی اجزای CesBaseControl می توانید متد Paint در کنترل جدید را کد نویسی کنید و در انتهای متد GenerateBorder را فراخوانی کنید.
 </div>

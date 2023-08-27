@@ -29,7 +29,7 @@
 <li><b>CesBorderRadius : </b>شعاع گوشه های دکمه.</li>
 </ul>
 
-<h1>لیست شمارشی TemplateProperty</h1>
+<h1>لیست شمارشی ColorTemplateEnum</h1>
 </div>
 
 ```csharp

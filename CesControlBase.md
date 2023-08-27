@@ -96,12 +96,17 @@
 </div>
 
 ```csharp
-        public CesDatePicker()
-        {
-            InitializeComponent();
-            ChildContainer = this.pnlChildControl;
-        } 
+    public CesDatePicker()
+    {
+        InitializeComponent();
+        ChildContainer = this.pnlChildControl;
+    } 
 ```
 <div dir="rtl">
+<p>
 حتما مقدار دهی ChildContainer باید بعد از متد InitializeComponent باشد. تا به اینجای کار شما کنترل سفارشی خود را برپایه CesControlBase ایجاد کرده اید. در کنترل جدید می تواند Peopertyهای خود را اضافه کنید و ویژگی های جددی به کنترل خود اضافه کنید. همچنین در صورت نیاز به بروزرسانی اجزای CesBaseControl می توانید متد Paint در کنترل جدید را کد نویسی کنید و در انتهای متد GenerateBorder را فراخوانی کنید.
+</p>
+<p>
+همانطور که قبلا توضیح داده شد، می توانید از CesBaseControl جهت ایجاد کنترل سفارشی که میل هستید دارای Border و Title باشد استفاده کنید. تنهای به این نکته توجه کنید که یا باید یک Control تکی در UserControl خود قرار دهید و یا اگر به چندین کنترل نیاز دارید باید تمامی آنها را در یک Panel بگذارید و در متد سازنده کنترل جدید این Panel را به عنوان ChildContainer معرفی کنید.
+</p>
 </div>

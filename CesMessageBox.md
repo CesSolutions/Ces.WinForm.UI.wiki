@@ -9,6 +9,69 @@
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/52388704-2a20-4557-ac43-1e79b978f166">
 </div>
 
-<h1>ویژگی ها</h1>
-
+<h1>نمایش پیغام</h1>
+جهت نمایش کادر پیغام می توان براحتی دستور زیر را اجرا کرد:
 </div>
+
+```csharp
+Ces.WinForm.UI.CesMessageBox.CesMessage.Show("Hello World...");
+```
+<div dir="rtl">
+متد Show دارای دو پارامتر است که اولی متن پیغام و دومین پارامتر که اختیاری است، از نوع CesMessageBoxOptions می باشد که پارامترهای آن بدین صورت است:
+<ul>
+<li><b>Title : </b>تعیین عنوان برای کادر پیغام.</li>
+<li><b>Icon : </b>تعیین نوع آیکن برای کادر پیغام که می تواند یکی از مقادیر CesMessageBoxIconEnum باشد.</li>
+<li><b>Buttons : </b>تعیین دکمه های کادر پیغام که می تواند یکی از مقادیر CesMessageBoxButtonsEnum باشد.</li>
+<li><b>TopMost : </b>اگر مقدار این ویژگی برابر true باشد کادر پیغام روی تمام پنجره ها قرار خواهد گرفت.</li>
+<li><b>Size : </b>تعیین اندازه کارد پیغام که می تواند یکی از مقادیر CesMessageBoxSizeEnum باشد.</li>
+</ul>
+</div>
+
+<div dir="rtl">
+<h1>لیست شمارشی CesMessageBoxIconEnum</h1>
+</div>
+
+```csharp
+    public enum CesMessageBoxIconEnum
+    {
+        None,
+        MessageAsterisk,
+        MessageExclamation,
+        MessageHandStop,
+        MessageInformation,
+        MessageQuestion,
+        MessageStop,
+        MessageSuccess,
+        MessageWarning,
+        MessageError,
+    }
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesMessageBoxSizeEnum</h1>
+</div>
+
+```csharp
+    public enum CesMessageBoxSizeEnum
+    {
+        Small, //430 * 160
+        Medium, //640 * 230
+        Large, //890 * 480
+    }
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesMessageBoxButtonsEnum</h1>
+</div>
+
+```csharp
+    public enum CesMessageBoxButtonsEnum
+    {
+        Ok,
+        OkCancel,
+        RetryCancel,
+        YesNo,
+        YesNoCancel,
+        AbortRetryIgnore,
+    }
+```

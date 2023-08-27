@@ -75,3 +75,53 @@ Ces.WinForm.UI.CesMessageBox.CesMessage.Show("Hello World...");
         AbortRetryIgnore,
     }
 ```
+
+<div dir="rtl">
+<h1>کلاس CesMessageBoxOptions</h1>
+پارامتر دوم متد Show از نوع کلاس CesMessageBoxOptions می باشد که بصورت زیر پیاده شده است:
+</div>
+
+```csharp
+    public class CesMessageBoxOptions
+    {
+        public Size _small { get; set; } = new Size(430, 160);
+        public Size _medium { get; set; } = new Size(640, 230);
+        public Size _large { get; set; } = new Size(890, 480);
+
+        public CesMessageBoxOptions()
+        {
+            Title = "Message Box";
+            Icon = CesMessageBoxIconEnum.MessageInformation;
+            Buttons = CesMessageBoxButtonsEnum.Ok;
+            TopMost = true;
+            Size = CesMessageBoxSizeEnum.Small;
+        }
+
+        public string? Title { get; set; }
+        public CesMessageBoxIconEnum Icon { get; set; }
+        public CesMessageBoxButtonsEnum Buttons { get; set; }
+        public bool TopMost { get; set; }
+        public CesMessageBoxSizeEnum Size { get; set; }
+    }
+```
+
+<div dir="rtl">
+<h1>مثال</h1>
+</div>
+
+```csharp
+var opt = new Ces.WinForm.UI.CesMessageBox.CesMessageBoxOptions
+{
+    Title = "Ces Win UI",
+    Icon = Ces.WinForm.UI.CesMessageBox.CesMessageBoxIconEnum.MessageHandStop,
+    Buttons = Ces.WinForm.UI.CesMessageBox.CesMessageBoxButtonsEnum.YesNo,
+    TopMost = false,
+    Size = Ces.WinForm.UI.CesMessageBox.CesMessageBoxSizeEnum.Medium
+};
+
+Ces.WinForm.UI.CesMessageBox.CesMessage.Show("Hello World...!", opt);
+```
+
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/04b97a69-d48e-48c8-83da-41fe1b85f629">
+<div>

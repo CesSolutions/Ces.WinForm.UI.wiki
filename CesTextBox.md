@@ -9,5 +9,17 @@
 <ul>
 <li><b>CesBorderOptions : </b>جهت بررسی ویژگی های این بخش به CesControlsBase رجوع کنید</li>
 <li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به CesControlsBase رجوع کنید</li>
+<li><b>CesInputType : </b>نوع مقدار ورودی توسط کاربر که می تواند یکی از مقادیر شمارشی CesInputTypeEnum باشد</li>
 </ul>
 </div>
+
+```csharp
+    public enum CesInputTypeEnum
+    {
+        Any,
+        Integer,
+        Decimal,
+        EmailAddress,
+        Password
+    }
+```

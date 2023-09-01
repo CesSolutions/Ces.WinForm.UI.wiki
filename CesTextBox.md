@@ -17,9 +17,8 @@
     public enum CesInputTypeEnum
     {
         Any,
-        Integer,
-        Decimal,
+        Number,
+        Password,
         EmailAddress,
-        Password
     }
 ```

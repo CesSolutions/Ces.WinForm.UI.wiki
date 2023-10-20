@@ -90,3 +90,27 @@
         public float RecordValue { get; set; }
     }
 ```
+
+<div dir="rtl">
+<h1>متدها</h1>
+<ul>
+<li><b>CesGetRecordList: </b>این متد یک لیست از تغییرات گیج را بر می گرداند.</li>
+<li><b>CesClearRecordList: </b>این متد لیست داده های ذخیره شده در کنترل را پاک خواهد کرد.</li>
+</ul>
+</div>
+
+<div dir="rtl">
+<h1>مثال</h1>
+<p>
+در نمونه زیر چگونگی تقسیم بندی اعداد و تعیین رنگ برای هر بخش نشان داده شده است:
+</p>
+</div>
+
+```csharp
+cesGauge1.CesGaugeSegments = new List<Ces.WinForm.UI.CesGauge.CesGaugeOptions>()
+{
+    new Ces.WinForm.UI.CesGauge.CesGaugeOptions{Percent = 15,SegmentColor = Color.PaleGreen},
+    new Ces.WinForm.UI.CesGauge.CesGaugeOptions{Percent = 35,SegmentColor = Color.Khaki},
+    new Ces.WinForm.UI.CesGauge.CesGaugeOptions{Percent = 50,SegmentColor = Color.LightBlue},
+};
+```

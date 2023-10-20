@@ -60,3 +60,33 @@
         Right,
     }
 ```
+<div dir="rtl">
+<h1>کلاس CesGaugeOptions</h1>
+<p>
+این کلاس جهت ایجاد یک لیست از دامنه اعداد استفاده خواهد شد و نتیجه باید در CesGaugeSegment ذخیره شود.
+</p>
+</div>
+
+```csharp
+    public class CesGaugeOptions
+    {
+        public Color SegmentColor { get; set; } = Color.Gray;
+        public float Percent { get; set; } = 100;
+        public string? Title { get; set; }
+    }
+```
+
+<div dir="rtl">
+<h1>کلاس CesGaugeRecord</h1>
+<p>
+این کلاس جهت ذخیره تغییرات گیج استفاده خواهد شد و نتیجه در یک لیست private نگهداری خواهد شد و کاربر از طریق متد CesGetRecord می تواند آن را دریافت کند.
+</p>
+</div>
+
+```csharp
+    public class CesGaugeRecord
+    {
+        public DateTime RecordDateTime { get; set; }
+        public float RecordValue { get; set; }
+    }
+```

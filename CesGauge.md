@@ -1,2 +1,49 @@
 <div dir="rtl">
+<h1>توضیح</h1>
+<p>
+گیج مدرج جهت نمایش یک مقدار برحسب درصد و یا مقداری از یک بازه عددی. امان ثبت تغییرات مقدار و همچنین تعیین رنگ برای دامنه مختلف اعداد.
+</p>
+
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e2ce0ee0-18b7-42c4-a5ea-1f766099e442">
+</div>
+
+<h1>ویژگی ها</h1>
+<ul>
+<li><b>CesGaugeRecord: </b>اگر مقدار این متغیر برابر 1 باشد، هر زمان که مقدار گیج تغییر کند، کنترل یک لیست از تغییرات را نگهداری خواهد کرد.</li>
+<li><b>CesGaugeSegments: </b>این متغیر یک لیست از کلاس نوع CesGaugeOption دریافت می کند که به کاربر امکان میدهد تا بتواند دامنه اعداد را رنگ بندی کند.</li>
+<li><b>CesBackgroundColor: </b>رنگ پس زمینه.</li>
+<li><b>CesIndicatorColor: </b>رنگ عقربه.</li>
+<li><b>CesIndicatorOffset: </b>تعیین میزان فاصله نوک عقربه با خطوط درجه بندی گیج.</li>
+<li><b>CesArcThickness: </b>ضخامت دایره پگیج.</li>
+<li><b>CesGaugeArcColor: </b>تعیین رنگ اولیه برای دامنه عددی گیچ. اگر کاربر CesgaugeSegment را مقدار دهی نکرده باشد، بصورت پیش فرض با یک رنگ نمایش داده خواهد شد.</li>
+<li><b>CesShowSegmentSeparator: </b>نمایش خط جدا کننده بین عناصر رنگ بندی شده گیج.</li>
+<li><b>CesSegmentSeparatorColor: </b>تعیین رنگ جدا کننده عناصر گیج.</li>
+<li><b>CesBigDiameter: </b>قطر بخش انتهایی عقربه.</li>
+<li><b>CesSmallDiameter: </b>قطر دایره نوک عقربه.</li>
+<li><b>CesValue: </b>مقدای که باید گیج نمایش بدهد. این مقدار با توجه به مقدار CesRangeMode می تواند برحسب درصد و یا دامنه ای از اعداد باشد.</li>
+<li><b>CesRangeMode: </b>اگر مقدار این ویژگی برابر true باشد، کاربر باید دامنه حداقل و حداکثر برای گیج تعریف کند و دیگر مبنای نمایش درصد نخواهد بود.</li>
+<li><b>CesMinValue: </b>حداقل مقدار در نمایش دامنه اعداد.</li>
+<li><b>CesMaxValue: </b>حداکثر مقدار در نمایش دامنه اعداد.</li>
+<li><b>CesShowIndicatorLine: </b>امکان نمایش خطوط درجه بندی.</li>
+<li><b>CesIndicatorMajorNumber: </b>تعداد تقسیم بندی صفحه گیج با خطوط بزرگ.</li>
+<li><b>CesIndicatorMinorNumber: </b>تعداد تقسیم بندی بین هر تقسیم بندی بزرگ.</li>
+<li><b>CesIndicatorLineOffset: </b>تعیین میزان فاصله خطوط درجه بندی از دایره بیرونی گیج.</li>
+<li><b>CesIndicatorLineColor: </b>رنگ برای خطوط درجه بندی.</li>
+<li><b>CesShowIndicatorLineValue: </b>نمایش مقدار در کنار خطوط درجه بندی بزرگ.</li>
+<li><b>CesIndicatorLineValueColor: </b>رنگ خطوط درجه بندی گیج.</li>
+<li><b>CesIndicatorLineValueFont: </b>فونت جهت نمایش مقدار درجه بندی.</li>
+<li><b>CesValueFont: </b>فونت جهت نمایش مقدار.</li>
+<li><b>CesValueColor: </b>رنگ جهت نمایش مقدار زیر عقربه.</li>
+<li><b>CesShowValue: </b>نمایش مقدار جاری در زیر عقربه.</li>
+<li><b>CesValuePrefix: </b>تعیین پیشوند جهت نمایش به هماره مقدار جاری.</li>
+<li><b>CesValueSuffix: </b>تعیین پسوند جهت نمایش به هماره مقدار جاری.</li>
+<li><b>CesTitle: </b>متن عنوان.</li>
+<li><b>CesShowTitle: </b>نمایش عنوان.</li>
+<li><b>CesTitleFont: </b>فونت عنوان.</li>
+<li><b>CesTitleColor: </b>رنگ عنوان.</li>
+<li><b>CesImage: </b>انتخاب تصویر جهت نمایش در صفحه گیج.</li>
+<li><b>CesShowImage: </b>نمایش تصویر در گیج.</li>
+<li><b>CesImageLocation: </b>موقعیت تصویر در گیج که می تاند یکی از مقادیر CesGaugeImageLocationEnum باشد.</li>
+</ul>
 </dv>

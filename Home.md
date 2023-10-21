@@ -9,14 +9,14 @@
 با توجه به اینکه این پروژه تحت Dot Net Core 6 انجام شده است و در حال حاضر امکان افزودن کنترل ها به ToolBox در ویژوال استودیو وجود ندارد، کافیست این پروژه را به Solution اضافه کنید و بعد از Build کردن Solution کنترل ها به ToolBox اضافه شده و می توانید از آن ها استفاده کنید.
 </P>
 
-<h1>CesButton</h1>
+<h1>
+<a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesButton">CesButton</a>
+</h1>
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/7b346df1-9c99-4797-8cd7-d63c0cf700d0">
 </div>
 
-<h1>CesCalendar
-<a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesButton">CesCalendar</a>
-</h1>
+<h1>CesCalendar</h1>
 <div align="center" >
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6dfe5039-7852-4a12-8a8b-5518f02fae0d">
 </div>

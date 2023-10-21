@@ -8,4 +8,65 @@
 <P>
 با توجه به اینکه این پروژه تحت Dot Net Core 6 انجام شده است و در حال حاضر امکان افزودن کنترل ها به ToolBox در ویژوال استودیو وجود ندارد، کافیست این پروژه را به Solution اضافه کنید و بعد از Build کردن Solution کنترل ها به ToolBox اضافه شده و می توانید از آن ها استفاده کنید.
 </P>
+
+<h1>CesButton</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/7b346df1-9c99-4797-8cd7-d63c0cf700d0">
+</div>
+
+<h1>CesCalendar</h1>
+<div align="center" >
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6dfe5039-7852-4a12-8a8b-5518f02fae0d">
+</div>
+
+<h1>CesDatePicker</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/30957af4-ca18-417a-91a4-236808a1f153">
+</div>
+
+<h1>CesGauge</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e2ce0ee0-18b7-42c4-a5ea-1f766099e442">
+</div>
+
+<h1>CesGroupBox</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/5b09ba51-917e-458d-943a-461e35b39b1e">
+</div>
+
+<h1>CesLabel</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/96410531-a1e7-4041-bf95-8ce27d7e7c4d">
+</div>
+
+<h1>CesLine</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa">
+</div>
+
+<h1>CesMessageBox</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/52388704-2a20-4557-ac43-1e79b978f166">
+</div>
+
+<h1>CesProgressBar</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/fd89f5e9-92f1-474a-87f4-497966d34bb8">
+</div>
+
+<h1>CesRoundedButton</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/75c76fc1-c70a-4652-8780-f6999eb417c4">
+</div>
+
+<h1>CesSimpleComboBox</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/ebe0de40-83bf-4478-9944-cc3f7ea2565f">
+</div>
+
+<h1>CesTextBox</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/d72ce734-709d-42dc-aa4b-38428234c84f">
+</div>
+
 </div>

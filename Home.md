@@ -10,6 +10,13 @@
 </P>
 
 <h1>
+<a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a>
+</h1>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/c4f5ac05-937b-4a49-aecf-9bf090f7d1b1">
+</div>
+
+<h1>
 <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesButton">CesButton</a>
 </h1>
 <div align="center">

@@ -62,7 +62,7 @@
 <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesLine">CesLine</a>
 </h1>
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/798cc336-65cb-41e5-979f-4981a075a1fa">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/9fff5a54-0c1e-46f1-94c4-cb7466865ab6">
 </div>
 
 <h1>

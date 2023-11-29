@@ -50,6 +50,8 @@
 <li><b>CesShowImage: </b>نمایش تصویر در گیج.</li>
 <li><b>CesImageLocation: </b>موقعیت تصویر در گیج که می تاند یکی از مقادیر CesGaugeImageLocationEnum باشد.</li>
 </ul>
+</div>
+
 
 <div dir="rtl">
 <h1>لیست شمارشی CesGaugeIndicatorTypeEnum</h1>
@@ -63,7 +65,7 @@
         Type3,
     }
 ```
-
+<div dir="rtl">
 <h1>لیست شمارشی CesGaugeImageLocationEnum</h1>
 </div>
 

@@ -40,3 +40,10 @@
 <h1>رویداد OptionClick</h1>
 با استفاده از این رویداد کاربر می تواند برای رخداد کلیک مربوط به دکمه Option کدهای مورد نظر خود را بنویسد.
 </div>
+
+```csharp
+    private void Form1_OptionClick(object sender, EventArgs e)
+    {
+        MessageBox.Show("کلیک شد");
+    }
+```

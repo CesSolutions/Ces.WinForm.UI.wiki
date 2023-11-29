@@ -54,6 +54,7 @@
 <div dir="rtl">
 <h1>لیست شمارشی CesGaugeIndicatorTypeEnum</h1>
 </div>
+
 ```csharp
     public enum CesGaugeIndicatorTypeEnum
     {

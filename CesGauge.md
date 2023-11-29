@@ -1,7 +1,7 @@
 <div dir="rtl">
 <h1>توضیح</h1>
 <p>
-گیج مدرج جهت نمایش یک مقدار برحسب درصد و یا مقداری از یک بازه عددی. امان ثبت تغییرات مقدار و همچنین تعیین رنگ برای دامنه مختلف اعداد.
+گیج مدرج جهت نمایش یک مقدار برحسب درصد و یا مقداری از یک بازه عددی. امان ثبت تغییرات مقدار و همچنین تعیین رنگ برای دامنه مختلف اعداد. یکی از ویژگی های جالب این کنترل ثبت سوابق تغییرات می باشد که در انتها می توانید لیست آن را از کنترل دریافت نمایید و یا آن را پاک کنید.
 </p>
 
 <div align="center">
@@ -10,9 +10,13 @@
 
 <h1>ویژگی ها</h1>
 <ul>
-<li><b>CesGaugeRecord: </b>اگر مقدار این متغیر برابر 1 باشد، هر زمان که مقدار گیج تغییر کند، کنترل یک لیست از تغییرات را نگهداری خواهد کرد.</li>
+<li><b>CesGaugeRecord: </b>اگر مقدار این متغیر برابر true باشد، هر زمان که مقدار گیج تغییر کند، کنترل یک لیست از تغییرات را نگهداری خواهد کرد.</li>
 <li><b>CesGaugeSegments: </b>این متغیر یک لیست از کلاس نوع CesGaugeOption دریافت می کند که به کاربر امکان میدهد تا بتواند دامنه اعداد را رنگ بندی کند.</li>
 <li><b>CesBackgroundColor: </b>رنگ پس زمینه.</li>
+<li><b>CesIndicatorType: </b>تعیین نوع عقربه که باید یکی از انواع لیست شمارشی CesGaugeIndicatorTypeEnum باشد.</li>
+<li>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/c81fc4da-3355-4ec6-97f7-ecb1be1181aa">
+</li>
 <li><b>CesIndicatorColor: </b>رنگ عقربه.</li>
 <li><b>CesIndicatorOffset: </b>تعیین میزان فاصله نوک عقربه با خطوط درجه بندی گیج.</li>
 <li><b>CesArcThickness: </b>ضخامت دایره پگیج.</li>
@@ -47,6 +51,17 @@
 <li><b>CesImageLocation: </b>موقعیت تصویر در گیج که می تاند یکی از مقادیر CesGaugeImageLocationEnum باشد.</li>
 </ul>
 
+<div dir="rtl">
+<h1>لیست شمارشی CesGaugeIndicatorTypeEnum</h1>
+</div>
+```csharp
+    public enum CesGaugeIndicatorTypeEnum
+    {
+        Type1,
+        Type2,
+        Type3,
+    }
+```
 
 <h1>لیست شمارشی CesGaugeImageLocationEnum</h1>
 </div>

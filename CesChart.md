@@ -74,3 +74,114 @@
 <h1>متد GenerateChart</h1>
 پس از تعیین پارامترهای چارت باید متد GenerateChart را به منظور بروز رسانی کنترل چارت صدا بزنیم.
 </div>
+
+<div dir="rtl">
+<h1>مثال</h1>
+ابتدا Serie های مورد نظر را تعریف میکنیم. در مثال زیر یک Serie از نوع Column و دو تا از نوع Area تعریف کردیه ایم:
+</div>
+
+```csharp
+// Chart Series
+
+var serieA = new Ces.WinForm.UI.CesChart.CesChartSerie
+{
+    Type = Ces.WinForm.UI.CesChart.CesChartTypeEnum.Column,
+    Name = "Serie A",
+    SeriColor = Color.Red
+};
+
+var serieB = new Ces.WinForm.UI.CesChart.CesChartSerie
+{
+    Type = Ces.WinForm.UI.CesChart.CesChartTypeEnum.Area,
+    Name = "Serie B",
+    SeriColor = Color.Orange,
+    AreaColor = Color.FromArgb(50, Color.Orange)
+};
+
+var serieC = new Ces.WinForm.UI.CesChart.CesChartSerie
+{
+    Type = Ces.WinForm.UI.CesChart.CesChartTypeEnum.Area,
+    Name = "Serie C",
+    SeriColor = Color.Blue,
+    AreaColor = Color.FromArgb(50, Color.Blue)
+};
+```
+
+<div dir="rtl">
+<h1>ادامه مثال</h1>
+پس از آنکه Serieها مشخص شدند باید ChartData را تعریف کنیم.
+</div>
+
+```csharp
+//Chart Data
+
+var chartDataB1 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieB,
+    Category = "Category 3",
+    Value = 10
+};
+var chartDataB2 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieB,
+    Category = "Category 1",
+    Value = 25
+};
+var chartDataB3 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieB,
+    Category = "Category 5",
+    Value = 60
+};
+
+
+var chartDataC1 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieC,
+    Category = "Category 1",
+    Value = 75
+};
+var chartDataC2 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieC,
+    Category = "Category 2",
+    Value = 20
+};
+var chartDataC3 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieC,
+    Category = "Category 4",
+    Value = 80
+};
+var chartDataC4 = new Ces.WinForm.UI.CesChart.CesChartData
+{
+    Serie = serieC,
+    Category = "Category 5",
+    Value = 35
+};
+```
+
+<div dir="rtl">
+<h1>ادامه مثال</h1>
+در انتها یک لیست از نوع CesChartData تعریف میکنیم و متغیرهای تعریف شده در مرحله قبلی را به آن اضافه میکنیم و پس از آن لیست نهایی را به پارامتر CesData از کنترل چارت تخصیص می دهیم و جهت بروزرسانی چارت متد GenerateChart را صدا می زنیم.
+</div>
+
+```csharp
+var listOfData = new List<Ces.WinForm.UI.CesChart.CesChartData>();
+
+listOfData.Add(chartDataA1);
+listOfData.Add(chartDataA2);
+listOfData.Add(chartDataA3);
+listOfData.Add(chartDataA4);
+listOfData.Add(chartDataA5);
+listOfData.Add(chartDataB1);
+listOfData.Add(chartDataB2);
+listOfData.Add(chartDataB3);
+listOfData.Add(chartDataC1);
+listOfData.Add(chartDataC2);
+listOfData.Add(chartDataC3);
+listOfData.Add(chartDataC4);
+
+cesChart1.CesData = listOfData;
+cesChart1.GenerateChart();
+```

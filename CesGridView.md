@@ -44,6 +44,9 @@ public class MyData
 IList<MyData> source = new List<MyData>();
 dgv.CesDataSource<MyData>(mainData);
 ```
+<div dir="rtl">
+<h1>آیکن ها</h1>
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/b8e76286-496e-49f5-9ce5-4b545e5e7daa" />
+</div>
 </div>

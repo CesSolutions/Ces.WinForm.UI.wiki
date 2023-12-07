@@ -14,6 +14,19 @@
 <li><b>CesEnableFiltering: </b>این ویژگی امکان فیلتر کردن و مرتب کردن اطلاعات گرد را فراهم خواهد کرد و می تواند یک از گزینه های لیست شمارشی CesGridFilterActionModeEnum باشد.</li>
 </ul>
 
+<h1>لیست شمارشی CesGridFilterActionModeEnum</h1>
+</div>
+
+```csharp
+public enum CesGridFilterActionModeEnum
+{
+    None,
+    RightClick,
+    LeftClick,
+}
+```
+
+<div dir="rtl">
 <h1>متد CesDataSource</h1>
 جهت استفاده از ویژگی فیلترینگ باید اطلاعات لیستی از یک کلاس باشد. در مثال یک نمونه جهت آموزش ارائه شده است.
 </div>

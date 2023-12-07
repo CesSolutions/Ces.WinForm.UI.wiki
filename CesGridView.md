@@ -30,3 +30,17 @@ public enum CesGridFilterActionModeEnum
 <h1>متد CesDataSource</h1>
 جهت استفاده از ویژگی فیلترینگ باید اطلاعات لیستی از یک کلاس باشد. در مثال یک نمونه جهت آموزش ارائه شده است.
 </div>
+
+```csharp
+public class MyData
+{
+    public string Name { get; set; } = string.Empty;
+    public string Description { get; set; } = string.Empty;
+    public int QTY { get; set; }
+    public bool Valid { get; set; }
+    public DateTime Done { get; set; }
+}
+
+IList<MyData> source = new List<MyData>();
+dgv.CesDataSource<MyData>(mainData);
+```

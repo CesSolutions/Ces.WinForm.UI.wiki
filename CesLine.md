@@ -18,5 +18,8 @@
 <li><b>CesLineType :</b> تعیین نوع خط.</li>
 <li><b>CesRoundedTip :</b>ایجاد نیم دایره در ابتدا و انتهای خط.</li>
 <li><b>CesAutoStick:</b>اگر این گزینه فعال باشد خط با توجه به افقی و یا عمودی بودن می تواند در عرض و یا ارتفاع کنترل والد بصورت کامل رسم شود.</li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/a3646905-015c-4d07-afcb-8ba569d47483" />
+</li>
 </ul>
 </div>

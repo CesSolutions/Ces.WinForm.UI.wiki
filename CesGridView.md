@@ -4,9 +4,8 @@
 کنترل گرید از گرید دات نت ارث بری شده و تمام ویژگی های گرید دات نت را دارا می باشد و تنها دو ویژگی به آن اضافه شده که امکان فیلتر کردن داده های موجود در گرید را امکانپذیر خواهد کرد. البته فیلترینگ رویستون هایی ازنوع Button و Combo اعمال نمی شود.
 </p>
 
-
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f4f1e10d-a12f-4d4c-8ea1-16e2d3d6df8b"/>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/8ed99f29-9d47-4045-9a27-081d62791dfb"/>
 </div>
 
 <h1>ویژگی ها</h1>

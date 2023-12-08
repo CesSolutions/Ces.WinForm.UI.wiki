@@ -12,7 +12,13 @@
 <h1>ویژگی ها</h1>
 <ul>
 <li><b>CesEnableFiltering: </b>این ویژگی امکان فیلتر کردن و مرتب کردن اطلاعات گرد را فراهم خواهد کرد و می تواند یک از گزینه های لیست شمارشی CesGridFilterActionModeEnum باشد.</li>
+<li><b>CesSetAppearance: </b>اگر مقدار این ویژگی برابر true باشد، کنترل ظاهر پیش فرض را تغییر خواهد داد.</li>
+<li><b>CesUseDarkHeader: </b>اگر مقدار این ویژگی برابر true باشد، در تنظیم ظاهر کنترل، عنوان ستون و سطر تیره خواهد شد.</li>
+<li align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/11ca9a28-bfe6-4ec8-a077-7ec7cf5b58f1" />
+</li>
 </ul>
+
 
 <h1>لیست شمارشی CesGridFilterActionModeEnum</h1>
 </div>

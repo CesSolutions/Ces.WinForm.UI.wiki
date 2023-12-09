@@ -55,6 +55,6 @@ dgv.CesDataSource<MyData>(mainData);
 اگر گزینه CesEnableFiltering فعال باشد آیکن ها نمایش داده خواهند شد ولی اگر مقدار این ویژگی برابر None باشد هیچ آیکنی نمایشداده نخواهد شد.
 </p>
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/b8e76286-496e-49f5-9ce5-4b545e5e7daa" />
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/8863fb56-5017-4b02-a68c-6c3ae551115f" />
 </div>
 </div>

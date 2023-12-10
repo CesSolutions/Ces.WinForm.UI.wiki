@@ -6,7 +6,7 @@
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/a0d6c0c9-7560-4127-b64e-f172f00ed17c">
-<div>
+</div>
 
 <h1>ویژگی ها</h1>
 <ul>

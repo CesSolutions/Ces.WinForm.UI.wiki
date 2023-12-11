@@ -10,11 +10,41 @@
 
 <h1>ویژگی ها</h1>
 <ul>
-<li><b>CesSize: </b></li>
-<li><b>CesType: </b></li>
-<li><b>CesAllowNullValue: </b></li>
-<li><b>CesCheck: </b></li>
-<li><b>CesText: </b></li>
+<li><b>CesSize: </b>مقدار این ویژگی می تواند یکی از مقادیر لیست شمارشی CesCheckBoxSizeEnum باشد.</li>
+<li><b>CesType: </b>مقدار این متغیر می تواند یکی از مقادیر لیست شمارشی CesCheckBoxTypeEnum باشد.</li>
+<li><b>CesAllowNullValue: </b>اگر مقدار این ویژگی برابر true باشد CesCheckBox می تواند مقدار null را بپذیرد.</li>
+<li><b>CesCheck: </b>مقدار متغیر در این ویژگی ذخیره می شود.</li>
+<li><b>CesText: </b>متن کنترل.</li>
 </ul>
 
 </div>
+
+<div dir="rtl">
+<h1>لیست شمارشی CesCheckBoxSizeEnum</h1>
+</div>
+
+```csharp
+public enum CesCheckBoxSizeEnum
+{
+    Small,
+    Medium,
+    Large,
+}
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesCheckBoxTypeEnum</h1>
+</div>
+
+```csharp
+public enum CesCheckBoxTypeEnum
+{
+    TypeA,
+    TypeB,
+    TypeC,
+    TypeD,
+    TypeE,
+    TypeF,
+    TypeG,
+}
+```

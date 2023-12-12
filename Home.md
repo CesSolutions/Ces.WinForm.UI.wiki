@@ -66,5 +66,3 @@ Fix
 2. Make CesRoundedButton icon & text alignment better with offset from edge.
 3. CesRoundedButton template color modfied. Now user cant set desired color by setting Template poperty value to None.
 4. Make CesRoundedButton image to be removed without exception
-
-***

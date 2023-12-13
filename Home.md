@@ -13,6 +13,46 @@
 
 ***
 
+<h1>Update : 13 Dec 2023</h1>
+
+New
+
+> CesTimePicker
+1. This Control is added at current update.
+
+> CesToggleButton
+1. Add two property to set text color when toggle is true or false.
+
+> CesLine
+1. Add CesAutoStickOffset property.
+
+Fix
+
+> CesLine
+1. AutoStick property now include offset.
+
+> CesControlBase
+1. Modify padding behaviour.
+
+> CesGroupBox
+1. Change padding behaviour and call SetPadding function in CesControlBase.
+
+> CesCalendar
+1. Modify CesCalendarValueChanged event.
+2. Change default padding value.
+
+> CesDatePicker
+1. Better location when date popup open.
+2. Fix bug when selected date is null.
+3. Add cancel button to popup window.
+4. Modify CesDatePickerValueChanged event.
+5. Change default padding value.
+
+> CesToggleButton
+1. Font property modified.
+
+***
+
 <h1>Update : 12 Dec 2023</h1>
 
 Fix

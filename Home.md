@@ -13,6 +13,16 @@
 
 ***
 
+<h1>Update : 15 Dec 2023</h1>
+
+New
+
+> CesMessageBox
+1. Add ButtonCaption property to give user ability to set its own button caption for CesMessageBox.
+2. Add ButtonImage and TextImageRelation property to set image for buttons.
+
+***
+
 <h1>Update : 13 Dec 2023</h1>
 
 New

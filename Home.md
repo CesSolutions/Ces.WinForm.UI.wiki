@@ -12,6 +12,13 @@
 </div>
 
 ***
+<h1>Update : 17 Dec 2023</h1>
+
+New
+
+> CesNumberInput
+
+***
 
 <h1>Update : 15 Dec 2023</h1>
 

@@ -35,3 +35,109 @@
 </ul>
 
 </div>
+
+<div dir="rtl">
+<h1>لیست شمارشی CesNotificationPositionEnum</h1>
+</div>
+
+```csharp
+public class CesNotificationOptions
+{
+    public CesNotificationOptions(CesNotificationOptions? options = null)
+    {
+        Id = Guid.NewGuid();
+
+        if (options is null)
+        {
+            IssueDateTime = DateTime.Now;
+            Duration = 5;
+            Icon = CesNotificationIconEnum.None;
+            Position = CesNotificationPositionEnum.BottomRight;
+            BackColor = Color.BlueViolet;
+            ShowTitleBar = true;
+            ShowExitButton = true;
+            ShowStatusBar = false;
+            ShowIssueDateTime = true;
+            ShowRemained = true;
+            ShowIcon = true;
+            Type = CesNotificationTypeEnum.NotificationBox;
+            ShowStripBottom = true;
+            Opacity = 1;
+        }
+    }
+
+    public System.Guid Id { get; set; }
+    public DateTime IssueDateTime { get; set; }
+    public int Duration { get; set; } // in second
+    public string? Title { get; set; }
+    public string? Message { get; set; }
+    public CesNotificationIconEnum Icon { get; set; }
+    public CesNotificationPositionEnum Position { get; set; }
+    public Color BackColor { get; set; }
+    public bool ShowTitleBar { get; set; }
+    public bool ShowExitButton { get; set; }
+    public bool ShowStatusBar { get; set; }
+    public bool ShowIssueDateTime { get; set; }
+    public bool ShowRemained { get; set; }
+    public bool ShowIcon { get; set; }
+    public Size? Size { get; set; }
+    public CesNotificationTypeEnum Type { get; set; }
+    public bool ShowStripBottom { get; set; }
+    public double Opacity { get; set; }
+    internal Point? BlankLocation { get; set; }
+    internal int Order { get; set; }
+
+    public delegate void CesNotificationOnExitEventHandler();
+    public CesNotificationOnExitDelegate CesNotificationOnExit;
+}
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesNotificationPositionEnum</h1>
+</div>
+
+```csharp
+public enum CesNotificationPositionEnum
+{
+    TopLeft,
+    TopCenter,
+    TopRight,
+    BottomLeft,
+    BottomCenter,
+    BottomRight,
+    ScreenCenter,
+}
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesNotificationIconEnum</h1>
+</div>
+
+```csharp
+public enum CesNotificationIconEnum
+{
+    None,
+    NotificationCheck,
+    NotificationEmail,
+    NotificationInformation,
+    NotificationQuestion,
+    NotificationSecurity,
+    NotificationSettings,
+    NotificationUser,
+    NotificationWarning,
+    NotificationWeb,
+}
+```
+
+<div dir="rtl">
+<h1>لیست شمارشی CesNotificationTypeEnum</h1>
+</div>
+
+```csharp
+public enum CesNotificationTypeEnum
+{
+    NotificationBox,
+    NotificationStrip,
+    NotificationPanel,
+}
+```

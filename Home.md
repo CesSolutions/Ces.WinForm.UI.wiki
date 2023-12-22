@@ -12,6 +12,16 @@
 </div>
 
 ***
+
+<h1>Update : 22 Dec 2023</h1>
+
+New
+
+> CesHorizontalScrollBar
+
+> CesVerticalScrollBar
+
+***
 <h1>Update : 17 Dec 2023</h1>
 
 New

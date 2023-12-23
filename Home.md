@@ -13,6 +13,35 @@
 
 ***
 
+<h1>Update : 24 Dec 2023</h1>
+
+New
+
+> CesListBox
+1. This Control is added at current update.
+
+
+Fix
+
+> CesLine
+1. Change initial size.
+
+> CesScrollBar (Vertical & Horizontal)
+1. Modify border line visibility.
+
+> CesSimpleComboBox
+1. Rename to CesComboBox.
+2. Refactor compeletly and lessen codes.
+
+> CesGridView
+1. Filtering dialog updated to new version of CesComboBox.
+2. Many bugs fixed.
+
+> CesGroupBox
+1. Recursive calling paint event fixed.
+
+***
+
 <h1>Update : 22 Dec 2023</h1>
 
 New

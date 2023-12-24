@@ -34,4 +34,56 @@
 <li><b>CesShowSearchBox : </b>فعال / غیر فعال کردن نوار جستجوی بالای لیست باکس.</li>
 <li><b>CesShowStatusBar : </b>فعال / غیر فعال کردن نوار وضعیت پایین لیست باکس.</li>
 </ul>
+
+<h1>متدها</h1>
+<ul>
+<li><b>CesDataSource : </b>جهت ارسال لیست داده ها باید لیست مورد نظر را به متد CesDataSource ارسال کنید. این متد Generic بوده و باید نوع لیست نیز مشخص شود.</li>
+<li><b>ClearSelection: </b>با صدا زدن این متد تمامی انتخاب های کاربر حذف خواهد شد.</li>
+</ul>
+
+<h1>رویداد CesSelectedItemChanged</h1>
+این رویداد زمانی که کاربر روی هر یک از آیتم های لیست باکس کلیک بکند اجرا خواهد شد.
+
+<h1>کلاس CesListBoxItemProperty</h1>
+در زمان ارسال لیست به کنترل از طریق متد CesDataSource چنانچه کلاسی تعریف نکرده باشید می توانید از این کلاس استفاده کنید و برای یک لیست از داده های string فقط کافیست تا متغیر Text از کلاس مقداردهی شود.
 </div>
+
+```csharp
+public class CesListBoxItemProperty
+{
+    // تعیین مقدار متن جهت نمایش الزامی می باشد
+    public CesListBoxItemProperty(string? text = null, object? value = null, Image? image = null)
+    {
+        this.Value = value;
+        this.Text = text;
+        this.Image = image;
+    }
+
+    public string? Text { get; set; }
+    public object? Value { get; set; }
+    public Image? Image { get; set; }
+}
+```
+
+<div dir="rtl">
+<h1>مثال</h1>
+در مثال زیر نتیجه دستور System.Enum برگشت یک لیست از نوع string است که در نهایت تبدیل به نوع کلاس CesListBoxItemProperty شده است.
+</div>
+
+```csharp
+var comboSource = new List<Ces.WinForm.UI.CesListBox.CesListBoxItemProperty>();
+
+comboSource = System.Enum
+    .GetNames(typeof(CesGridFilterTypeEnum))
+    .OrderBy(x => x)
+    .Select(s => new CesListBox.CesListBoxItemProperty
+    {
+        Value = s,
+        Text = s,
+    })
+    .ToList();
+
+comFilterType.CesValueMember = "Value";
+comFilterType.CesDisplayMember = "Text";
+comFilterType.CesDataSource<Ces.WinForm.UI.CesListBox.CesListBoxItemProperty>(comboSource);
+```

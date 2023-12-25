@@ -13,6 +13,19 @@
 
 ***
 
+<h1>Update : 25 Dec 2023</h1>
+
+New
+
+> CesSlider
+
+Fix
+
+> CesListBox
+1. MultiSelection feature modified.
+
+***
+
 <h1>Update : 24 Dec 2023</h1>
 
 New

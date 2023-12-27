@@ -12,18 +12,20 @@
 </div>
 
 <h1>Properties / ویژگی ها</h1>
+
 <ul dir="ltr">
 <li><b>CesColorTemplate : </b>Choose predefined color for control.</li>
 <li><b>CesBorderThickness : </b>Set border thickness for control.</li>
 <li><b>CesBorderVisible : </b>Set border visibility.</li>
 </ul>
+
 <ul>
 <li><b>CesColorTemplate : </b>تعیین الگوی رنگ دکمه.</li>
 <li><b>CesBorderThickness : </b>ضخامت حاشیه.</li>
 <li><b>CesBorderVisible : </b>امکان نایش و یا عدم نمایش حاشیه.</li>
 </ul>
 
-<h1>ColorTemplateEnum / لیست شمارشی ColorTemplateEnum</h1>
+<h1>ColorTemplateEnum</h1>
 </div>
 
 ```csharp

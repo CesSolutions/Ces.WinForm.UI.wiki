@@ -8,7 +8,7 @@
 </p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/7b346df1-9c99-4797-8cd7-d63c0cf700d0">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/4cb01121-5c86-424c-91e9-48c305c04f2f">
 </div>
 
 <h1>Properties / ویژگی ها</h1>

@@ -1,5 +1,10 @@
 <div dir="rtl">
-<h1>مقدمه</h1>
+<h1>Introduction / مقدمه</h1>
+
+<p dir="ltr">
+This project has been designed to create "Windows Form Application" UI components with "Dot Net Core". These components created based on my need to have custom controls for my applications and developing of this project is my interest. I announce problems in "Issues" section and will be appreciated for any help.
+</P>
+
 <p>
 این پروژه به منظور ایجاد کامپوننت های برنامه های Windows Form می باشد که حسب نیاز خودم بوجود آمده و گسترش آن بیشتر بدلیل علاقه هستش و استفاده از آن با ذکر منبع بلامانع می باشد. مشکلاتی که در حین برنامه با آن برخورد میکنم را در بخش Issues اعلام میکنم و اگر مایل بودید می توانید در رفع مشکل و ارائه نظرات خودتان به پروژه کمک کنید.
 </P>

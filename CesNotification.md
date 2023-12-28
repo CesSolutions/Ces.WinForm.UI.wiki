@@ -12,6 +12,27 @@
 </div>
 
 <h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>Id : </b>User can assign unique Id for each notification and this value must be GUID type.</li>
+<li><b>IssueDateTime : </b>Set date and time of notification.</li>
+<li><b>Duration : </b>Set duration of notification in seconds. After this time notification will close automatically.</li>
+<li><b>Title : </b>Text of title.</li>
+<li><b>Message : </b>Text of notification.</li>
+<li><b>Icon : </b>Value must be selected from "CesNotificationIconEnum".</li>
+<li><b>Position : </b>Value must be selected from "CesNotificationPositionEnum".</li>
+<li><b>BackColor : </b>Set notification background color.</li>
+<li><b>ShowTitleBar : </b>Enable/Disable title bar at the top of notification.</li>
+<li><b>ShowExitButton : </b>Enable/Disable exit button to give access to user to close notification.</li>
+<li><b>ShowStatusBar : </b>Enable/Disable status bar at the bottom of notification.</li>
+<li><b>ShowIssueDateTime : </b>Enable/Disable issue date and time of notification.</li>
+<li><b>ShowRemained : </b>Enable/Disable remained time for auto close feature.</li>
+<li><b>ShowIcon : </b>Enable/Disable icon on the notification area.</li>
+<li><b>Size : </b>User can define new size to show notification (Will be obsolete in next update.)</li>
+<li><b>Type : </b>Value must be selected from "CesNotificationTypeEnum".</li>
+<li><b>ShowStripBottom : </b>If set property value to true, notification strip show at the bottom of screen otherwise, at top of screen.</li>
+<li><b>Opacity : </b>Set notification opacity.</li>
+</ul>
+
 <ul>
 <li><b>Id : </b>می توان برای هر اعلام یک کد منحصر بفرد از نوع GUID تخصیص داد.</li>
 <li><b>IssueDateTime : </b>دریج نمایش زمان صدور اعلان.</li>
@@ -31,27 +52,6 @@
 <li><b>Type : </b>تعیین نوع کادر اعلان که باید یکی از اعضای لیست شمارشی CesNotificationTypeEnum باشد.</li>
 <li><b>ShowStripBottom : </b>اگر نوع اعلان CesNotificationzStrip باشد می توان تعیین کرد که نوار اعلان در پایین مانیتور و یا در بالا نمایش داده شود. اگر مقدار این ویژگی برابر true باشد نوار اعلان در پایین مانیتتور نمایش داده خواهد شد.</li>
 <li><b>Opacity : </b>مقدار این پارامتر باید یبن 0 تا 1 باشد و میزان شفافیت کادر اعلان را مشخص می کند.</li>
-</ul>
-
-<ul>
-<li><b>Id : </b></li>
-<li><b>IssueDateTime : </b></li>
-<li><b>Duration : </b></li>
-<li><b>Title : </b></li>
-<li><b>Message : </b>متن اعلان.</li>
-<li><b>Icon : </b></li>
-<li><b>Position : </b></li>
-<li><b>BackColor : </b></li>
-<li><b>ShowTitleBar : </b></li>
-<li><b>ShowExitButton : </b></li>
-<li><b>ShowStatusBar : </b></li>
-<li><b>ShowIssueDateTime : </b></li>
-<li><b>ShowRemained : </b></li>
-<li><b>ShowIcon : </b></li>
-<li><b>Size : </b></li>
-<li><b>Type : </b></li>
-<li><b>ShowStripBottom : </b></li>
-<li><b>Opacity : </b></li>
 </ul>
 
 </div>

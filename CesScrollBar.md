@@ -1,5 +1,5 @@
 <div dir="rtl">
-<h1>ِDescription / توضیح</h1>
+<h1>Description / توضیح</h1>
 <p dir="ltr">Vertical and horizontal scroll bar which allows you customize colors and have custom events.</p>
 <p>کنترل های اسکرول عمودی و افقی که امکان تغییر رنگ در بخش های مختلف کنترل وجود دارد ضمن آنکه چهار رویداد دارد که بصورت سفارشی پیاده سازی شده است.</p>
 

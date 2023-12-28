@@ -25,8 +25,9 @@
 <li><b>CesBorderVisible : </b>امکان نایش و یا عدم نمایش حاشیه.</li>
 </ul>
 
-<h1>ColorTemplateEnum</h1>
 </div>
+
+<h1>ColorTemplateEnum</h1>
 
 ```csharp
 public enum ColorTemplateEnum

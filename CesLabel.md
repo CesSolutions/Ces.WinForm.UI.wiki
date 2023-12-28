@@ -1,11 +1,14 @@
 <div dir="rtl">
-<h1>توضیح</h1>
+<h1>Description / توضیح</h1>
+<p dir="ltr">
+This control is identical to .Net "Label" control but featured with new properties to rotate text and draw underline.
+</p>
 <p>
 این کنترل مشابه کنترل Label در ویندوز می باشد ولی امکان آن را دارد که بتوانید متن را بچرخانید و یک خط زیر آن رسم کنید.
 </p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/96410531-a1e7-4041-bf95-8ce27d7e7c4d">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/41078e1a-36b9-49bc-b7aa-76691fd5c63e">
 </div>
 
 <h1>ویژگی ها</h1>

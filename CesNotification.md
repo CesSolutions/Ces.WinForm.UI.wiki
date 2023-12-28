@@ -1,8 +1,7 @@
 <div dir="rtl">
-<h1>توضیح</h1>
-<p>
-این کنترل جهت نمایش اعلان به کاربر در حالت ها و موقعیت های مختلف می تواند استفاده شود.
-</p>
+<h1>Description / توضیح</h1>
+<p dir="ltr">Show notification as strip or box model to desired position on screen.</p>
+<p>این کنترل جهت نمایش اعلان به کاربر در حالت ها و موقعیت های مختلف می تواند استفاده شود.</p>
 
 <div align="center">
 <p>NotificationBox</p>
@@ -12,7 +11,7 @@
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/8cb507da-068b-4419-8aed-f11b46b72b2b" />
 </div>
 
-<h1>ویژگی ها</h1>
+<h1>Properties / ویژگی ها</h1>
 <ul>
 <li><b>Id : </b>می توان برای هر اعلام یک کد منحصر بفرد از نوع GUID تخصیص داد.</li>
 <li><b>IssueDateTime : </b>دریج نمایش زمان صدور اعلان.</li>
@@ -34,11 +33,30 @@
 <li><b>Opacity : </b>مقدار این پارامتر باید یبن 0 تا 1 باشد و میزان شفافیت کادر اعلان را مشخص می کند.</li>
 </ul>
 
+<ul>
+<li><b>Id : </b></li>
+<li><b>IssueDateTime : </b></li>
+<li><b>Duration : </b></li>
+<li><b>Title : </b></li>
+<li><b>Message : </b>متن اعلان.</li>
+<li><b>Icon : </b></li>
+<li><b>Position : </b></li>
+<li><b>BackColor : </b></li>
+<li><b>ShowTitleBar : </b></li>
+<li><b>ShowExitButton : </b></li>
+<li><b>ShowStatusBar : </b></li>
+<li><b>ShowIssueDateTime : </b></li>
+<li><b>ShowRemained : </b></li>
+<li><b>ShowIcon : </b></li>
+<li><b>Size : </b></li>
+<li><b>Type : </b></li>
+<li><b>ShowStripBottom : </b></li>
+<li><b>Opacity : </b></li>
+</ul>
+
 </div>
 
-<div dir="rtl">
-<h1>لیست شمارشی CesNotificationPositionEnum</h1>
-</div>
+<h1>CesNotificationPositionEnum</h1>
 
 ```csharp
 public class CesNotificationOptions
@@ -92,9 +110,7 @@ public class CesNotificationOptions
 }
 ```
 
-<div dir="rtl">
-<h1>لیست شمارشی CesNotificationPositionEnum</h1>
-</div>
+<h1>CesNotificationPositionEnum</h1>
 
 ```csharp
 public enum CesNotificationPositionEnum
@@ -109,9 +125,7 @@ public enum CesNotificationPositionEnum
 }
 ```
 
-<div dir="rtl">
-<h1>لیست شمارشی CesNotificationIconEnum</h1>
-</div>
+<h1>CesNotificationIconEnum</h1>
 
 ```csharp
 public enum CesNotificationIconEnum
@@ -129,9 +143,7 @@ public enum CesNotificationIconEnum
 }
 ```
 
-<div dir="rtl">
-<h1>لیست شمارشی CesNotificationTypeEnum</h1>
-</div>
+<h1>CesNotificationTypeEnum</h1>
 
 ```csharp
 public enum CesNotificationTypeEnum

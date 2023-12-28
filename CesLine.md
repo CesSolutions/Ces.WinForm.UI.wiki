@@ -1,6 +1,6 @@
 <div dir="rtl">
 <h1>Description / توضیح</h1>
-<p dir="ltr">Draw verical and hioizontal line with different style.</p>
+<p dir="ltr">Draw vertical and horizontal line with different style.</p>
 <p>رسم خط افقی و عمودی.</p>
 
 <div align="center">

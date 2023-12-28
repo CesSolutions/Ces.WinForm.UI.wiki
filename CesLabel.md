@@ -12,6 +12,14 @@ This control is identical to .Net "Label" control but featured with new properti
 </div>
 
 <h1>ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesDegree : </b>Select text rotation. Rotating degree must be 0, 90, 180, 270 which is member of "CesLabelRotationDegreeEnum".</li>
+<li><b>CesShowUnderLine : </b>Enable/Disable underline for text.</li>
+<li><b>CesUnderlineType : </b>Set underline type. Value type is "DashStyle".</li>
+<li><b>CesUnderlineThickness : </b>Define thickness for underline.</li>
+<li><b>CesUnderlineColor : </b>Define underline color.</li>
+</ul>
+
 <ul>
 <li><b>CesDegree :</b> زاویه چرخش متن می تواند یکی از زوایای 0 و 90 و 180 و 270 باشد.</li>
 <li><b>CesShowUnderLine :</b> اگر مقدار این ویژگی true باشد زیرخط نمایش داده خواهد شد.</li>
@@ -20,3 +28,15 @@ This control is identical to .Net "Label" control but featured with new properti
 <li><b>CesUnderlineColor :</b> رنگ زیرخط.</li>
 </ul>
 </div>
+
+<h1>CesLabelRotationDegreeEnum</h1>
+
+```csharp
+public enum CesLabelRotationDegreeEnum
+{
+    Rotate0 = 0,
+    Rotate90 = 90,
+    Rotate180 = 180,
+    Rotate270 = 270,
+}
+```

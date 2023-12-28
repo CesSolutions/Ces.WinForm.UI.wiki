@@ -1,25 +1,35 @@
 <div dir="rtl">
-کنترل CesTextBox از CeaControlBase ارث بری کرده و اگر به کدهای آن نگاه کنید خواهید دید که کدنویسی زیادی در آن انجام نشده است و فقط دو رویداد از کنترل TextBox که به عنوان ChildContainer در داخل UserControl قرار داده شده است به شکل ساده ای کدنویسی شده است.
+<h1>Description / توضیح</h1>
+<p dir="ltr">This control is used to get string data from user and accept different type of data. By using of this control you can benefit from "CesTitleOption" and "CesBorderOption" feature and don't need any other extra control.</p>
+<p>کنترل دریافت مقادیر متنی از کاربر با فرمت های مختلف. همچنین جهت استفاده از این کنترل می توانید از ویژگی نمایش عنوان متنی و آیکن نیز استفاده کنید و نیاز به استفاده از کنترل های اضافه دیگر نمی باشد.</p>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/d72ce734-709d-42dc-aa4b-38428234c84f">
 </div>
 
-<h1>ویژگی های</h1>
+<h1>Properties / ویژگی های</h1>
+<ul dir="ltr">
+<li><b>CesBorderOptions : </b>To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a></li>
+<li><b>CesTitleOptions : </b>To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a></li>
+<li><b>CesInputType : </b>Value must be selected from "CesInputTypeEnum".</li>
+<li><b>CesText : </b>Get/Set string value of control.</li>
+</ul>
+
 <ul>
-<li><b>CesBorderOptions : </b>جهت بررسی ویژگی های این بخش به CesControlsBase رجوع کنید</li>
-<li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به CesControlsBase رجوع کنید</li>
+<li><b>CesBorderOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
+<li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesInputType : </b>نوع مقدار ورودی توسط کاربر که می تواند یکی از مقادیر شمارشی CesInputTypeEnum باشد</li>
 <li><b>CesText : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
 </ul>
+
 </div>
 
 ```csharp
-    public enum CesInputTypeEnum
-    {
-        Any,
-        Number,
-        Password,
-        EmailAddress,
-    }
+public enum CesInputTypeEnum
+{
+    Any,
+    Number,
+    Password,
+    EmailAddress,
+}
 ```

@@ -1,5 +1,6 @@
 <div dir="rtl">
-<h1>توضیح</h1>
+<h1>Description / توضیح</h1>
+<p dir="ltr">It is possible to set null value for CesCheckBox. This check box provide various type of shape for control state.</p>
 <p>
 کنترل چک باکس که تخصیص مقدار null نیز امکانپذیر می باشد. با استفاده از این کنترل می توانید نوع های مختلفی از چک باکس در اختیار کاربر قرار دهید.
 </p>
@@ -8,7 +9,15 @@
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/a0d6c0c9-7560-4127-b64e-f172f00ed17c">
 </div>
 
-<h1>ویژگی ها</h1>
+<h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesSize: </b>Value must be selected from "CesCheckBoxSizeEnum".</li>
+<li><b>CesType: </b>Value must be selected from "CesCheckBoxTypeEnum".</li>
+<li><b>CesAllowNullValue: </b>If value set to true, control provides "TriState" for control otherwise true/false is available.</li>
+<li><b>CesCheck: </b>Get/Set value.</li>
+<li><b>CesText: </b>Text to display next to control.</li>
+</ul>
+
 <ul>
 <li><b>CesSize: </b>مقدار این ویژگی می تواند یکی از مقادیر لیست شمارشی CesCheckBoxSizeEnum باشد.</li>
 <li><b>CesType: </b>مقدار این متغیر می تواند یکی از مقادیر لیست شمارشی CesCheckBoxTypeEnum باشد.</li>
@@ -19,9 +28,7 @@
 
 </div>
 
-<div dir="rtl">
-<h1>لیست شمارشی CesCheckBoxSizeEnum</h1>
-</div>
+<h1>CesCheckBoxSizeEnum</h1>
 
 ```csharp
 public enum CesCheckBoxSizeEnum
@@ -32,9 +39,7 @@ public enum CesCheckBoxSizeEnum
 }
 ```
 
-<div dir="rtl">
-<h1>لیست شمارشی CesCheckBoxTypeEnum</h1>
-</div>
+<h1>CesCheckBoxTypeEnum</h1>
 
 ```csharp
 public enum CesCheckBoxTypeEnum

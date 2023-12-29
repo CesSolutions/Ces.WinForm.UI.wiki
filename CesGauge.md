@@ -13,42 +13,42 @@
 
 <h1>Properties / ویژگی ها</h1>
 <ul dir="ltr">
-<li><b>CesGaugeRecord : </b></li>
-<li><b>CesGaugeSegments : </b></li>
-<li><b>CesBackgroundColor : </b></li>
-<li><b>CesIndicatorType : </b></li>
-<li><b>CesIndicatorColor : </b></li>
-<li><b>CesIndicatorOffset : </b></li>
-<li><b>CesArcThickness : </b></li>
-<li><b>CesGaugeArcColor : </b></li>
-<li><b>CesShowSegmentSeparator : </b></li>
-<li><b>CesSegmentSeparatorColor : </b></li>
-<li><b>CesBigDiameter : </b></li>
-<li><b>CesSmallDiameter : </b></li>
-<li><b>CesValue : </b></li>
-<li><b>CesRangeMode : </b></li>
-<li><b>CesMinValue : </b></li>
-<li><b>CesMaxValue : </b></li>
-<li><b>CesShowIndicatorLine : </b></li>
-<li><b>CesIndicatorMajorNumber : </b></li>
-<li><b>CesIndicatorMinorNumber : </b></li>
-<li><b>CesIndicatorLineOffset : </b></li>
-<li><b>CesIndicatorLineColor : </b></li>
-<li><b>CesShowIndicatorLineValue : </b></li>
-<li><b>CesIndicatorLineValueColor : </b></li>
-<li><b>CesIndicatorLineValueFont : </b></li>
-<li><b>CesValueFont : </b></li>
-<li><b>CesValueColor : </b></li>
-<li><b>CesShowValue : </b></li>
-<li><b>CesValuePrefix : </b></li>
-<li><b>CesValueSuffix : </b></li>
-<li><b>CesTitle : </b></li>
-<li><b>CesShowTitle : </b></li>
-<li><b>CesTitleFont : </b></li>
-<li><b>CesTitleColor : </b></li>
-<li><b>CesImage : </b></li>
-<li><b>CesShowImage : </b></li>
-<li><b>CesImageLocation : </b></li>
+<li><b>CesGaugeRecord : </b>If set value to true, when gauge value changes, control keep record of changes.</li>
+<li><b>CesGaugeSegments : </b>This property get list of "CesGaugeOption" to configure segments.</li>
+<li><b>CesBackgroundColor : </b>Set background color.</li>
+<li><b>CesIndicatorType : </b>Value must be selected from "CesGaugeIndicatorTypeEnum".</li>
+<li><b>CesIndicatorColor : </b>Set indicator color.</li>
+<li><b>CesIndicatorOffset : </b>Set indicator offset. This offset is distance between indicator tip and gauge.</li>
+<li><b>CesArcThickness : </b>Set thickness of gauge.</li>
+<li><b>CesGaugeArcColor : </b>Set gauge initial color.</li>
+<li><b>CesShowSegmentSeparator : </b>Show/Hide small lines to separate segments.</li>
+<li><b>CesSegmentSeparatorColor : </b>Set separation line of segments.</li>
+<li><b>CesBigDiameter : </b>Set diameter of rotating point of indicator.</li>
+<li><b>CesSmallDiameter : </b>Set diameter of tip of indicator.</li>
+<li><b>CesValue : </b>Value of control. According to "CesRangeMode" the value can be a range number of percent.</li>
+<li><b>CesRangeMode : </b>If value set to true, indicator shows actual number in range otherwise indicator show percentage.</li>
+<li><b>CesMinValue : </b>Set minimum value of control.</li>
+<li><b>CesMaxValue : </b>Set maximum value of control.</li>
+<li><b>CesShowIndicatorLine : </b>Show/Hide separation line of numbers.</li>
+<li><b>CesIndicatorMajorNumber : </b>Show/Hide major separation line.</li>
+<li><b>CesIndicatorMinorNumber : </b>Show/Hide minor separation line.</li>
+<li><b>CesIndicatorLineOffset : </b>Set offset for separation line.</li>
+<li><b>CesIndicatorLineColor : </b>Set color for separation line.</li>
+<li><b>CesShowIndicatorLineValue : </b>Show/Hide value on each separation line.</li>
+<li><b>CesIndicatorLineValueColor : </b>Set color for value on separation line.</li>
+<li><b>CesIndicatorLineValueFont : </b>Set font for value of separation line.</li>
+<li><b>CesValueFont : </b>Set font for control value.</li>
+<li><b>CesValueColor : </b>Set color for control value.</li>
+<li><b>CesShowValue : </b>Show/Hide control value.</li>
+<li><b>CesValuePrefix : </b>Define string value to show before control value.</li>
+<li><b>CesValueSuffix : </b>Define string value to show after control value.</li>
+<li><b>CesTitle : </b>Define string value as title to show in control.</li>
+<li><b>CesShowTitle : </b>Show/Hide title</li>
+<li><b>CesTitleFont : </b>Set title font.</li>
+<li><b>CesTitleColor : </b>Set title color.</li>
+<li><b>CesImage : </b>Select an image to shoe inside the control.</li>
+<li><b>CesShowImage : </b>Show/Hide image inside control.</li>
+<li><b>CesImageLocation : </b>Set image location.</li>
 </ul>
 
 <ul>

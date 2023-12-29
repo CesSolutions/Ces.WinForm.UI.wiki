@@ -5,18 +5,57 @@
 </p>
 
 <div align="center">
+<p><u>Gauge With Icon</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e2ce0ee0-18b7-42c4-a5ea-1f766099e442">
+<p><u>Indicator Types</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/c81fc4da-3355-4ec6-97f7-ecb1be1181aa">
 </div>
 
 <h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesGaugeRecord : </b></li>
+<li><b>CesGaugeSegments : </b></li>
+<li><b>CesBackgroundColor : </b></li>
+<li><b>CesIndicatorType : </b></li>
+<li><b>CesIndicatorColor : </b></li>
+<li><b>CesIndicatorOffset : </b></li>
+<li><b>CesArcThickness : </b></li>
+<li><b>CesGaugeArcColor : </b></li>
+<li><b>CesShowSegmentSeparator : </b></li>
+<li><b>CesSegmentSeparatorColor : </b></li>
+<li><b>CesBigDiameter : </b></li>
+<li><b>CesSmallDiameter : </b></li>
+<li><b>CesValue : </b></li>
+<li><b>CesRangeMode : </b></li>
+<li><b>CesMinValue : </b></li>
+<li><b>CesMaxValue : </b></li>
+<li><b>CesShowIndicatorLine : </b></li>
+<li><b>CesIndicatorMajorNumber : </b></li>
+<li><b>CesIndicatorMinorNumber : </b></li>
+<li><b>CesIndicatorLineOffset : </b></li>
+<li><b>CesIndicatorLineColor : </b></li>
+<li><b>CesShowIndicatorLineValue : </b></li>
+<li><b>CesIndicatorLineValueColor : </b></li>
+<li><b>CesIndicatorLineValueFont : </b></li>
+<li><b>CesValueFont : </b></li>
+<li><b>CesValueColor : </b></li>
+<li><b>CesShowValue : </b></li>
+<li><b>CesValuePrefix : </b></li>
+<li><b>CesValueSuffix : </b></li>
+<li><b>CesTitle : </b></li>
+<li><b>CesShowTitle : </b></li>
+<li><b>CesTitleFont : </b></li>
+<li><b>CesTitleColor : </b></li>
+<li><b>CesImage : </b></li>
+<li><b>CesShowImage : </b></li>
+<li><b>CesImageLocation : </b></li>
+</ul>
+
 <ul>
 <li><b>CesGaugeRecord: </b>اگر مقدار این متغیر برابر true باشد، هر زمان که مقدار گیج تغییر کند، کنترل یک لیست از تغییرات را نگهداری خواهد کرد.</li>
 <li><b>CesGaugeSegments: </b>این متغیر یک لیست از کلاس نوع CesGaugeOption دریافت می کند که به کاربر امکان میدهد تا بتواند دامنه اعداد را رنگ بندی کند.</li>
 <li><b>CesBackgroundColor: </b>رنگ پس زمینه.</li>
 <li><b>CesIndicatorType: </b>تعیین نوع عقربه که باید یکی از انواع لیست شمارشی CesGaugeIndicatorTypeEnum باشد.</li>
-<li>
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/c81fc4da-3355-4ec6-97f7-ecb1be1181aa">
-</li>
 <li><b>CesIndicatorColor: </b>رنگ عقربه.</li>
 <li><b>CesIndicatorOffset: </b>تعیین میزان فاصله نوک عقربه با خطوط درجه بندی گیج.</li>
 <li><b>CesArcThickness: </b>ضخامت دایره پگیج.</li>
@@ -76,7 +115,8 @@ public enum CesGaugeImageLocationEnum
 ```
 
 <h1>CesGaugeOptions</h1>
-<p dir="rtl">این کلاس جهت ایجاد یک لیست از دامنه اعداد استفاده خواهد شد و نتیجه باید در CesGaugeSegment ذخیره شود.</p>
+<p>For separating gauge and define colored segments, a list of CesGaugeOptions must be assign to CesGaugeSegments property.</p>
+<p dir="rtl">جهت تقسیم بندی گیج و تعیین قسمت های رنگی، باید یک لیست از CesGaugeOptions به ویژگی CesGaugeSegments تخصیص دهیم.</p>
 
 ```csharp
 public class CesGaugeOptions

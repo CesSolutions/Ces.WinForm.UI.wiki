@@ -1,7 +1,10 @@
 <div dir="rtl">
 <h1>Description / توضیح</h1>
+<p dir="ltr">
+This control shows value in percentage or a number in range. It is possible to keep record of changes and define different color for various range of number.
+</p>
 <p>
-گیج مدرج جهت نمایش یک مقدار برحسب درصد و یا مقداری از یک بازه عددی. امان ثبت تغییرات مقدار و همچنین تعیین رنگ برای دامنه مختلف اعداد. یکی از ویژگی های جالب این کنترل ثبت سوابق تغییرات می باشد که در انتها می توانید لیست آن را از کنترل دریافت نمایید و یا آن را پاک کنید.
+گیج جهت نمایش یک مقدار برحسب درصد و یا مقداری از یک بازه عددی. امکان ثبت تغییرات مقدار و همچنین تعیین رنگ برای دامنه مختلف اعداد.
 </p>
 
 <div align="center">

@@ -100,7 +100,7 @@ public class CesChartData
 
 <div dir="rtl">
 <h1>Example / مثال</h1>
-<p>First of all we must define all series. In following example we defined one "ColumType" and two "AreaType" series.</p>
+<p dir="ltr">First of all we must define all series. In following example we defined one "ColumType" and two "AreaType" series.</p>
 <p>ابتدا "Serie" های مورد نظر را تعریف میکنیم. در مثال زیر یک "Serie" از نوع "Column" و دو تا از نوع "Area" تعریف کردیه ایم:</p>
 </div>
 
@@ -187,8 +187,8 @@ var chartDataC4 = new Ces.WinForm.UI.CesChart.CesChartData
 ```
 
 <div dir="rtl">
-<h1 dir="ltr">Continuing the Example / ادامه مثال</h1>
-<p>At the end we define a list of "CesChartData" and assign all declared variables in previous step to it. After pass data to "CesData" we call "CenerateChart" method.</p>
+<h1>Continuing the Example / ادامه مثال</h1>
+<p dir="ltr">At the end we define a list of "CesChartData" and assign all declared variables in previous step to it. After pass data to "CesData" we call "CenerateChart" method.</p>
 <p>در انتها یک لیست از نوع CesChartData تعریف میکنیم و متغیرهای تعریف شده در مرحله قبلی را به آن اضافه میکنیم و پس از آن لیست نهایی را به پارامتر CesData از کنترل چارت تخصیص می دهیم و جهت بروزرسانی چارت متد GenerateChart را صدا می زنیم.</p>
 </div>
 

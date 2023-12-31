@@ -95,7 +95,7 @@ Each item of "CesComboBox" get its data by following structure:
 <li><b>ItemWidth : </b>تعیین پهنای آیتم ها.</li>
 </ul>
 
-<h1 dir="rtl">Events / رویداد</h1>
+<h1 dir="rtl">Events / رویدادها</h1>
 <ul>
 <li><b>CesSelectedItemChanged : </b>Raises event if user click on each item.</li>
 </ul>

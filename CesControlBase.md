@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-<h1>توضیح</h1>
+<h1>Description / توضیح</h1>
 <p>
 این کنترل به عنوان کنترل پایه برای ایجاد سایر کنترل هایی که قرار است دارای Border و Title باشند استفاده می شود و کنترل های جدید باید بجای ارث بری از UserControl از CesControlBase ارث بری کنند. CesControlBase دارای چند متد و تعدادی Property می باشد که در تمام کنترل هایی که از آن ارث بری می کنند وجود خواهد داشت.
 </p>
@@ -61,7 +61,7 @@
 </ul>
 
 
-<h1>متدها</h1>
+<h1>Methods / متدها</h1>
 چنانچه با تغییر مقادیر propertyها تغییرات اعمال نشد و یا چیدمان اجزای داخلی کنترل منظم نشدند می توانید از دو متد زیر اقدام به بروزرسانی کنترل نمایید.
 <ul>
 <li><b>public void ApplyPropertyValue()</b></li>
@@ -69,8 +69,9 @@
 <li><b>public void GenerateBorder(Control control)</b></li>
 </ul>
 
-<h1>Enum ها</h1>
 </div>
+
+<h1>CesTitlePositionEnum</h1>
 
 ```csharp
     public enum CesTitlePositionEnum
@@ -82,6 +83,8 @@
     }
 ```
 
+<h1>CesTitleContentAlignmentEnum</h1>
+
 ```csharp
     public enum CesTitleContentAlignmentEnum
     {
@@ -91,16 +94,16 @@
     }
 ```
 <div dir="rtl">
-<h1>استفاده از CesControlBase</h1>
+<h1>Using CesControlBase / استفاده از CesControlBase</h1>
 چنانچه بخواهید UserControl سفارشی خود رار برپایه CesControlBase ایجاد کنید کافیست که کنترل جدید از CEsControlsBase ارث بری کند و متد سازنده نیز متغیر ChildContainer را مقدار دهی کنید.
 </div>
 
 ```csharp
-    public CesDatePicker()
-    {
-        InitializeComponent();
-        ChildContainer = this.pnlChildControl;
-    } 
+public CesDatePicker()
+{
+    InitializeComponent();
+    ChildContainer = this.pnlChildControl;
+} 
 ```
 <div dir="rtl">
 <p>

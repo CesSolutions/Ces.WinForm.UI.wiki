@@ -1,17 +1,31 @@
 <div dir="rtl">
-
-<h1>توضیح</h1>
+<h1>Description / توضیح</h1>
+<p dir="ltr">
+Items of this control can be text and image. Each Item is "CesComboBoxItem" class.
+</p>
 <p>
-آیتم های این کمبوباکس می تواند شامل متن و تصویر باشد. هر آیتم از این کمبو باکس یک نوع CesComboBoxItem است که سازنده آن دو پارامتر از نوع CesSimpleComboBoxItem و CesComboBoxOptions دارد. مشکل اساسی این کنترل آنست که برای آیتم های بیشتر از 200 کندتر عمل خواهد کرد.
+آیتم های این کمبوباکس می تواند شامل متن و تصویر باشد. هر آیتم از این کمبو باکس یک نوع "CesComboBoxItem" است.
 </p>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/ebe0de40-83bf-4478-9944-cc3f7ea2565f">
 </div>
 
-<h1>ویژگی ها</h1>
+<h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesItemHeight : </b>Set each item height.</li>
+<li><b>CesImageWidth : </b>Set image width in each item.</li>
+<li><b>CesShowIndicator : </b>If set value to true, when user move mouse over items, instead of highlight the item, shows an indictor next to item.</li>
+<li><b>CesShowImage : </b>Show/Hide image of item.</li>
+<li><b>CesAlignToRight : </b>If set value to true, popup window align to right edge of control.</li>
+<li><b>CesPopupSize : </b>Set new size for popup.</li>
+<li><b>CesSource : </b>Set source to show in combobox.</li>
+<li><b>CesSelectedItem : </b>Get selected item.</li>
+<li><b>CesAdjustPopupToParentWidth : </b>If set value to true, popup width will be set to control width.</li>
+<li><b>CesShowClearButton : </b>Show/Hide clear button inside the control.</li>
+</ul>
+
 <ul>
-<li><b>CesItemMargin : </b>تنظیم فاصله آیتم ها.</li>
 <li><b>CesItemHeight : </b>ارتفاع آیتم ها.</li>
 <li><b>CesImageWidth : </b>عرض تصویر هر آیتم.</li>
 <li><b>CesShowIndicator : </b>نمایش نشانگر رنگی در کنار آیتمی که ماوس روی آن قرار گیرد. در این مواقع آیتم Highlight نخواهد شد.</li>
@@ -24,96 +38,129 @@
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
 </ul>
 
-<h1>کلاس CesComboBoxItem</h1>
+<h1>CesComboBoxItem</h1>
+<p dir="ltr">
+Each item ofcombobox is CesComboBoxItem and its constructor needs two parameters and must be defined.
+</p>
+
+<ul dir="ltr">
+<li><b>CesItem : </b>This parameter is "CesSimpleComboBoxItem" class and is a data structure for each item.</li>
+<li><b>CesOptions : </b>This parameter is "CesComboBoxOptions" class and contains all configuration of each items.</li>
+</ul>
+
 <p>
-هر آیتم از کمبو باکس از نوع CesCombnoBoxItem می باشد که در سازنده این کلاس باید دو پارامتر از نوع CesSimpleComboBoxItem و CesComboBoxOptions تعریف شود.
+هر آیتم از کمبو باکس از نوع CesComboBoxItem می باشد که در سازنده این کلاس باید دو پارامتر از نوع CesSimpleComboBoxItem و CesComboBoxOptions تعریف شود.
 <p/>
+
 <ul>
 <li><b>CesItem : </b>ویژگی است که در پارامتر سازنده کلاس مقدار دهی می شود و از نوع CesSimpleComboBoxItem می باشد.</li>
 <li><b>CesOptions : </b>در سازنده کلاس مقدار دهی می شود و از نوع CesComboBoxOptions می باشد.</li>
 </ul>
 
-<h1>کلاس CesSimpleComboBoxItem</h1>
+</div>
+
+<h1>CesSimpleComboBoxItem</h1>
 <p>
-هر یک از آیتم های کمبوباکس از نوع CesSimpleComboBox می باشد که دارای سه ویژگی است:
+Each item of "CesComboBox" get its data by following structure:
 </p>
 <ul>
+<li><b>Text : </b>Text of item.</li>
+<li><b>Value : </b>Value of item.</li>
+<li><b>Image : </b>Image of item.</li>
+</ul>
+
+<p dir="rtl">
+هر یک از آیتم های کمبوباکس از نوع CesSimpleComboBox می باشد که دارای سه ویژگی است:
+</p>
+<ul dir="rtl">
 <li><b>Text : </b>متنی که باید نمایش داده شود.</li>
 <li><b>Value : </b>مقدار کلید هر آیتم.</li>
 <li><b>Image : </b>تعیین تصور برای آیتم.</li>
 </ul>
 
-<h1>کلاس CesComboBoxOptions</h1>
+<h1>CesComboBoxOptions</h1>
 <ul>
+<li><b>ShowIndicator : </b>If value set to true, when user move mouse on item, instead of highlight the item, show indicator next to item.</li>
+<li><b>ShowImage : </b>Show/Hide image.</li>
+<li><b>ImageWidth : </b>Set image width.</li>
+<li><b>ItemHeight : </b>Set item height.</li>
+<li><b>ItemWidth : </b>Set item width.</li>
+</ul>
+
+<ul dir="rtl">
 <li><b>ShowIndicator : </b>امکان نمایش نشانگر بجای Highlught کردن آیتم در زمان حرکت ماوس روی هر آیتم.</li>
 <li><b>ShowImage : </b>امکان نمایش تصویر برای هر آیتم.</li>
-<li><b>Margin : </b>تعیین فاصله بین آیتم ها.</li>
 <li><b>ImageWidth : </b>تعیین پهنای تصویر هر آیتم.</li>
 <li><b>ItemHeight : </b>ارتفاع آیتم ها.</li>
 <li><b>ItemWidth : </b>تعیین پهنای آیتم ها.</li>
 </ul>
 
-<h1>رویداد CesSelectedItemChanged</h1>
-<p>
-اگر کاربر یک آیتم ازکمبو را انتخاب کنداین رویداد اجرا می شود.
-</p>
+<h1 dir="rtl">Events / رویداد</h1>
+<ul>
+<li><b>CesSelectedItemChanged : </b>Raises event if user click on each item.</li>
+</ul>
 
-<h1>مثال</h1>
-</div>
+<ul dir="rtl">
+<li><b>CesSelectedItemChanged : </b>اگر کاربر یک آیتم از کمبو را انتخاب کنداین رویداد اجرا می شود.</li>
+</ul>
+
+
+<h1 dir="rtl">Example / مثال</h1>
 
 ```csharp    
-    public partial class Form1 : Form
+public partial class Form1 : Form
+{
+    public Form1()
     {
-        public Form1()
-        {
-            InitializeComponent();
-        }
-
-        IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
-            new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
-
-        private void Form1_Load(object sender, EventArgs e)
-        {
-            source.Clear();
-
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\001-file.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\add.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\arrow-back-1-icon.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\Arrow-download-2-icon.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
-
-            this.cesSimpleComboBox1.CesSource = source;
-        }
+        InitializeComponent();
     }
+
+    IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
+        new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
+
+    private void Form1_Load(object sender, EventArgs e)
+    {
+        source.Clear();
+
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\001-file.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\add.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\arrow-back-1-icon.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\Arrow-download-2-icon.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
+
+        this.cesSimpleComboBox1.CesSource = source;
+    }
+}
 ```
 <div dir="rtl">
+<p dir="ltr">In a simple mode, you set text only.</p>
 <p>در حالت ساده می توان فقط متن را مشخص کرد:</p>
 </div>
 
-```csharp    
-    public partial class Form1 : Form
+```csharp
+public partial class Form1 : Form
+{
+    public Form1()
     {
-        public Form1()
-        {
-            InitializeComponent();
-        }
-
-        IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
-            new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
-
-        private void Form1_Load(object sender, EventArgs e)
-        {
-            source.Clear();
-
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item1"));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item2"));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item3"));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item4"));
-            source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item5"));
-
-            this.cesSimpleComboBox1.CesSource = source;
-        }
+        InitializeComponent();
     }
+
+    IList<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem> source =
+        new List<Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem>();
+
+    private void Form1_Load(object sender, EventArgs e)
+    {
+        source.Clear();
+
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item1"));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item2"));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item3"));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item4"));
+        source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item5"));
+
+        this.cesSimpleComboBox1.CesSource = source;
+    }
+}
 ```

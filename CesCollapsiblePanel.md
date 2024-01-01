@@ -38,3 +38,12 @@ public enum CesCollapsiblePanelStateEnum
     Expanded,
 }
 ```
+
+<h1 dir="rtl">Events / رویدادها</h1>
+<ul>
+<li><b>CesCollapsiblePanelStateChanged : </b>Raises when user click on button at top-right of control.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesCollapsiblePanelStateChanged : </b>این رویداد زمانی که کاربر روی دکمه سمت راست-بالا کلیک کند.</li>
+</ul>

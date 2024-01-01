@@ -13,6 +13,14 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 01 Jan 2024</h1>
+
+New
+
+> CesCollapsiblePanel
+
+***
+
 <h1>Update : 25 Dec 2023</h1>
 
 New

@@ -13,11 +13,13 @@ This control is base control to create other control in which we need border and
 </div>
 
 <h1>CesFocusOptions Group Properties / ویژگی های گروه "CesFocusOptions"</h1>
+<p dir="ltr">If new control must be created based on this control, when got focused you can set color for this situation. For example you can see "CesTextBox" code.</p>
 <ul dir="ltr">
 <li><b>CesHasFocus : </b>If new control need different color when get focus, value must be set to true.</li>
 <li><b>CesFocusColor : </b>Set color when control get focused.</li>
 </ul>
 
+<p>اگر قرار باشد یک کنترل جدید بر پایه همین کنترل ساخته شود می توان برای زمانی که فوکوس دریافت میکند، رنگ جدید برای آن در نظر گرفت. برای مثال به کدهای کنترل "CesTextBox" رجوع کنید.</p>
 <ul>
 <li><b>CesHasFocus : </b>اگر مقدار این ویژگی برابر true باشد، کنترل در زمان دریافت فوکوس رنگ پس زمینه را به آنچه که برای این ویژگی تعیین شده تغییر خواهد داد.</li>
 <li><b>CesFocusColor : </b>رنگ پس زمینه کنترل در زمان دریافت فوکوس.</li>
@@ -29,15 +31,15 @@ This control is base control to create other control in which we need border and
 
 <h1>CesBorderOptions Group Properties / ویژگی های گروه "CesBorderOptions"</h1>
 <ul dir="ltr">
-<li><b>ChildContainer : </b></li>
-<li><b>CesPadding : </b></li>
-<li><b>CesHasNotification : </b></li>
-<li><b>CesNotificationColor : </b></li>
-<li><b>CesAutoHeight : </b></li>
-<li><b>CesBackColor : </b></li>
-<li><b>CesBorderColor : </b></li>
-<li><b>CesBorderThickness : </b></li>
-<li><b>CesBorderRadius : </b></li>
+<li><b>ChildContainer : </b>When new control inherits from "CesBaseControl", Only one control (like Panel) can be located inside new control and other sub-controls shall be added to panel because, "CesBaseControl" only arrange "ChildContainer" inside new control.</li>
+<li><b>CesPadding : </b>Set new inside distance.</li>
+<li><b>CesHasNotification : </b>If set value to true, border color change to "CesNotificationColor".</li>
+<li><b>CesNotificationColor : </b>Set color for notification.</li>
+<li><b>CesAutoHeight : </b>If set value to true, control height will be adjusted automatically.</li>
+<li><b>CesBackColor : </b>Set back color.</li>
+<li><b>CesBorderColor : </b>Set border color.</li>
+<li><b>CesBorderThickness : </b>Set border thickness.</li>
+<li><b>CesBorderRadius : </b>Set radius of corner.</li>
 </ul>
 
 <ul>
@@ -45,15 +47,17 @@ This control is base control to create other control in which we need border and
 <li><b>CesPadding : </b>مقدار حاشیه داخلی اجزای کنترل.</li>
 <li><b>CesHasNotification : </b>اگر مقدار این ویژگی برابر true باشد، کنترل رنگ حاشیه و عنان را مطابق رنگ تعیین شده برای این منظور تغییر خواهد داد تا زمانی که مقدار این ویژگی برابر false شود.</li>
 <li><b>CesNotificationColor : </b>رنگ اعلان برای کنترلی که مقدار ویژگی HasNotification آن برابر true باشد.</li>
-<li align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f3736ab2-762a-4d38-a12b-2d1c0e39eff6">
-</li>
 <li><b>CesAutoHeight : </b>اگر مقدار این ویژگی برابر true باشد، کنترل ارتفاع خود را بصورت خودکار تنظیم خواهد کرد.</li>
 <li><b>CesBackColor : </b>رنگ پس زمینه.</li>
 <li><b>CesBorderColor : </b>رنگ حاشیه.</li>
 <li><b>CesBorderThickness :</b> ضخامت حاشیه.</li>
 <li><b>CesBorderRadius : </b>شعاع گوشه های حاشیه.</li>
 </ul>
+
+<div align="center">
+<u>CesHasNotification</u>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f3736ab2-762a-4d38-a12b-2d1c0e39eff6">
+</div>
 
 <h1>CesTitleOptions Group Properties / ویژگی های گروه "CesTitleOptions"</h1>
 <ul dir="ltr">

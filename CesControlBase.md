@@ -151,7 +151,12 @@ public enum CesTitleContentAlignmentEnum
 
 <div dir="rtl">
 <h1>Using CesControlBase / استفاده از CesControlBase</h1>
-چنانچه بخواهید UserControl سفارشی خود رار برپایه CesControlBase ایجاد کنید کافیست که کنترل جدید از CEsControlsBase ارث بری کند و متد سازنده نیز متغیر ChildContainer را مقدار دهی کنید.
+<p dir="ltr">
+If you want to create new control based on CesControlBase, just inherit from "CesControlBase" and assign "CesChildContainer".
+</p>
+<p>
+چنانچه بخواهید UserControl سفارشی خود را بر پایه CesControlBase ایجاد کنید کافیست که کنترل جدید از CEsControlsBase ارث بری کند و متد سازنده نیز متغیر ChildContainer را مقدار دهی کنید.
+</p>
 </div>
 
 ```csharp
@@ -163,10 +168,16 @@ public CesDatePicker()
 ```
 
 <div dir="rtl">
+<p die="ltr">
+Assigning "CesChildContainer" must be done after "InitializeComponent" method in constructor. You created your control based on "CesControlBase" so far. In new control you can implement new properties and add new features to your control. If you need to update "CesControlBase" elements, you can write your code in "Paint" event then call "GenerateBorder" method.
+</p>
+<p dir="ltr">
+As mentioned above, you can use "CesControlBase" to create you own control to have "Border" and "Title". Just notice that you cant only add one control in you new control and if you need more control, you must add all of them to a "Panel" control and assign this panel to "CesChildContainer".
+</p>
 <p>
 حتما مقدار دهی ChildContainer باید بعد از متد InitializeComponent باشد. تا به اینجای کار شما کنترل سفارشی خود را برپایه CesControlBase ایجاد کرده اید. در کنترل جدید می تواند Peopertyهای خود را اضافه کنید و ویژگی های جددی به کنترل خود اضافه کنید. همچنین در صورت نیاز به بروزرسانی اجزای CesBaseControl می توانید متد Paint در کنترل جدید را کد نویسی کنید و در انتهای متد GenerateBorder را فراخوانی کنید.
 </p>
 <p>
-همانطور که قبلا توضیح داده شد، می توانید از CesBaseControl جهت ایجاد کنترل سفارشی که میل هستید دارای Border و Title باشد استفاده کنید. تنهای به این نکته توجه کنید که یا باید یک Control تکی در UserControl خود قرار دهید و یا اگر به چندین کنترل نیاز دارید باید تمامی آنها را در یک Panel بگذارید و در متد سازنده کنترل جدید این Panel را به عنوان ChildContainer معرفی کنید.
+همانطور که قبلا توضیح داده شد، می توانید از CesBaseControl جهت ایجاد کنترل سفارشی که مایل هستید دارای Border و Title باشد استفاده کنید. تنها به این نکته توجه کنید که یا باید یک Control تکی در UserControl خود قرار دهید و یا اگر به چندین کنترل نیاز دارید باید تمامی آنها را در یک Panel بگذارید و در متد سازنده کنترل جدید این Panel را به عنوان ChildContainer معرفی کنید.
 </p>
 </div>

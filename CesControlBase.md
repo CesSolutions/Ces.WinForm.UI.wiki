@@ -55,52 +55,58 @@ This control is base control to create other control in which we need border and
 </ul>
 
 <div align="center">
-<u>CesHasNotification</u>
+<p><u>CesHasNotification</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f3736ab2-762a-4d38-a12b-2d1c0e39eff6">
 </div>
 
 <h1>CesTitleOptions Group Properties / ویژگی های گروه "CesTitleOptions"</h1>
 <ul dir="ltr">
-<li><b>CesShowIcon : </b></li>
-<li><b>CesIcon : </b></li>
-<li><b>CesShowTitle : </b></li>
-<li><b>CesTitleBackground : </b></li>
-<li><b>CesTitleFont : </b></li>
-<li><b>CesTitleTextColor : </b></li>
-<li><b>CesTitleText : </b></li>
-<li><b>CesTitlePosition : </b></li>
-<li><b>CesTitleTextAlignment : </b></li>
-<li><b>CesTitleAutoWidth : </b></li>
-<li><b>CesTitleWidth : </b></li>
-<li><b>CesTitleAutoHeight : </b></li>
-<li><b>CesTitleHeight : </b></li>
+<li><b>CesShowIcon : </b>Show/Hide icon in title area.</li>
+<li><b>CesIcon : </b>Select image as icon to show in title area.</li>
+<li><b>CesShowTitle : </b>Show/Hide title text in title area.</li>
+<li><b>CesTitleBackground : </b>Set title area back color.</li>
+<li><b>CesTitleFont : </b>Set title text font.</li>
+<li><b>CesTitleTextColor : </b>Set color for title text.</li>
+<li><b>CesTitleText : </b>Set text for title to show in title area.</li>
+<li><b>CesTitlePosition : </b>Value must be selected from "CesTitlePositionEnum".</li>
+<li><b>CesTitleTextAlignment : </b>Value must be selected from "CesTitleContentAlignmentEnum".</li>
+<li><b>CesTitleAutoWidth : </b>If value set to true, width of title area adjust automatically.</li>
+<li><b>CesTitleWidth : </b>Set title area width.</li>
+<li><b>CesTitleAutoHeight : </b>If set value to true, title area height adjust automatically.</li>
+<li><b>CesTitleHeight : </b>Set title area height.</li>
 </ul>
 
 
 <ul>
 <li><b>CesShowIcon : </b>این امکان وجود دارد که بجای نمایش متن عنوان از آیکن استفاده کرد.</li>
 <li><b>CesIcon : </b>انتخاب یک آیکن برای نمایش بجای متن عنوان.</li>
-<li align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/502a840f-5d49-4735-864d-bcd8219378e8">
-</li>
 <li><b>CesShowTitle : </b>امکان آن را فراهم خواهد کرد که آای کنترل دارای عنوان باشد یا خیر. برای نمایش عنوان از نوع متن و یا آیکن، مقدار این ویژگی باید true باشد.</li>
 <li><b>CesTitleBackground : </b>رنگ پس زمینه ناحیه عنوان.</li>
 <li><b>CesTitleFont : </b>فونت عنوان.</li>
 <li><b>CesTitleTextColor : </b>رنگ متن عنوان.</li>
 <li><b>CesTitleText : </b>متن عنوان.</li>
 <li><b>CesTitlePosition : </b>موقعیت عنوان که می تواند یکی از مقادیر CesTitlePositionEnum باشد.</li>
-<li align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6f8e8b3a-b829-4f00-b776-fde9c6104f41">
-</li>
 <li><b>CesTitleTextAlignment : </b>ترازبندی متن که می تواند یکی از مقادیر CesTitleContentAlignmentEnum باشد.</li>
-<li align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/21fb2e11-7d79-4724-9974-a059acf5fad9">
-</li>
 <li><b>CesTitleAutoWidth : </b>اگر مقدار این ویژگی برابر true باشد، عرض ناحیه عنوان بصورت خودکار تنظیم خواهد شد در غیر اینصورت عرض ناحیه عنوان مطابق با مقدار تنظیم شده نمایش داده خواهد شد.</li>
 <li><b>CesTitleWidth : </b>تعیین عرض ناحیه عنوان.</li>
 <li><b>CesTitleAutoHeight : </b>تعیین ارتفاع ناحیه عنوان بصورت خودکار.</li>
 <li><b>CesTitleHeight : </b>تعیین ارتفاع ناحیه عنوان.</li>
 </ul>
+
+<div align="center">
+<p><u>CesIcon</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/502a840f-5d49-4735-864d-bcd8219378e8">
+</div>
+
+<div align="center">
+<p><u>CesTitlePosition</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/6f8e8b3a-b829-4f00-b776-fde9c6104f41">
+</div>
+
+<div align="center">
+<p><u>CesTitleTextAlignment</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/21fb2e11-7d79-4724-9974-a059acf5fad9">
+</div>
 
 
 <h1>Methods / متدها</h1>

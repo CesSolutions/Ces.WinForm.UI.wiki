@@ -167,7 +167,7 @@ public CesDatePicker()
 } 
 ```
 
-<div dir="rtl">
+<div dir="ltr">
 <p die="ltr">
 Assigning "CesChildContainer" must be done after "InitializeComponent" method in constructor. You created your control based on "CesControlBase" so far. In new control you can implement new properties and add new features to your control. If you need to update "CesControlBase" elements, you can write your code in "Paint" event then call "GenerateBorder" method.
 </p>

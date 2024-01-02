@@ -110,17 +110,18 @@ This control is base control to create other control in which we need border and
 
 
 <h1>Methods / متدها</h1>
+<p dir="ltr">If changing properties value didn't applyto control, you call following methods to force control apply changes.</p>
 <ul dir="ltr">
-<li><b>ApplyPropertyValue : </b></li>
-<li><b>ArrangeControls : </b></li>
-<li><b>GenerateBorder : </b></li>
+<li><b>ApplyPropertyValue : </b>Apply new value to control.</li>
+<li><b>ArrangeControls : </b>Arrange "CesChildContainer" control.</li>
+<li><b>GenerateBorder : </b>Generate border and title.</li>
 </ul>
 
-چنانچه با تغییر مقادیر propertyها تغییرات اعمال نشد و یا چیدمان اجزای داخلی کنترل منظم نشدند می توانید از دو متد زیر اقدام به بروزرسانی کنترل نمایید.
+<p>چنانچه با تغییر مقادیر property ها تغییرات اعمال نشد و یا چیدمان اجزای داخلی کنترل منظم نشدند می توانید از دو متد زیر اقدام به بروزرسانی کنترل نمایید.</p>
 <ul>
-<li><b>ApplyPropertyValue : </b></li>
-<li><b>ArrangeControls : </b></li>
-<li><b>GenerateBorder : </b></li>
+<li><b>ApplyPropertyValue : </b>اعمال مقادیر در کنترل جدید.</li>
+<li><b>ArrangeControls : </b>مرتب سازی "CesChildContainer" در کنترل جدید.</li>
+<li><b>GenerateBorder : </b>رسم حاشیه و عنوان.</li>
 </ul>
 
 </div>

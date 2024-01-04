@@ -13,6 +13,24 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 05 Jan 2024</h1>
+
+Fix
+
+> CesForm
+1. Modify control box when buttons visibility change.
+
+> CesTextBox
+1. Activate control when got focus.
+
+> CesComboBox
+1. Activate control when got focus.
+
+> CesNumberInput
+1. Activate control when got focus.
+
+***
+
 <h1>Update : 01 Jan 2024</h1>
 
 New

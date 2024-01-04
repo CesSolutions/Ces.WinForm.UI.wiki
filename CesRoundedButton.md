@@ -1,14 +1,35 @@
 <div dir="rtl">
-<h1>توضیح</h1>
-این کنترل می تواند بصورت چهار ضلعی و دایره نمایش داده شود.
+<h1>Description / توضیح</h1>
+<p dir="ltr">This type of button can be shown in rectangular with rounded corner or completely circular.</p>
 <p>
+این کنترل می تواند بصورت چهار ضلعی و دایره نمایش داده شود.
 </p>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/75c76fc1-c70a-4652-8780-f6999eb417c4">
 </div>
 
-<h1>ویژگی ها</h1>
+<h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesIconAlignment : </b>Set alignment for icon. Type of value is "ContentAlignment".</li>
+<li><b>CesCircular : </b>If value set to true, button change to circular mode.</li>
+<li><b>CesTextAlignment : </b>Set alignment for text. Type of value is "ContentAlignment".</li>
+<li><b>CesShowIcon : </b>Show/Hide icon in button.</li>
+<li><b>CesShowText : </b>Show/Hide text in button.</li>
+<li><b>CesIcon : </b>Select an image as icon to show in button.</li>
+<li><b>CesColorTemplate : </b>Value must be selected from "ColorTemplateEnum" to set predefined color for button.</li>
+<li><b>CesFont : </b>Set font for button text.</li>
+<li><b>CesText : </b>Set text for button.</li>
+<li><b>CesForeColor : </b>Set fore color for text.</li>
+<li><b>CesBackColor : </b>Set background color for button.</li>
+<li><b>CesMouseOverColor : </b>Set background color for button when mouse locate on button.</li>
+<li><b>CesMouseDownColor : </b>Set background color for button when mouse click on button.</li>
+<li><b>CesBorderColor : </b>Set color for border.</li>
+<li><b>CesBorderVisible : </b>Show/Hide border.</li>
+<li><b>CesBorderThickness : </b>Define thickness for border line.</li>
+<li><b>CesBorderRadius : </b>Set radius for corner.</li>
+</ul>
+
 <ul>
 <li><b>CesIconAlignment : </b>تعیی نموقعیت آیکن.</li>
 <li><b>CesCircular : </b>اگر مقدار این ویژگی برابر true باشد دکمه بصورت دایره نمایش داده خواهد شد.</li>
@@ -29,8 +50,9 @@
 <li><b>CesBorderRadius : </b>شعاع گوشه های دکمه.</li>
 </ul>
 
-<h1>لیست شمارشی ColorTemplateEnum</h1>
 </div>
+
+<h1>ColorTemplateEnum</h1>
 
 ```csharp
 public enum ColorTemplateEnum
@@ -39,10 +61,17 @@ public enum ColorTemplateEnum
     Black,
     Dark,
     Gray,
+    Silver,
+    Light,
     Green,
     Blue,
+    LightSky,
     Red,
+    Tomato,
     Orange,
     Yellow,
+    Gold,
+    Purple,
+    Olive,
 }
 ```

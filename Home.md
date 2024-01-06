@@ -13,6 +13,29 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 06 Jan 2024</h1>
+
+New
+
+> CesTextBox
+1. Add Clear method to clear input text.
+
+> CesCheckBox
+1. Add event when value changes.
+
+Fix
+
+> CesTextBox
+1. Rename CesText property to Text.
+
+> CesRoundedButton
+1. Change default font.
+
+> CesForm
+1. Fix Bug when form type changes.
+
+
+***
 <h1>Update : 05 Jan 2024</h1>
 
 Fix

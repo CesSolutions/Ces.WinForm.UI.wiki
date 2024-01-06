@@ -28,6 +28,15 @@
 
 </div>
 
+<h1 dir="rtl">Events / رویدادها</h1>
+<ul>
+<li><b>CesCheckBoxValueChanged : </b>Raises when user change state of control.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesCheckBoxValueChanged : </b>زمانی که کاربر وضعیت کنترل را تغییر بدهد این رویداد اجرا خواهد شد.</li>
+</ul>
+
 <h1>CesCheckBoxSizeEnum</h1>
 
 ```csharp

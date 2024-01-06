@@ -19,10 +19,21 @@
 <li><b>CesBorderOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesInputType : </b>نوع مقدار ورودی توسط کاربر که می تواند یکی از مقادیر شمارشی CesInputTypeEnum باشد</li>
-<li><b>CesText : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
+<li><b>Text : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
 </ul>
 
 </div>
+
+<h1 dir="rtl">Methods / متدها</h1>
+
+<ul>
+<li><b>Clear : </b>By calling this method you can clear "Text" property value.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>Clear : </b>اجرای این متد مقدار Text در کنترل را حذف خواهد کرد.</li>
+</ul>
+
 
 ```csharp
 public enum CesInputTypeEnum

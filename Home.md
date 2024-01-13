@@ -13,6 +13,64 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 13 Jan 2024</h1>
+
+New
+
+> CesMessageBoxComponent
+1. Add to component tray and configure dialog box in design time then use by calling Show() method.
+
+> CesNotificationComponent
+1. Add to component tray and configure dialog box in design time then by calling Show() method.
+
+> CesCheckBox
+1. Add event when value changes.
+
+> CesTextBox
+1. Add Copy & Paste & Clear button.
+
+> CesForm
+1. Resize form by dragging resize symbol at right-bottom of form.
+2. Add CesShowResizeIcon property.
+3. Enable borders and title to change form size by double click.
+
+> CesComboBox
+1. Add CesDatSource and remove CesDataSource<> method.
+
+> CesGridView
+1. Add CesDatSource and remove CesDataSource<> method.
+
+Fix
+
+> CesNotification
+1. CesNotificationBox namespace renamed to CesNotification.
+2. Remove size property in option.
+3. Fix Bugs.
+
+> CesMessageBox
+1. Change default value to show buttons with text only.
+
+> CesControlBase
+1. Fix bug when arrange child container
+
+> CesTextBox
+1. Fix Bug.
+
+> CesRoundedButton
+1. Change default font.
+
+> CesForm
+1. Fix Bug when form type changes.
+
+> CesComboBox
+1. fix bug and better performance.
+
+> CesGridView
+1. Fix Bug.
+
+
+***
+
 <h1>Update : 07 Jan 2024</h1>
 
 New

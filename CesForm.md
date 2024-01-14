@@ -9,6 +9,24 @@
 
 <h1>Properties / ویژگی ها</h1>
 <ul dir="ltr">
+<li><b>CesShowResizeIcon : </b></li>
+<li><b>CesOptionButton: </b></li>
+<li><b>CesOptionButtonVisible: </b></li>
+<li><b>CesTitleVisible: </b></li>
+<li><b>CesTitleFont: </b></li>
+<li><b>CesTitleColor: </b></li>
+<li><b>CesTitle: </b></li>
+<li><b>CesControlBoxVisible: </b></li>
+<li><b>CesExitButtonVisible: </b></li>
+<li><b>CesMaximizeButtonVisible: </b></li>
+<li><b>CesMinimizeButtonVisible: </b></li>
+<li><b>CesBorderVisible: </b></li>
+<li><b>CesBorderColor: </b></li>
+<li><b>CesBorderThickness: </b></li>
+<li><b>CesFormType: </b></li>
+</ul>
+
+<ul>
 <li><b>CesShowResizeIcon : </b>اگر مقدار این ویژگی برابر true باشد یک مثلث کوچک در قسمت پایین-راست فرم نمایش داده خواهد شد و کاربر می تواند برای تغییر اندازه فرم استفاده کند.</li>
 <li><b>CesOptionButton: </b>این ویژگی تمامی خواص یک دکمه را در اختیار میگذارد تا بتواند پیکربندی لازم را انجام داد</li>
 <li><b>CesOptionButtonVisible: </b>امکان نمایش/ عدم نمایش دکمه Optionsدر گوشه سمت چپ و بالای فرم.</li>
@@ -25,23 +43,11 @@
 <li><b>CesBorderThickness: </b>تعیین ضخامت برای حاشیه فرم.</li>
 <li><b>CesFormType: </b>تعیین نوع فرم که باید یکی از نوع های شمارشی CesFormTypeEnum باشد.</li>
 </ul>
+</div>
 
-<ul>
-<li><b>CesOptionButton: </b>این ویژگی تمامی خواص یک دکمه را در اختیار میگذارد تا بتواند پیکربندی لازم را انجام داد</li>
-<li><b>CesOptionButtonVisible: </b>امکان نمایش/ عدم نمایش دکمه Optionsدر گوشه سمت چپ و بالای فرم.</li>
-<li><b>CesTitleVisible: </b>امکان نمایش/عدم نمایش عنوان فرم.</li>
-<li><b>CesTitleFont: </b>تعیین فونت برای عنوان فرم</li>
-<li><b>CesTitleColor: </b>رنگ متن عنوان فرم.</li>
-<li><b>CesTitle: </b>متن عنوان فرم.</li>
-<li><b>CesControlBoxVisible: </b>نمایش / عدم نمایش دکمه های کنترلی فرم.</li>
-<li><b>CesExitButtonVisible: </b>نمایش / عدم نمایش دکمه خروج فرم.</li>
-<li><b>CesMaximizeButtonVisible: </b>نمایش / عدم نمایش دکمه Maximize.</li>
-<li><b>CesMinimizeButtonVisible: </b>نمایش / عدم نمایش دکمه Minimize.</li>
-<li><b>CesBorderVisible: </b>نمایش / عدم نمایش حاشیه فرم.</li>
-<li><b>CesBorderColor: </b>تعیین رنگ حاشیه فرم.</li>
-<li><b>CesBorderThickness: </b>تعیین ضخامت برای حاشیه فرم.</li>
-<li><b>CesFormType: </b>تعیین نوع فرم که باید یکی از نوع های شمارشی CesFormTypeEnum باشد.</li>
-</ul>
+<div align="center">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/f20e2c57-9b7e-4da4-8770-9c50e746505b"/>
+<p>Resizing Triangle in Bottom-Right position</p>
 </div>
 
 <h1>CesFormTypeEnum</h1>

@@ -19,7 +19,7 @@
 <li><b>CesBorderOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesInputType : </b>نوع مقدار ورودی توسط کاربر که می تواند یکی از مقادیر شمارشی CesInputTypeEnum باشد</li>
-<li><b>Text : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
+<li><b>CesText : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
 </ul>
 
 </div>

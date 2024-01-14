@@ -14,12 +14,14 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 
 <h1>Properties / ویژگی ها</h1>
 <ul dir="ltr">
+<li><b>CesDataSource : </b>Assign data source to control.</li>
 <li><b>CesEnableFiltering : </b>Value must be selected from "CesGridFilterActionModeEnum". Elements of this enum define which mouse click can open filter or sort dialog.</li>
 <li><b>CesSetAppearance : </b>If set value to true, control automatically set some UI properties according to "CesUserDarkHeader" property</li>
 <li><b>CesUseDarkHeader : </b>If set value to true, column and row header change to dark mode.</li>
 </ul>
 
 <ul>
+<li><b>CesDataSource : </b>لیست داده ها باید از طریق این ویژگی به کنترل ارسال گردد.</li>
 <li><b>CesEnableFiltering : </b>این ویژگی امکان فیلتر کردن و مرتب کردن اطلاعات گرد را فراهم خواهد کرد و می تواند یک از گزینه های لیست شمارشی CesGridFilterActionModeEnum باشد.</li>
 <li><b>CesSetAppearance : </b>اگر مقدار این ویژگی برابر true باشد، کنترل ظاهر پیش فرض را تغییر خواهد داد.</li>
 <li><b>CesUseDarkHeader : </b>اگر مقدار این ویژگی برابر true باشد، در تنظیم ظاهر کنترل، عنوان ستون و سطر تیره خواهد شد.</li>
@@ -42,10 +44,6 @@ public enum CesGridFilterActionModeEnum
 }
 ```
 
-<h1>CesDataSource</h1>
-<p dir="ltr">For using new features it is necessary to send data to control by use of this method.</p>
-<p dir="rtl">جهت استفاده از ویژگی فیلترینگ باید اطلاعات لیستی از یک کلاس باشد. در مثال یک نمونه جهت آموزش ارائه شده است.</p>
-
 ```csharp
 public class MyData
 {
@@ -57,7 +55,7 @@ public class MyData
 }
 
 IList<MyData> source = new List<MyData>();
-dgv.CesDataSource<MyData>(mainData);
+dgv.CesDataSource = mainData;
 ```
 <div dir="rtl">
 <h1>Icons / آیکن ها</h1>

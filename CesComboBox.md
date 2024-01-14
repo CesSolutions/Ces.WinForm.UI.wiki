@@ -13,6 +13,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 
 <h1>Properties / ویژگی ها</h1>
 <ul dir="ltr">
+<li><b>CesDataSource : </b>Assign data source to show in popup window.</li>
 <li><b>CesItemHeight : </b>Set each item height.</li>
 <li><b>CesImageWidth : </b>Set image width in each item.</li>
 <li><b>CesShowIndicator : </b>If set value to true, when user move mouse over items, instead of highlight the item, shows an indictor next to item.</li>
@@ -26,6 +27,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 </ul>
 
 <ul>
+<li><b>CesDataSource: </b>تخصیص لیستی از داده ها جهت نمایش در منوی باز شونده.</li>
 <li><b>CesItemHeight : </b>ارتفاع آیتم ها.</li>
 <li><b>CesImageWidth : </b>عرض تصویر هر آیتم.</li>
 <li><b>CesShowIndicator : </b>نمایش نشانگر رنگی در کنار آیتمی که ماوس روی آن قرار گیرد. در این مواقع آیتم Highlight نخواهد شد.</li>
@@ -130,7 +132,7 @@ public partial class Form1 : Form
         source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
         source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item ", null, Image.FromFile(@"E:\Icon\24\002-question.png")));
 
-        this.cesSimpleComboBox1.CesSource = source;
+        this.cesSimpleComboBox1.CesDataSource = source;
     }
 }
 ```
@@ -160,7 +162,7 @@ public partial class Form1 : Form
         source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item4"));
         source.Add(new Ces.WinForm.UI.CesComboBox.CesSimpleComboBoxItem("item5"));
 
-        this.cesSimpleComboBox1.CesSource = source;
+        this.cesSimpleComboBox1.CesDataSource = source;
     }
 }
 ```

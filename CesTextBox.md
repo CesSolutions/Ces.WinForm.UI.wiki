@@ -4,7 +4,7 @@
 <p>کنترل دریافت مقادیر متنی از کاربر با فرمت های مختلف. همچنین جهت استفاده از این کنترل می توانید از ویژگی نمایش عنوان متنی و آیکن نیز استفاده کنید و نیاز به استفاده از کنترل های اضافه دیگر نمی باشد.</p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/d72ce734-709d-42dc-aa4b-38428234c84f">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/2a407479-7532-4ec3-aee2-db014b9b5403">
 </div>
 
 <h1>Properties / ویژگی های</h1>

@@ -1,4 +1,6 @@
-<h1 dir="rtl">Description / توضیح<h1/>
+<h1 dir="rtl">Description / توضیح</h1>
+
+<a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesMessageBox">CesMessageBox</a>
 
 <p>
 By adding this control on the form, an icon will be added to the "Component Tray". After that, in the "Properties" window, you can make the desired settings to display the message, and by calling the "Show" method, the message box will be displayed with the desired settings. By using this control, you can prepare the various message boxes in a form and display the message to the user by calling the Show method.

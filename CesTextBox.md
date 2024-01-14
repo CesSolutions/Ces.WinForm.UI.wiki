@@ -27,11 +27,11 @@
 <h1 dir="rtl">Methods / متدها</h1>
 
 <ul>
-<li><b>Clear : </b>By calling this method you can clear "Text" property value.</li>
+<li><b>Clear : </b>By calling this method you can clear "CesText" property value.</li>
 </ul>
 
 <ul dir="rtl">
-<li><b>Clear : </b>اجرای این متد مقدار Text در کنترل را حذف خواهد کرد.</li>
+<li><b>Clear : </b>اجرای این متد مقدار CesText در کنترل را حذف خواهد کرد.</li>
 </ul>
 
 

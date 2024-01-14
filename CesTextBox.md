@@ -13,6 +13,9 @@
 <li><b>CesTitleOptions : </b>To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a></li>
 <li><b>CesInputType : </b>Value must be selected from "CesInputTypeEnum".</li>
 <li><b>CesText : </b>Get/Set string value of control.</li>
+<li><b>CesShowCopyButton : </b>Show/Hide "Copy" button to put text from clipboard.</li>
+<li><b>CesShowPasteButton : </b>Show/Hide "Paste" button to get text from clipboard.</li>
+<li><b>CesShowClearButton : </b>Show/Hide "Clear" button to clear input text.</li>
 </ul>
 
 <ul>
@@ -20,6 +23,9 @@
 <li><b>CesTitleOptions : </b>جهت بررسی ویژگی های این بخش به To see detail of this section visit <a href="https://github.com/CesSolutions/Ces.WinForm.UI/wiki/CesControlBase">CesControlBase</a> رجوع کنید</li>
 <li><b>CesInputType : </b>نوع مقدار ورودی توسط کاربر که می تواند یکی از مقادیر شمارشی CesInputTypeEnum باشد</li>
 <li><b>CesText : </b>این متغیر مقدار متن درج شده در کنترل را نگهداری و در صورت درخواست بر می گرداند.</li>
+<li><b>CesShowCopyButton : </b>نمایش / عدم نمایش دکمه Copy جهت ارسال متن داخل کنترل به حافظه.</li>
+<li><b>CesShowPasteButton : </b>نمایش / عدم نمایش دکمه Paste جهت دریافت متن ازحافظه و قرار دادن آن در کنترل.</li>
+<li><b>CesShowClearButton : </b>نمایش / عدم نمایش دکمه Clear جهت پاک کردن متن داخل کنترل.</li>
 </ul>
 
 </div>

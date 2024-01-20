@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 20 Jan 2024</h1>
+
+Fix
+
+> CesComboBox
+1. Fix bug. When CesDataSource was equal to null, an exception occured. Now it is possible.
+
+
+***
+
 <h1>Update : 13 Jan 2024</h1>
 
 New

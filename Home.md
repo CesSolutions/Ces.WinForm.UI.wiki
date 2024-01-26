@@ -13,6 +13,23 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 26 Jan 2024</h1>
+
+Fix
+
+1. Change control border color to silver when Enabled property set to false. This applied to all controls that inherited from CesControlBase.
+
+> CesComboBox
+1. Disable extra border in popup.
+
+> CesTextBox
+1. Fix bug. CesText property setter works better.
+
+> CesGidView
+1. Fix bug when CesDataSource is null.
+
+***
+
 <h1>Update : 20 Jan 2024</h1>
 
 Fix

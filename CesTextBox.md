@@ -16,6 +16,7 @@
 <li><b>CesShowCopyButton : </b>Show/Hide "Copy" button to put text from clipboard.</li>
 <li><b>CesShowPasteButton : </b>Show/Hide "Paste" button to get text from clipboard.</li>
 <li><b>CesShowClearButton : </b>Show/Hide "Clear" button to clear input text.</li>
+<li><b>CesTextAlignment : </b>Set input text alignment. The value must be a member of HorizontalAlignment.</li>
 </ul>
 
 <ul>
@@ -26,6 +27,7 @@
 <li><b>CesShowCopyButton : </b>نمایش / عدم نمایش دکمه Copy جهت ارسال متن داخل کنترل به حافظه.</li>
 <li><b>CesShowPasteButton : </b>نمایش / عدم نمایش دکمه Paste جهت دریافت متن ازحافظه و قرار دادن آن در کنترل.</li>
 <li><b>CesShowClearButton : </b>نمایش / عدم نمایش دکمه Clear جهت پاک کردن متن داخل کنترل.</li>
+<li><b>CesTextAlignment : </b>تنظیم تراز افقی متن ورودی. مقدار این ویژگی باید یکی از اعضای HorizontalAlignment باشد.</li>
 </ul>
 
 </div>

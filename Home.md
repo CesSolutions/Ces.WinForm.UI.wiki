@@ -13,6 +13,36 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 30 Apr 2024</h1>
+
+New Features
+> CesTextBox
+1. Add CesTextAlignment to set input text alignment.
+
+Fix
+
+1. Refactoring codes.
+
+> CesButton
+1. Change color when control is disabled.
+
+> CesRoundedButton
+1. Change color when control is disabled.
+
+> ConterolBase
+1. Fix bugs.
+
+> CesTextBox
+1. Set new icons for Copy, Paste, Clear when mouse move enter ot leave control.
+
+> CesComboBox
+1. Fix bugx.
+
+> CesGridView
+1. Fix bugs.
+
+***
+
 <h1>Update : 26 Jan 2024</h1>
 
 Fix

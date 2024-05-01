@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 1 May 2024</h1>
+
+Fix
+
+> CesControlBase
+1. Important bugs fixed.
+
+***
+
 <h1>Update : 30 Apr 2024</h1>
 
 New Features

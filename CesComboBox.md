@@ -8,7 +8,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 </p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/ebe0de40-83bf-4478-9944-cc3f7ea2565f">
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/bcd796b7-fa01-49c6-9703-b16cc9759b11">
 </div>
 
 <h1>Properties / ویژگی ها</h1>
@@ -24,6 +24,8 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesSelectedItem : </b>Get selected item.</li>
 <li><b>CesAdjustPopupToParentWidth : </b>If set value to true, popup width will be set to control width.</li>
 <li><b>CesShowClearButton : </b>Show/Hide clear button inside the control.</li>
+<li><b>CesShowAddItemButton : </b>Show/Hide Add Item button inside the control. User can add codes for CesAddItemClicked.</li>
+<li><b>CesShowReloadDataButton : </b>Show/Hide Reload Data button inside the control. User can add codes for CesReloadDataClicked.</li>
 </ul>
 
 <ul>
@@ -38,6 +40,8 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesSelectedItem : </b>آیتم انتخاب شده از نوع CesSimpleComboBox.</li>
 <li><b>CesAdjustPopupToParentWidth : </b>نمایش منوی بازشوند با عرض هم تراز با کنترل. در این مواقع اندازه تعیین شده اعمال نخواهد شد.</li>
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
+<li><b>CesShowAddItemButton : </b>امکان نمایش دکمه افزودن آیتم. کاربر می تواند در رویداد CesAddItemClicked کد نویسی کند.</li>
+<li><b>CesShowReloadDataButton : </b>امکان نمایش دکمه بارگذاری اطلاعات. کاربر می تواند در رویداد CesReloadDataClicked کد نویسی کند.</li>
 </ul>
 
 <h1>CesComboBoxItem</h1>
@@ -98,14 +102,30 @@ Each item of "CesComboBox" get its data by following structure:
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>
+
 <ul>
 <li><b>CesSelectedItemChanged : </b>Raises event if user click on each item.</li>
+</ul>
+
+<ul>
+<li><b>CesAddItemClicked : </b>User can assign codes to this event to add event to data source</li>
+</ul>
+
+<ul>
+<li><b>CesReloadDataClicked : </b>User can reload data according to his need.</li>
 </ul>
 
 <ul dir="rtl">
 <li><b>CesSelectedItemChanged : </b>اگر کاربر یک آیتم از کمبو را انتخاب کنداین رویداد اجرا می شود.</li>
 </ul>
 
+<ul dir="rtl">
+<li><b>CesAddItemClicked : </b>امکان کدنویسی جهت افزودن اطلاعات به منبع داده با توجه به نیاز کاربر.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesReloadDataClicked : </b>امکان کدنویسی جهت بازنشانی اطلاعات با توجه به نیاز کاربر.</li>
+</ul>
 
 <h1 dir="rtl">Example / مثال</h1>
 

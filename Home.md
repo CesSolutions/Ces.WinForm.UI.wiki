@@ -17,6 +17,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 New Features
 
+> CesComboBox
+1. Add new events "CesReloadDataClicked" & "CesAddItemClicked" with button inside control to decrease number of controls on forms.
+
+
+***
+
+<h1>Update : 23 June 2024</h1>
+
+New Features
+
 > CesForm
 1. Add "FormState" to set Maximize, Minimize and Normal state of form.
 

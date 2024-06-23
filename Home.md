@@ -13,6 +13,37 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 23 June 2024</h1>
+
+New Features
+
+> CesForm
+1. Add "FormState" to set Maximize, Minimize and Normal state of form.
+
+Fix
+
+> CesControlBase
+1. Fix Bugs.
+
+> CesLable
+1. Set deafult margin to 3.
+
+> CesRoundedButton
+1. Set deafult margin to 3.
+
+> CesComboBox
+1. Fix bugs. Search item regardless of case-sensitive.
+2. Set deafult margin to 3.
+
+> CesGridView
+1. Fix bugs. Maximize and Normal size no longer cover taskbar.
+2. Set border to none.
+
+> CesForm
+1. Fix bug. Now maximizing form never cover taskbar.
+
+***
+
 <h1>Update : 1 May 2024</h1>
 
 Fix

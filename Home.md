@@ -13,13 +13,21 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 6 Jule 2024</h1>
+
+New
+
+> CesNavigationBar
+1. Navigate between rows of **CesGridView** with standard buttons.
+
+***
+
 <h1>Update : 26 June 2024</h1>
 
 Fix
 
 > CesTextBox
 1. Fix Bugs. Backspace button now works when input type set to Number.
-
 
 ***
 
@@ -29,7 +37,6 @@ New Features
 
 > CesComboBox
 1. Add new events "CesReloadDataClicked" & "CesAddItemClicked" with button inside control to decrease number of controls on forms.
-
 
 ***
 

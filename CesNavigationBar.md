@@ -70,34 +70,41 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 
 <h1 dir="rtl">Events / رویدادها</h1>
 
+<p dir="ltr">
+Buttons which have not event, has default behavior.
+</p>
+<p>
+دکمه هایی که دارای رویداد نیستند دارای رفتار پیش فرض هستند.
+</p>
+
 <ul dir="ltr">
-<li><b>CesHelpButtonClicked: </b></li>
-<li><b>CesFilterButtonClicked: </b></li>
-<li><b>CesSortButtonClicked: </b></li>
-<li><b>CesNewButtonClicked: </b></li>
-<li><b>CesDeleteButtonClicked: </b></li>
-<li><b>CesLoadButtonClicked: </b></li>
-<li><b>CesExportButtonClicked: </b></li>
+<li><b>CesHelpButtonClicked: </b>If user click on help button, this event raises.</li>
+<li><b>CesFilterButtonClicked: </b>If user click on filter button, this event raises.</li>
+<li><b>CesSortButtonClicked: </b>If user click on sort button, this event raises.</li>
+<li><b>CesNewButtonClicked: </b>If user click on new button, this event raises.</li>
+<li><b>CesDeleteButtonClicked: </b>If user click on delete button, this event raises.</li>
+<li><b>CesLoadButtonClicked: </b>If user click on load button, this event raises.</li>
+<li><b>CesExportButtonClicked: </b>If user click on export button, this event raises.</li>
 </ul>
 
 <ul>
-<li><b>CesHelpButtonClicked: </b></li>
-<li><b>CesFilterButtonClicked: </b></li>
-<li><b>CesSortButtonClicked: </b></li>
-<li><b>CesNewButtonClicked: </b></li>
-<li><b>CesDeleteButtonClicked: </b></li>
-<li><b>CesLoadButtonClicked: </b></li>
-<li><b>CesExportButtonClicked: </b></li>
+<li><b>CesHelpButtonClicked: </b>اگر کاربر روی دکمه help کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesFilterButtonClicked: </b>اگر کاربر روی دکمه Filter کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesSortButtonClicked: </b>اگر کاربر روی دکمه Sort کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesNewButtonClicked: </b>اگر کاربر روی دکمه New کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesDeleteButtonClicked: </b>اگر کاربر روی دکمه Delete کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesLoadButtonClicked: </b>اگر کاربر روی دکمه Load کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesExportButtonClicked: </b>اگر کاربر روی دکمه Export کلیک کند این رویداد اجرا خواهد شد.</li>
 </ul>
 
 <h1 dir="rtl">Methods / متدها</h1>
 
 <ul dir="ltr">
-<li><b>GoTo: </b></li>
+<li><b>GoTo: </b>By calling this method and pass row number, you can navigate between rows.</li>
 </ul>
 
 <ul>
-<li><b>GoTo: </b></li>
+<li><b>GoTo: </b>با صدا زدن این متد و ارسال شماره ردیف مورد نظر، می توانید بین ردیف ها جابجا شد.</li>
 </ul>
 
 <div align="center" >

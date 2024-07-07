@@ -39,12 +39,12 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </ul>
 
 <div align="center" >
-<p><u>CesIconMode</u></p>
+<p><u>Icon Mode</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/fae2e026-ef58-4224-b86c-7cca14f675e9">
 </div>
 
 <div align="center" >
-<p><u>CesImageScaling</u></p>
+<p><u>Image Scaling</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/689ca6dc-f1b0-481c-b865-2eedb1ca93a4">
 </div>
 
@@ -108,6 +108,6 @@ Buttons which have not event, has default behavior. For example, navigation butt
 </ul>
 
 <div align="center" >
-<p><u>Final Sample</u></p>
+<p><u>Sample</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e745c831-7fb8-4ca0-94e6-59345d084264">
 </div>

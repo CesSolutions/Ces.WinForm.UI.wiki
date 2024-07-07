@@ -10,3 +10,44 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 <div align="center" >
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/0d1633ca-417a-4684-8065-d669c13dd14b">
 </div>
+
+<h1>Properties / ویژگی ها</h1>
+<ul dir="ltr">
+<li><b>CesShowHelpSection: </b></li>
+<li><b>CesShowNavigationSection: </b></li>
+<li><b>CesShowDataSection: </b></li>
+<li><b>CesShowOperationSection: </b></li>
+<li><b>CesShowMiscSection: </b></li>
+<li><b>CesShowDataSeparator: </b></li>
+<li><b>CesShowOperationSeparator: </b></li>
+<li><b>CesGridView: </b></li>
+<li><b>CesIconMode: </b></li>
+<li><b>CesImageScaling: </b></li>
+<li><b>CesShowFilterButton: </b></li>
+<li><b>CesShowSortButton: </b></li>
+<li><b>CesShowNewButton: </b></li>
+<li><b>CesShowDeleteButton: </b></li>
+<li><b>CesShowLoadButton: </b></li>
+<li><b>CesShowFullScreenButton: </b></li>
+<li><b>CesShowExportButton: </b></li>
+</ul>
+
+<ul>
+<li><b>CesShowHelpSection: </b></li>
+<li><b>CesShowNavigationSection: </b></li>
+<li><b>CesShowDataSection: </b></li>
+<li><b>CesShowOperationSection: </b></li>
+<li><b>CesShowMiscSection: </b></li>
+<li><b>CesShowDataSeparator: </b></li>
+<li><b>CesShowOperationSeparator: </b></li>
+<li><b>CesGridView: </b></li>
+<li><b>CesIconMode: </b></li>
+<li><b>CesImageScaling: </b></li>
+<li><b>CesShowFilterButton: </b></li>
+<li><b>CesShowSortButton: </b></li>
+<li><b>CesShowNewButton: </b></li>
+<li><b>CesShowDeleteButton: </b></li>
+<li><b>CesShowLoadButton: </b></li>
+<li><b>CesShowFullScreenButton: </b></li>
+<li><b>CesShowExportButton: </b></li>
+</ul>

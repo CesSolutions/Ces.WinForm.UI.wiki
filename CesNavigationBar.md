@@ -85,5 +85,6 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </ul>
 
 <div align="center" >
+<p><u>Final Sample</u></p>
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e745c831-7fb8-4ca0-94e6-59345d084264">
 </div>

@@ -12,6 +12,12 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </div>
 
 <h1>Properties / ویژگی ها</h1>
+
+<div align="center" >
+<p><u>Button Sections</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/e9bfb03c-e740-4ef4-a6d2-e7e74c2dd355">
+</div>
+
 <ul dir="ltr">
 <li><b>CesShowHelpSection: </b></li>
 <li><b>CesShowNavigationSection: </b></li>
@@ -31,6 +37,16 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 <li><b>CesShowFullScreenButton: </b></li>
 <li><b>CesShowExportButton: </b></li>
 </ul>
+
+<div align="center" >
+<p><u>CesIconMode</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/fae2e026-ef58-4224-b86c-7cca14f675e9">
+</div>
+
+<div align="center" >
+<p><u>CesImageScaling</u></p>
+<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/689ca6dc-f1b0-481c-b865-2eedb1ca93a4">
+</div>
 
 <ul>
 <li><b>CesShowHelpSection: </b></li>

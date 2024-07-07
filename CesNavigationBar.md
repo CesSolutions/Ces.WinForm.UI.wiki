@@ -51,3 +51,35 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 <li><b>CesShowFullScreenButton: </b></li>
 <li><b>CesShowExportButton: </b></li>
 </ul>
+
+<h1 dir="rtl">Events / رویدادها</h1>
+
+<ul dir="ltr">
+<li><b>CesHelpButtonClicked: </b></li>
+<li><b>CesFilterButtonClicked: </b></li>
+<li><b>CesSortButtonClicked: </b></li>
+<li><b>CesNewButtonClicked: </b></li>
+<li><b>CesDeleteButtonClicked: </b></li>
+<li><b>CesLoadButtonClicked: </b></li>
+<li><b>CesExportButtonClicked: </b></li>
+</ul>
+
+<ul>
+<li><b>CesHelpButtonClicked: </b></li>
+<li><b>CesFilterButtonClicked: </b></li>
+<li><b>CesSortButtonClicked: </b></li>
+<li><b>CesNewButtonClicked: </b></li>
+<li><b>CesDeleteButtonClicked: </b></li>
+<li><b>CesLoadButtonClicked: </b></li>
+<li><b>CesExportButtonClicked: </b></li>
+</ul>
+
+<h1 dir="rtl">Methods / متدها</h1>
+
+<ul dir="ltr">
+<li><b>GoTo: </b></li>
+</ul>
+
+<ul>
+<li><b>GoTo: </b></li>
+</ul>

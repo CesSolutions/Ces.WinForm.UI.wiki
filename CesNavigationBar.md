@@ -19,23 +19,23 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </div>
 
 <ul dir="ltr">
-<li><b>CesShowHelpSection: </b></li>
-<li><b>CesShowNavigationSection: </b></li>
-<li><b>CesShowDataSection: </b></li>
-<li><b>CesShowOperationSection: </b></li>
-<li><b>CesShowMiscSection: </b></li>
-<li><b>CesShowDataSeparator: </b></li>
-<li><b>CesShowOperationSeparator: </b></li>
-<li><b>CesGridView: </b></li>
-<li><b>CesIconMode: </b></li>
-<li><b>CesImageScaling: </b></li>
-<li><b>CesShowFilterButton: </b></li>
-<li><b>CesShowSortButton: </b></li>
-<li><b>CesShowNewButton: </b></li>
-<li><b>CesShowDeleteButton: </b></li>
-<li><b>CesShowLoadButton: </b></li>
-<li><b>CesShowFullScreenButton: </b></li>
-<li><b>CesShowExportButton: </b></li>
+<li><b>CesShowHelpSection: </b>Show/Hide help section.</li>
+<li><b>CesShowNavigationSection: </b>Show/Hide navigation section.</li>
+<li><b>CesShowDataSection: </b>Show/Hide data section.</li>
+<li><b>CesShowOperationSection: </b>Show/Hide operation section.</li>
+<li><b>CesShowMiscSection: </b>Show/Hide misc. section.</li>
+<li><b>CesShowDataSeparator: </b>Show/Hide data separation line.</li>
+<li><b>CesShowOperationSeparator: </b>Show/Hide operation separation line.</li>
+<li><b>CesGridView: </b>Value of this property shall be "CesGrisView" control.</li>
+<li><b>CesIconMode: </b>Value of this property shall be member of "CesIconModeEnum".</li>
+<li><b>CesImageScaling: </b>Value of this property shall be "None/FitToSize"</li>
+<li><b>CesShowFilterButton: </b>Show/Hide filter button.</li>
+<li><b>CesShowSortButton: </b>Show/Hide sort button.</li>
+<li><b>CesShowNewButton: </b>Show/Hide new button.</li>
+<li><b>CesShowDeleteButton: </b>Show/Hide delete button.</li>
+<li><b>CesShowLoadButton: </b>Show/Hide load button.</li>
+<li><b>CesShowFullScreenButton: </b>Show/Hide full-screen button.</li>
+<li><b>CesShowExportButton: </b>Show/Hide export button.</li>
 </ul>
 
 <div align="center" >
@@ -49,32 +49,32 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </div>
 
 <ul>
-<li><b>CesShowHelpSection: </b></li>
-<li><b>CesShowNavigationSection: </b></li>
-<li><b>CesShowDataSection: </b></li>
-<li><b>CesShowOperationSection: </b></li>
-<li><b>CesShowMiscSection: </b></li>
-<li><b>CesShowDataSeparator: </b></li>
-<li><b>CesShowOperationSeparator: </b></li>
-<li><b>CesGridView: </b></li>
-<li><b>CesIconMode: </b></li>
-<li><b>CesImageScaling: </b></li>
-<li><b>CesShowFilterButton: </b></li>
-<li><b>CesShowSortButton: </b></li>
-<li><b>CesShowNewButton: </b></li>
-<li><b>CesShowDeleteButton: </b></li>
-<li><b>CesShowLoadButton: </b></li>
-<li><b>CesShowFullScreenButton: </b></li>
-<li><b>CesShowExportButton: </b></li>
+<li><b>CesShowHelpSection: </b>نمایش/عدم نمایش بخش helo.</li>
+<li><b>CesShowNavigationSection: </b>نمایش/عدم نمایش بخش navigation.</li>
+<li><b>CesShowDataSection: </b>نمایش/عدم نمایش بخش data.</li>
+<li><b>CesShowOperationSection: </b>نمایش/عدم نمایش بخش operation.</li>
+<li><b>CesShowMiscSection: </b>نمایش/عدم نمایش بخش misc.</li>
+<li><b>CesShowDataSeparator: </b>نمایش/عدم نمایش خط جدایش بخش helo.</li>
+<li><b>CesShowOperationSeparator: </b>نمایش/عدم نمایش خط جدایش بخش helo.</li>
+<li><b>CesGridView: </b>مقدار این ویژگی باید یک کنترل از نوع CesGridView باشد.</li>
+<li><b>CesIconMode: </b>مقدار این ویژگی باید یکی از اعضای شمارشی CesIconMode باشد.</li>
+<li><b>CesImageScaling: </b>مقدار این ویژگی باید None/FitToSize باشد.</li>
+<li><b>CesShowFilterButton: </b>نمایش/عدم نمایش دکمه filter.</li>
+<li><b>CesShowSortButton: </b>نمایش/عدم نمایش دکمه sort.</li>
+<li><b>CesShowNewButton: </b>نمایش/عدم نمایش دکمه new.</li>
+<li><b>CesShowDeleteButton: </b>نمایش/عدم نمایش دکمه delete.</li>
+<li><b>CesShowLoadButton: </b>نمایش/عدم نمایش دکمه load.</li>
+<li><b>CesShowFullScreenButton: </b>نمایش/عدم نمایش دکمه full-screen.</li>
+<li><b>CesShowExportButton: </b>نمایش/عدم نمایش دکمه export.</li>
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>
 
 <p dir="ltr">
-Buttons which have not event, has default behavior.
+Buttons which have not event, has default behavior. For example, navigation button is used to navigate between rows and full-screen button open grid in a separate and full-screen windows.
 </p>
 <p>
-دکمه هایی که دارای رویداد نیستند دارای رفتار پیش فرض هستند.
+دکمه هایی که دارای رویداد نیستند دارای رفتار پیش فرض هستند. برای مثال دکمه های بخش Navigaton جهت جابجایی بین ردیف ها استفاده میشود و دکمه FullScreen جدول را در یک پنجره جداگانه و تمام صفحه نمایش میدهد.
 </p>
 
 <ul dir="ltr">

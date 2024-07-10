@@ -12,6 +12,16 @@ This project has been designed to create "Windows Form Application" UI component
 </div>
 
 ***
+
+<h1>Update : 10 Jule 2024</h1>
+
+Fix
+
+> CesNavigationBar
+1. Fix bug: now visibility of items is based on section visibility.
+
+***
+
 <h1>Update : 6 Jule 2024</h1>
 
 New

@@ -13,6 +13,28 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 20 July 2024</h1>
+
+New Features
+
+> CesComboBox
+1. Add "CesSelectedValueMember" & "cesSelectedDisplayMember" to get value from "CesSelectedItem".
+2. Add generic method "CesSelectedValue" to get property value of selected item.
+
+> CesNavigationBar
+1. Add Edit button.
+
+Fix
+
+> CesComboBox
+1. Fix Bugs
+
+> CesForm
+1. Set default value of "CesShowResizeIcon" to false.
+2. Fix some small bugs.
+
+***
+
 <h1>Update : 10 Jule 2024</h1>
 
 Fix

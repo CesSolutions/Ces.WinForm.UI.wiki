@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 24 July 2024</h1>
+
+Fix
+
+> CesComboBox
+1. Rename method GetSelectedValue<T> to GetValue<T> to simplify that.
+2. Rename CesSelectedValueMember to CesSelectedValue
+3. Remove CesSelectedDisplayMember.
+
+***
+
 <h1>Update : 20 July 2024</h1>
 
 New Features

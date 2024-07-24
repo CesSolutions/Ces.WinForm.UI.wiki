@@ -22,6 +22,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesPopupSize : </b>Set new size for popup.</li>
 <li><b>CesSource : </b>Set source to show in combobox.</li>
 <li><b>CesSelectedItem : </b>Get selected item.</li>
+<li><b>CesSelectedValue : </b>Get selected ValueMember from CesSelectedItem.</li>
 <li><b>CesAdjustPopupToParentWidth : </b>If set value to true, popup width will be set to control width.</li>
 <li><b>CesShowClearButton : </b>Show/Hide clear button inside the control.</li>
 <li><b>CesShowAddItemButton : </b>Show/Hide Add Item button inside the control. User can add codes for CesAddItemClicked.</li>
@@ -37,7 +38,8 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesAlignToRight : </b>تراز منوی باز شوند از سمت راست کنترل.</li>
 <li><b>CesPopupSize : </b>تعیین اندازه اولیه برای منوی باز شونده.</li>
 <li><b>CesSource : </b>تخصیص یک لیست از نوع CesSimpleComboBox.</li>
-<li><b>CesSelectedItem : </b>آیتم انتخاب شده از نوع CesSimpleComboBox.</li>
+<li><b>CesSelectedItem : </b>آیتم انتخاب شده را بر می گرداند..</li>
+<li><b>CesSelectedValue : </b>مقدار ValueMember را از CesSelectedItem بر می گرداند.</li>
 <li><b>CesAdjustPopupToParentWidth : </b>نمایش منوی بازشوند با عرض هم تراز با کنترل. در این مواقع اندازه تعیین شده اعمال نخواهد شد.</li>
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
 <li><b>CesShowAddItemButton : </b>امکان نمایش دکمه افزودن آیتم. کاربر می تواند در رویداد CesAddItemClicked کد نویسی کند.</li>
@@ -99,6 +101,16 @@ Each item of "CesComboBox" get its data by following structure:
 <li><b>ImageWidth : </b>تعیین پهنای تصویر هر آیتم.</li>
 <li><b>ItemHeight : </b>ارتفاع آیتم ها.</li>
 <li><b>ItemWidth : </b>تعیین پهنای آیتم ها.</li>
+</ul>
+
+<h1 dir="rtl">Methods/ متدها</h1>
+
+<ul>
+<li><b>GetValue<T>("Property Name"): </b>A generic method, that return property value from selected item. default property is "Id" it is not necessary to define it but, defining value type is mandatory.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>GetValue<T>("Property Name"): </b>یک متد جنریک جهت دریافت مقدار یک Property از CesSelecteditem. نام Property بصورت پیش فرض Id می باشد و الزامی برای تعریف آن در پارامتر متد نیست ولی نوع مقدار برگشتی باید تعیین شود.</li>
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>

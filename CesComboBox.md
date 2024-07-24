@@ -106,11 +106,11 @@ Each item of "CesComboBox" get its data by following structure:
 <h1 dir="rtl">Methods/ متدها</h1>
 
 <ul>
-<li><b>GetValue<T>("Property Name"): </b>A generic method, that return property value from selected item. default property is "Id" it is not necessary to define it but, defining value type is mandatory.</li>
+<li><b>GetValue< T >("Property Name"): </b>A generic method, that return property value from selected item. default property is "Id" it is not necessary to define it but, defining value type is mandatory.</li>
 </ul>
 
 <ul dir="rtl">
-<li><b>GetValue<T>("Property Name"): </b>یک متد جنریک جهت دریافت مقدار یک Property از CesSelecteditem. نام Property بصورت پیش فرض Id می باشد و الزامی برای تعریف آن در پارامتر متد نیست ولی نوع مقدار برگشتی باید تعیین شود.</li>
+<li><b>GetValue< T >("Property Name"): </b>یک متد جنریک جهت دریافت مقدار یک Property از CesSelecteditem. نام Property بصورت پیش فرض Id می باشد و الزامی برای تعریف آن در پارامتر متد نیست ولی نوع مقدار برگشتی باید تعیین شود.</li>
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>

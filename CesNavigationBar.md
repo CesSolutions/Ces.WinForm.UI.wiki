@@ -8,7 +8,7 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 </p>
 
 <div align="center" >
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/c1117c38-f91d-469c-aa15-f8b768b17d77">
+<img src="https://github.com/user-attachments/assets/0ac5f7f9-6255-456e-b20c-072e214ead2d">
 </div>
 
 <h1>Properties / ویژگی ها</h1>
@@ -31,9 +31,10 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 <li><b>CesImageScaling: </b>Value of this property shall be "None/FitToSize"</li>
 <li><b>CesShowFilterButton: </b>Show/Hide filter button.</li>
 <li><b>CesShowSortButton: </b>Show/Hide sort button.</li>
-<li><b>CesShowNewButton: </b>Show/Hide new button.</li>
-<li><b>CesShowDeleteButton: </b>Show/Hide delete button.</li>
 <li><b>CesShowLoadButton: </b>Show/Hide load button.</li>
+<li><b>CesShowNewButton: </b>Show/Hide new button.</li>
+<li><b>CesShowEditButton: </b>Show/Hide edit button.</li>
+<li><b>CesShowDeleteButton: </b>Show/Hide delete button.</li>
 <li><b>CesShowFullScreenButton: </b>Show/Hide full-screen button.</li>
 <li><b>CesShowExportButton: </b>Show/Hide export button.</li>
 </ul>
@@ -61,9 +62,10 @@ Inherited from .Net ToolStrip control and equipped with new predefined new items
 <li><b>CesImageScaling: </b>مقدار این ویژگی باید None/FitToSize باشد.</li>
 <li><b>CesShowFilterButton: </b>نمایش/عدم نمایش دکمه filter.</li>
 <li><b>CesShowSortButton: </b>نمایش/عدم نمایش دکمه sort.</li>
-<li><b>CesShowNewButton: </b>نمایش/عدم نمایش دکمه new.</li>
-<li><b>CesShowDeleteButton: </b>نمایش/عدم نمایش دکمه delete.</li>
 <li><b>CesShowLoadButton: </b>نمایش/عدم نمایش دکمه load.</li>
+<li><b>CesShowNewButton: </b>نمایش/عدم نمایش دکمه new.</li>
+<li><b>CesShowEditButton: </b>نمایش/عدم نمایش دکمه edit.</li>
+<li><b>CesShowDeleteButton: </b>نمایش/عدم نمایش دکمه delete.</li>
 <li><b>CesShowFullScreenButton: </b>نمایش/عدم نمایش دکمه full-screen.</li>
 <li><b>CesShowExportButton: </b>نمایش/عدم نمایش دکمه export.</li>
 </ul>
@@ -81,9 +83,10 @@ Buttons which have not event, has default behavior. For example, navigation butt
 <li><b>CesHelpButtonClicked: </b>If user click on help button, this event raises.</li>
 <li><b>CesFilterButtonClicked: </b>If user click on filter button, this event raises.</li>
 <li><b>CesSortButtonClicked: </b>If user click on sort button, this event raises.</li>
-<li><b>CesNewButtonClicked: </b>If user click on new button, this event raises.</li>
-<li><b>CesDeleteButtonClicked: </b>If user click on delete button, this event raises.</li>
 <li><b>CesLoadButtonClicked: </b>If user click on load button, this event raises.</li>
+<li><b>CesNewButtonClicked: </b>If user click on new button, this event raises.</li>
+<li><b>CesEditButtonClicked: </b>If user click on edit button, this event raises.</li>
+<li><b>CesDeleteButtonClicked: </b>If user click on delete button, this event raises.</li>
 <li><b>CesExportButtonClicked: </b>If user click on export button, this event raises.</li>
 </ul>
 
@@ -91,9 +94,10 @@ Buttons which have not event, has default behavior. For example, navigation butt
 <li><b>CesHelpButtonClicked: </b>اگر کاربر روی دکمه help کلیک کند این رویداد اجرا خواهد شد.</li>
 <li><b>CesFilterButtonClicked: </b>اگر کاربر روی دکمه Filter کلیک کند این رویداد اجرا خواهد شد.</li>
 <li><b>CesSortButtonClicked: </b>اگر کاربر روی دکمه Sort کلیک کند این رویداد اجرا خواهد شد.</li>
-<li><b>CesNewButtonClicked: </b>اگر کاربر روی دکمه New کلیک کند این رویداد اجرا خواهد شد.</li>
-<li><b>CesDeleteButtonClicked: </b>اگر کاربر روی دکمه Delete کلیک کند این رویداد اجرا خواهد شد.</li>
 <li><b>CesLoadButtonClicked: </b>اگر کاربر روی دکمه Load کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesNewButtonClicked: </b>اگر کاربر روی دکمه New کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesEditButtonClicked: </b>اگر کاربر روی دکمه Edit کلیک کند این رویداد اجرا خواهد شد.</li>
+<li><b>CesDeleteButtonClicked: </b>اگر کاربر روی دکمه Delete کلیک کند این رویداد اجرا خواهد شد.</li>
 <li><b>CesExportButtonClicked: </b>اگر کاربر روی دکمه Export کلیک کند این رویداد اجرا خواهد شد.</li>
 </ul>
 

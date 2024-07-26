@@ -14,11 +14,15 @@ This calendar is .Net "MonthCalendar" and with conformity with other controls, c
 <ul>
 <li><b>CesMonthCalendar: </b>Give access to MonthCalendar control.</li>
 <li><b>CesShowInLongFormat: </b>Show selected date in log foramt.</li>
+<li><b>CesStartDate: </b>Return start date.</li>
+<li><b>CesEndDate: </b>Return end date.</li>
 </ul>
 
 <ul dir="rtl">
 <li><b>CesMonthCalendar: </b>دسترسی به کنترل MonthCalendar را فراهم می کند.</li>
 <li><b>CesShowInLongFormat: </b>تاریخ انتخاب شده را با فرمت کامل نمایش می دهد.</li>
+<li><b>CesStartDate: </b>تاریخ شروع را بر می گرداند.</li>
+<li><b>CesEndDate: </b>تاریخ پایان را بر می گرداند.</li>
 </ul>
 
 <h1 dir="rtl">Events/ رویدادها</h1>

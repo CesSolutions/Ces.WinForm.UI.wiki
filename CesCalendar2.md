@@ -13,10 +13,14 @@ This calendar is .Net "MonthCalendar" and with conformity with other controls, c
 <h1 dir="rtl">Properties / ویژگی ها</h1>
 <ul>
 <li><b>CesMonthCalendar: </b>Give access to MonthCalendar control.</li>
+<li><b>CesStartDate: </b>Return start date.</li>
+<li><b>CesEndDate: </b>Return end date.</li>
 </ul>
 
 <ul dir="rtl">
 <li><b>CesMonthCalendar: </b>دسترسی به کنترل MonthCalendar را فراهم می کند.</li>
+<li><b>CesStartDate: </b>تاریخ شروع را بر می گرداند.</li>
+<li><b>CesEndDate: </b>تاریخ پایان را بر می گرداند.</li>
 </ul>
 
 <h1 dir="rtl">Events/ رویدادها</h1>

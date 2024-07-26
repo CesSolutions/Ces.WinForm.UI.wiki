@@ -1,6 +1,6 @@
 <h1>Description / توضیح</h1>
 <p>
-This calendar is .Net "MonthCalendar" and with conformity with other controls, created by inheritance of  "CesControlBase".
+This calendar is .Net "MonthCalendar" and with conformity with other controls, created by inheriting of  "CesControlBase".
 </p>
 <p  dir="rtl">
 این تقویم همان کنترل MonthCalendar دات نت است که به منظور تطبیق با سایر کنترل ها با ارث بری از CesControlBase ایجاد شده است.

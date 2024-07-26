@@ -13,6 +13,20 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 26 July 2024</h1>
+
+New
+
+> CesCalendar2
+> CesDatePicker2
+
+Fix
+
+> CesGridView
+1. Fix some small bugs.
+
+***
+
 <h1>Update : 24 July 2024</h1>
 
 Fix

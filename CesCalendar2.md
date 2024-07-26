@@ -1,9 +1,8 @@
-<div dir="rtl">
 <h1>Description / توضیح</h1>
-<p dir="ltr">
+<p>
 This calendar is .Net "MonthCalendar" and with conformity with other controls, created by inheritance of  "CesControlBase".
 </p>
-<p>
+<p  dir="rtl">
 این تقویم همان کنترل MonthCalendar دات نت است که به منظور تطبیق با سایر کنترل ها با ارث بری از CesControlBase ایجاد شده است.
 </p>
 
@@ -11,7 +10,7 @@ This calendar is .Net "MonthCalendar" and with conformity with other controls, c
 <img src="https://github.com/user-attachments/assets/c8394970-2647-4fdd-b55a-66e21d83d4a4">
 </div>
 
-<h1>Properties / ویژگی ها</h1>
+<h1 dir="rtl">Properties / ویژگی ها</h1>
 <ul>
 <li><b>CesMonthCalendar: </b>Give access to MonthCalendar control.</li>
 </ul>
@@ -20,4 +19,11 @@ This calendar is .Net "MonthCalendar" and with conformity with other controls, c
 <li><b>CesMonthCalendar: </b>دسترسی به کنترل MonthCalendar را فراهم می کند.</li>
 </ul>
 
-</div>
+<h1 dir="rtl">Events/ رویدادها</h1>
+<ul>
+<li><b>CesSelectionChanged: </b>When user select a date or range of dates, this event raises.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesSelectionChanged: </b>زمانی که کاربر یک و یا چندین تاریخ را انتخاب کند این رویداد اجرا خواهد شد.</li>
+</ul>

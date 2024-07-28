@@ -13,6 +13,20 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 28 July 2024</h1>
+
+New
+
+> CesButton
+1. Add new color to template (Control).
+
+Fix
+
+> CesGridView
+1. Fix some small bugs.
+
+***
+
 <h1>Update : 26 July 2024</h1>
 
 New

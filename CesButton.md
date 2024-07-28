@@ -33,6 +33,7 @@
 public enum ColorTemplateEnum
 {
     None,
+    Control,
     Black,
     Dark,
     Gray,

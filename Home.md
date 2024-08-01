@@ -13,6 +13,27 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 1 July 2024</h1>
+
+New
+
+> CesButton
+1. Add new colot to template (Control).
+
+> CesComboBox
+1. Click on magnifier to clear seachbox.
+
+Fix
+
+> CesGridView
+1. Fix some small bugs.
+
+> CesComboBox
+1. Fix some small bugs.
+2. Clear seach box when item is selected.
+
+***
+
 <h1>Update : 28 July 2024</h1>
 
 New

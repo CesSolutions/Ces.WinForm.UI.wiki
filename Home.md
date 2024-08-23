@@ -35,7 +35,7 @@ Fix
 New
 
 > CesButton
-1. Add new colot to template (Control).
+1. Add new color to template (Control).
 
 > CesComboBox
 1. Click on magnifier to clear seachbox.

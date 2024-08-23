@@ -13,6 +13,23 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 23 August 2024</h1>
+
+New
+
+> CesTimePicker
+1. Change selected time by mouse click. Left click to increase and right click to decrease.
+
+Fix
+
+> CesDatePicker2
+1. Set current date as initial value when user add control to form.
+
+> CesCalendar2
+1. Set current date as initial value when user add control to form.
+
+***
+
 <h1>Update : 1 July 2024</h1>
 
 New

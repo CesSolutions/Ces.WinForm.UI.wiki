@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 25 August 2024</h1>
+
+Fix
+
+> CesDatePicker2
+1. Fix bug. CesSelectionChanged event now raises correctly.
+
+***
+
 <h1>Update : 23 August 2024</h1>
 
 New

@@ -25,7 +25,8 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesSelectedValue : </b>Get selected ValueMember from CesSelectedItem.</li>
 <li><b>CesAdjustPopupToParentWidth : </b>If set value to true, popup width will be set to control width.</li>
 <li><b>CesShowClearButton : </b>Show/Hide clear button inside the control.</li>
-<li><b>CesShowAddItemButton : </b>Show/Hide Add Item button inside the control. User can add codes for CesAddItemClicked.</li>
+<li><b>CesShowAddItemButton : </b>Show/Hide Add button inside the control. User can add codes for CesAddItemClicked.</li>
+<li><b>CesShowEditItemButton : </b>Show/Hide Edit button inside the control. User can add codes for CesEditItemClicked.</li>
 <li><b>CesShowReloadDataButton : </b>Show/Hide Reload Data button inside the control. User can add codes for CesReloadDataClicked.</li>
 </ul>
 
@@ -43,7 +44,8 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesAdjustPopupToParentWidth : </b>نمایش منوی بازشوند با عرض هم تراز با کنترل. در این مواقع اندازه تعیین شده اعمال نخواهد شد.</li>
 <li><b>CesShowClearButton : </b>امکان نمایش دکمه حذف آیتم انتخاب شده.</li>
 <li><b>CesShowAddItemButton : </b>امکان نمایش دکمه افزودن آیتم. کاربر می تواند در رویداد CesAddItemClicked کد نویسی کند.</li>
-<li><b>CesShowReloadDataButton : </b>امکان نمایش دکمه بارگذاری اطلاعات. کاربر می تواند در رویداد CesReloadDataClicked کد نویسی کند.</li>
+<li><b>CesShowEditItemButton : </b>امکان نمایش دکمه ویرایش آیتم. کاربر می تواند در رویداد CesEditItemClicked کد نویسی کند.</li>
+<li><b>CesShowLoadButton : </b>امکان نمایش دکمه بارگذاری اطلاعات. کاربر می تواند در رویداد CesLoadClicked کد نویسی کند.</li>
 </ul>
 
 <h1>CesComboBoxItem</h1>
@@ -120,11 +122,15 @@ Each item of "CesComboBox" get its data by following structure:
 </ul>
 
 <ul>
-<li><b>CesAddItemClicked : </b>User can assign codes to this event to add event to data source</li>
+<li><b>CesAddItemClicked : </b>User can assign codes to this event to add new item to data source</li>
 </ul>
 
 <ul>
-<li><b>CesReloadDataClicked : </b>User can reload data according to his need.</li>
+<li><b>CesEditItemClicked : </b>User can assign codes to this event to edit selected item.</li>
+</ul>
+
+<ul>
+<li><b>CesLoadClicked : </b>User can load/reload data according to his need.</li>
 </ul>
 
 <ul dir="rtl">
@@ -136,7 +142,11 @@ Each item of "CesComboBox" get its data by following structure:
 </ul>
 
 <ul dir="rtl">
-<li><b>CesReloadDataClicked : </b>امکان کدنویسی جهت بازنشانی اطلاعات با توجه به نیاز کاربر.</li>
+<li><b>CesEditItemClicked : </b>امکان کدنویسی جهت ویرایش آیتم انتخاب شده با توجه به نیاز کاربر.</li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesLoadClicked : </b>امکان کدنویسی جهت بازنشانی اطلاعات با توجه به نیاز کاربر.</li>
 </ul>
 
 <h1 dir="rtl">Example / مثال</h1>

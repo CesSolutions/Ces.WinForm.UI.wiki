@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 10 October 2024</h1>
+
+New
+
+> CesComboBox
+1. Add CesEditButton
+2. Add Event for edit button
+3. Change buttons' icon
+
+***
+
 <h1>Update : 25 August 2024</h1>
 
 Fix

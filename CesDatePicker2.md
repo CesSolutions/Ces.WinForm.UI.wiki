@@ -7,7 +7,7 @@ This calendar is .Net "MonthCalendar" and with conformity with other controls, c
 </p>
 
 <div align="center" >
-<img src="https://github.com/user-attachments/assets/7951251a-6e3d-4d49-87c4-bab0e47b8554">
+<img src="https://github.com/user-attachments/assets/270c0389-1621-4f23-b976-c633f962c51c">
 </div>
 
 <h1 dir="rtl">Properties / ویژگی ها</h1>

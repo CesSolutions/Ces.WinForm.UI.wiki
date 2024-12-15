@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 15 December 2024</h1>
+
+New
+
+> CesTextBox
+1. Add GetValue method to get value of text. CesText property for input type = Number return separator with digitis but GteValue just return value as double.
+
+> CesDatePicker2
+1. Add "Apply" & "Cancel" button to give ability to user to use arrows to change year and month for better experience.
+
+***
 <h1>Update : 10 October 2024</h1>
 
 New

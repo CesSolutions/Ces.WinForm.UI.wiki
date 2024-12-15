@@ -36,10 +36,12 @@
 
 <ul>
 <li><b>Clear : </b>By calling this method you can clear "CesText" property value.</li>
+<li><b>GetValue : </b>Return value as "double" for number input type but "CesText" property return digits with separator.</li>
 </ul>
 
 <ul dir="rtl">
 <li><b>Clear : </b>اجرای این متد مقدار CesText در کنترل را حذف خواهد کرد.</li>
+<li><b>Clear : </b>مقدار را بصورت یک عدد double بر میگرداند درحالی که ویژگی CesText عدد را به همراه جداکننده بر میگرداند</li>
 </ul>
 
 

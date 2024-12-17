@@ -18,7 +18,7 @@ This project has been designed to create "Windows Form Application" UI component
 New
 
 > CesTextBox
-1. Add GetValue method to get value of text. CesText property for input type = Number return separator with digitis but GteValue just return value as double.
+1. Add "GetValue" method to get value of text. "CesText" property for "input type = Number" return separator with digits but "GteValue" just return value as "double".
 
 > CesDatePicker2
 1. Add "Apply" & "Cancel" button to give ability to user to use arrows to change year and month for better experience.

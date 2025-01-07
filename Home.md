@@ -18,7 +18,7 @@ This project has been designed to create "Windows Form Application" UI component
 New
 
 > CesComboBox
-1. Add "GoToValueMember" & "GoToDisplayMember" generic method to find and select item according to input parameter. If nothing found, return default value.
+1. Add "**GoToValueMember**" & "**GoToDisplayMember**" generic method to find and select item according to input parameter. If nothing found, return default value.
 
 
 ***

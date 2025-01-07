@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 7 January 2025</h1>
+
+New
+
+> CesComboBox
+1. Add "GoToValueMember" & "GoToDisplayMember" generic method to find and select item according to input parameter. If nothing found, return default value.
+
+
+***
+
 <h1>Update : 15 December 2024</h1>
 
 New

@@ -109,10 +109,14 @@ Each item of "CesComboBox" get its data by following structure:
 
 <ul>
 <li><b>GetValue< T >("Property Name"): </b>A generic method, that return property value from selected item. default property is "Id" it is not necessary to define it but, defining value type is mandatory.</li>
+<li><b>GoToValueMember< T >("searchValue"): </b>A generic method to find and select item according to input parameter to search in "CesValueMember". If nothing found, return default value.</li>
+<li><b>GoToDisplyMember< T >("searchValue"): </b>A generic method to find and select item according to input parameter to search in "CesDisplyMember". If nothing found, return default value.</li>
 </ul>
 
 <ul dir="rtl">
 <li><b>GetValue< T >("Property Name"): </b>یک متد جنریک جهت دریافت مقدار یک Property از CesSelecteditem. نام Property بصورت پیش فرض Id می باشد و الزامی برای تعریف آن در پارامتر متد نیست ولی نوع مقدار برگشتی باید تعیین شود.</li>
+<li><b>GoToValueMember< T >("searchValue"): </b>این متد جنریک آیتم مورد نظر را با توجه به پارامتر ورودی در CesValueMember جستجو خواهد کرد و در صورت یافتن مقدار گزینه مورد نظر را انتخاب خواهد کرد. اگر آیتمی پیدا نشود مقدار پیش فرض برگردانده خواهد شد.</li>
+<li><b>GoToDisplayMember< T >("searchValue"): </b>این متد جنریک آیتم مورد نظر را با توجه به پارامتر ورودی در CesDisplayMember جستجو خواهد کرد و در صورت یافتن مقدار گزینه مورد نظر را انتخاب خواهد کرد. اگر آیتمی پیدا نشود مقدار پیش فرض برگردانده خواهد شد.</li>
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>

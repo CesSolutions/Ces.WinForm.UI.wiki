@@ -10,6 +10,14 @@ This project has been designed to create "Windows Form Application" UI component
 </P>
 
 </div>
+***
+
+<h1>Update : 7 February 2025</h1>
+
+Fix
+
+> CesDatePicker2
+1. Initial value was corrected when a form open.
 
 ***
 

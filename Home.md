@@ -18,7 +18,7 @@ This project has been designed to create "Windows Form Application" UI component
 New
 
 > CesDatePicker2
-1. Add **CesAlwaysToday ** property to force control shows current date whenever form is opend.
+1. Add **CesAlwaysToday** property to force control shows current date whenever form is opend.
 
 Fix
 

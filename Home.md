@@ -10,6 +10,22 @@ This project has been designed to create "Windows Form Application" UI component
 </P>
 
 </div>
+
+***
+
+<h1>Update : 10 February 2025</h1>
+
+New
+
+> CesDatePicker2
+1. Add **CesAlwaysToday ** property to force control shows current date whenever form is opend.
+
+Fix
+
+> CesDatePicker2
+1. Rename "CesShowInLongFormat" to "CesShowLongFormat"
+2. Some small changes.
+
 ***
 
 <h1>Update : 7 February 2025</h1>

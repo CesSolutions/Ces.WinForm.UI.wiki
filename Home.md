@@ -13,6 +13,18 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 26 February 2025</h1>
+
+Fix
+
+> CesComboBox
+1. More accurate location for Popup based on screen size and control location on form.
+
+> CesForm
+1. Modification on sizing by double click on borders and title.
+
+***
+
 <h1>Update : 10 February 2025</h1>
 
 New

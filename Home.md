@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 23 Mar 2025</h1>
+
+Add
+
+> CesComboBox
+1. Add **CesLoadingMode** property to indicate visually to user loading process is running.
+
+***
+
 <h1>Update : 26 February 2025</h1>
 
 Fix

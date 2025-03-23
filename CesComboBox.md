@@ -28,6 +28,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesShowAddItemButton : </b>Show/Hide Add button inside the control. User can add codes for CesAddItemClicked.</li>
 <li><b>CesShowEditItemButton : </b>Show/Hide Edit button inside the control. User can add codes for CesEditItemClicked.</li>
 <li><b>CesShowReloadDataButton : </b>Show/Hide Reload Data button inside the control. User can add codes for CesReloadDataClicked.</li>
+<li><b>CesLoadingMode : </b>Set value to true to show user, loading operation is running.</li>
 </ul>
 
 <ul>
@@ -46,6 +47,7 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesShowAddItemButton : </b>امکان نمایش دکمه افزودن آیتم. کاربر می تواند در رویداد CesAddItemClicked کد نویسی کند.</li>
 <li><b>CesShowEditItemButton : </b>امکان نمایش دکمه ویرایش آیتم. کاربر می تواند در رویداد CesEditItemClicked کد نویسی کند.</li>
 <li><b>CesShowLoadButton : </b>امکان نمایش دکمه بارگذاری اطلاعات. کاربر می تواند در رویداد CesLoadClicked کد نویسی کند.</li>
+<li><b>CesLoadingMode : </b>اگر مقدار این ویژگی true .باشد به کاربر اعلان می‌کند که عملیات بارگذاری در حال انجام است</li>
 </ul>
 
 <h1>CesComboBoxItem</h1>

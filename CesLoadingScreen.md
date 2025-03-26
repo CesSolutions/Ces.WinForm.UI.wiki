@@ -41,10 +41,10 @@
 <li><b>Dispose: </b>فرم Loading را Dispose خواهد کرد</li>
 </ul>
 
-<h1>Example / مثال</h1>
+<h1 dir="rtl">Example / مثال</h1>
 
 ```csharp    
 var loading = Ces.WinForm.UI.CesLoadingScreen.Create(this);
-///await MyMethodAsync();
+//await MyMethodAsync();
 loading.Dispose();
 ```

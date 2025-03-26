@@ -18,6 +18,7 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 <li><b>CesEnableFiltering : </b>Value must be selected from "CesGridFilterActionModeEnum". Elements of this enum define which mouse click can open filter or sort dialog.</li>
 <li><b>CesSetAppearance : </b>If set value to true, control automatically set some UI properties according to "CesUserDarkHeader" property</li>
 <li><b>CesUseDarkHeader : </b>If set value to true, column and row header change to dark mode.</li>
+<li><b>CesLoadingMode : </b>If set value to true, loading screen appear in from of control</li>
 </ul>
 
 <ul>
@@ -25,10 +26,15 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 <li><b>CesEnableFiltering : </b>این ویژگی امکان فیلتر کردن و مرتب کردن اطلاعات گرد را فراهم خواهد کرد و می تواند یک از گزینه های لیست شمارشی CesGridFilterActionModeEnum باشد.</li>
 <li><b>CesSetAppearance : </b>اگر مقدار این ویژگی برابر true باشد، کنترل ظاهر پیش فرض را تغییر خواهد داد.</li>
 <li><b>CesUseDarkHeader : </b>اگر مقدار این ویژگی برابر true باشد، در تنظیم ظاهر کنترل، عنوان ستون و سطر تیره خواهد شد.</li>
+<li><b>CesLoadingMode : </b>اگر برابر true تنظیم شود که صفحه Loading در مقابل کنترل نمایش داده خواهد شد</li>
 </ul>
 
 <div align="center">
 <img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/11ca9a28-bfe6-4ec8-a077-7ec7cf5b58f1" />
+</div>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/98abd770-a370-4287-84aa-973e6dead285" />
 </div>
 
 </div>

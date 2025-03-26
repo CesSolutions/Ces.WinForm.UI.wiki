@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 26 Mar 2025</h1>
+
+New
+
+> CesGridView
+1. Add CesLoadingMode to show user loading operation is running.
+
+> CesLoadingScreen
+1. Show loading screen on control to indicate an operation is running.
+
 <h1>Update : 23 Mar 2025</h1>
 
 Add

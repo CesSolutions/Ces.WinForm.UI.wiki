@@ -12,6 +12,14 @@ This project has been designed to create "Windows Form Application" UI component
 </div>
 
 ***
+<h1>Update : 27 Mar 2025</h1>
+
+Fix
+
+> CesGridView
+1. OnPaint event throw exception and now this problem solved. See changes in CesDataSource property codes in repository.
+
+***
 
 <h1>Update : 26 Mar 2025</h1>
 

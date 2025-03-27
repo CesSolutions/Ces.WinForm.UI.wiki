@@ -17,12 +17,12 @@
 <li><b>CesShowPasteButton : </b>Show/Hide "Paste" button to get text from clipboard.</li>
 <li><b>CesShowClearButton : </b>Show/Hide "Clear" button to clear input text.</li>
 <li><b>CesTextAlignment : </b>Set input text alignment. The value must be a member of HorizontalAlignment.</li>
-<li><b>CesMultiLine : </b></li>
-<li><b>CesScrollBar : </b></li>
-<li><b>CesRightToLeft : </b></li>
-<li><b>CesCharacterCasing : </b></li>
-<li><b>CesPlaceHolderText : </b></li>
-<li><b>CesPasswordChar : </b></li>
+<li><b>CesMultiLine : </b>Enable user to enter multi line text</li>
+<li><b>CesScrollBar : </b>Set scrollbar for multiline textbox</li>
+<li><b>CesRightToLeft : </b>Set RTL for RTL language</li>
+<li><b>CesCharacterCasing : </b>Set casing for input text: Upper, Lower, normal</li>
+<li><b>CesPlaceHolderText : </b>Define a text to indicate user which type of data must be enter</li>
+<li><b>CesPasswordChar : </b>Choose which character must be shown when user type password</li>
 </ul>
 
 <ul>

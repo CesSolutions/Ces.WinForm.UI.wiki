@@ -17,6 +17,12 @@
 <li><b>CesShowPasteButton : </b>Show/Hide "Paste" button to get text from clipboard.</li>
 <li><b>CesShowClearButton : </b>Show/Hide "Clear" button to clear input text.</li>
 <li><b>CesTextAlignment : </b>Set input text alignment. The value must be a member of HorizontalAlignment.</li>
+<li><b>CesMultiLine : </b></li>
+<li><b>CesScrollBar : </b></li>
+<li><b>CesRightToLeft : </b></li>
+<li><b>CesCharacterCasing : </b></li>
+<li><b>CesPlaceHolderText : </b></li>
+<li><b>CesPasswordChar : </b></li>
 </ul>
 
 <ul>
@@ -28,6 +34,12 @@
 <li><b>CesShowPasteButton : </b>نمایش / عدم نمایش دکمه Paste جهت دریافت متن ازحافظه و قرار دادن آن در کنترل.</li>
 <li><b>CesShowClearButton : </b>نمایش / عدم نمایش دکمه Clear جهت پاک کردن متن داخل کنترل.</li>
 <li><b>CesTextAlignment : </b>تنظیم تراز افقی متن ورودی. مقدار این ویژگی باید یکی از اعضای HorizontalAlignment باشد.</li>
+<li><b>CesMultiLine : </b>امکان ورود متن بصورت چند خطی</li>
+<li><b>CesScrollBar : </b>تعیین وضعیت میله پیمایش در کادر متنی زمانی که ویژپی چند خطی فعال باشه</li>
+<li><b>CesRightToLeft : </b>تنظیم متن برای متون راست به چپ</li>
+<li><b>CesCharacterCasing : </b>تعیین کوچک/بزرگ و یا عادی بودن متن را مشخص می‌کند</li>
+<li><b>CesPlaceHolderText : </b>متن اعلان به کاربر جهت اطلاع از اینکه ورودی باید چه چیزی باشد</li>
+<li><b>CesPasswordChar : تعیین کاراکتر برای نمایش ورودی‌های رمز عبور</b></li>
 </ul>
 
 </div>

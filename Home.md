@@ -12,6 +12,25 @@ This project has been designed to create "Windows Form Application" UI component
 </div>
 
 ***
+
+<h1>Update : 28 Mar 2025</h1>
+
+New
+
+> CesTextBox
+1. CesMultiLine
+2. CesScrollBar
+3. CesRightToLeft
+4. CesCharacterCasing
+5. CesPlaceHolderText
+6. CesPasswordChar
+7. CesWordWrap
+
+> CesTextBox
+1. CesTextChaged event handler
+
+***
+
 <h1>Update : 27 Mar 2025</h1>
 
 Fix

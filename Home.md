@@ -13,6 +13,20 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 1 Apr 2025</h1>
+
+New
+
+> CesTextBox
+1. Add CesReadOnly property
+2. Add CesMaxLength property
+
+Fix
+
+> CesLoadingScreen
+
+***
+
 <h1>Update : 28 Mar 2025</h1>
 
 New

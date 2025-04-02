@@ -24,7 +24,7 @@
 <ul dir="ltr">
 <li><b>Create: </b>If you call this static method, new loading screen appear and method return an "Form" as result that end developer can dispose loading screen after operation ended. This method has two parameters:
 <ul>
-<li><b>control: </b>Loading screen will appear in front of this control. This control can be a form as well</li>
+<li><b>control: </b>Loading screen will appear in front of this control. The control can be a form as well</li>
 <li><b>coverParentContainer: </b>Cover all area of parent control (container) in which current control exist</li>
 </ul>
 </li>
@@ -35,7 +35,7 @@
 <ul>
 <li><b>Create: </b>آگر این متد استاتیک را اجرا کنید یک صفحه loading ظاهر می شود و این متد یک مقدار از نوع Form برمیگرداند که در انتها عملیات می‌توانید آن را Dispose کنید.</li>
 <ul>
-<li><b>control: </b>صفحه Loading در مقابل این کنترل ظاهر خواهد شد. این کنترل می تواند یک فرم نیز باشد</li>
+<li><b>control: </b>صفحه Loading در مقابل این کنترل ظاهر خواهد شد. کنترلی که معرفی می‌کنید می تواند یک فرم نیز باشد</li>
 <li><b>coverParentContainer: </b>صفحه Loading تمام ناحیه کنترلی والد که کنترل جاری در آن وجود دارد را می پوشاند</li>
 </ul>
 <li><b>Dispose: </b>فرم Loading را Dispose خواهد کرد</li>

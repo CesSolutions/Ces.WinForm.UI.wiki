@@ -43,6 +43,8 @@
 
 <h1 dir="rtl">Example / مثال</h1>
 
+<div dir="ltr">
+
 ```csharp    
 var loading = Ces.WinForm.UI.CesLoadingScreen.Create(this);
 //await MyMethodAsync();

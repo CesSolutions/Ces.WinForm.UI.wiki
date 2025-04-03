@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 3 Apr 2025</h1>
+
+New
+
+>CesComboBox
+1. Add CesKeepPreviousSelection: After loading data, previousselection will select automatically
+
+***
+
 <h1>Update : 1 Apr 2025</h1>
 
 New

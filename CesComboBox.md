@@ -29,7 +29,9 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesShowEditItemButton : </b>Show/Hide Edit button inside the control. User can add codes for CesEditItemClicked.</li>
 <li><b>CesShowReloadDataButton : </b>Show/Hide Reload Data button inside the control. User can add codes for CesReloadDataClicked.</li>
 <li><b>CesLoadingMode : </b>Set value to true to show user, loading operation is running.</li>
-
+<li><b>CesKeepPreviousSelection : </b> After loading data, previousselection will select automatically</li>
+<li><b>CesSelectionFirstIfPreviusWasNull : </b> After loading data, automatically select first item if previous value was null</li>
+<li><b>CesSelectionFirst : </b> After loading data, automatically select first item</li>
 
 <img src="https://github.com/user-attachments/assets/d6c07d44-0b58-4d5b-888d-4cfa8ffb500f">
 
@@ -52,6 +54,9 @@ Items of this control can be text and image. Each Item is "CesComboBoxItem" clas
 <li><b>CesShowEditItemButton : </b>امکان نمایش دکمه ویرایش آیتم. کاربر می تواند در رویداد CesEditItemClicked کد نویسی کند.</li>
 <li><b>CesShowLoadButton : </b>امکان نمایش دکمه بارگذاری اطلاعات. کاربر می تواند در رویداد CesLoadClicked کد نویسی کند.</li>
 <li><b>CesLoadingMode : </b>اگر مقدار این ویژگی true .باشد به کاربر اعلان می‌کند که عملیات بارگذاری در حال انجام است</li>
+<li><b>CesKeepPreviousSelection : </b>انتخاب خودکار آیتم جاری بعد از بارگذاری مجدد</li>
+<li><b>CesSelectionFirstIfPreviusWasNull : </b>اگر در بارگذاری مجدد آیتم قبلی وجود نداشته باشد برنامه اولین آیتم را انتخا خواهد کرد</li>
+<li><b>CesSelectionFirst : </b>انتخاب اولین آیتم بعد از بارگذاری داده‌ها در کنترل</li>
 </ul>
 
 <h1>CesComboBoxItem</h1>
@@ -117,12 +122,16 @@ Each item of "CesComboBox" get its data by following structure:
 <li><b>GetValue< T >("Property Name"): </b>A generic method, that return property value from selected item. default property is "Id" it is not necessary to define it but, defining value type is mandatory.</li>
 <li><b>GoToValueMember< T >("searchValue"): </b>A generic method to find and select item according to input parameter to search in "CesValueMember". If nothing found, return default value.</li>
 <li><b>GoToDisplyMember< T >("searchValue"): </b>A generic method to find and select item according to input parameter to search in "CesDisplyMember". If nothing found, return default value.</li>
+<li><b>ClearPreviousSelection() : </b></li>
+<li><b>HasPreviousSelection() : </b></li>
 </ul>
 
 <ul dir="rtl">
 <li><b>GetValue< T >("Property Name"): </b>یک متد جنریک جهت دریافت مقدار یک Property از CesSelecteditem. نام Property بصورت پیش فرض Id می باشد و الزامی برای تعریف آن در پارامتر متد نیست ولی نوع مقدار برگشتی باید تعیین شود.</li>
 <li><b>GoToValueMember< T >("searchValue"): </b>این متد جنریک آیتم مورد نظر را با توجه به پارامتر ورودی در CesValueMember جستجو خواهد کرد و در صورت یافتن مقدار گزینه مورد نظر را انتخاب خواهد کرد. اگر آیتمی پیدا نشود مقدار پیش فرض برگردانده خواهد شد.</li>
 <li><b>GoToDisplayMember< T >("searchValue"): </b>این متد جنریک آیتم مورد نظر را با توجه به پارامتر ورودی در CesDisplayMember جستجو خواهد کرد و در صورت یافتن مقدار گزینه مورد نظر را انتخاب خواهد کرد. اگر آیتمی پیدا نشود مقدار پیش فرض برگردانده خواهد شد.</li>
+<li><b>ClearPreviousSelection() : </b>حذف شناسه آیتم قبلی</li>
+<li><b>HasPreviousSelection() : </b>بررسی می‌کند که آیا شناسه قبلی وجود دارد یا خیر</li>
 </ul>
 
 <h1 dir="rtl">Events / رویدادها</h1>

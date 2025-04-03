@@ -19,6 +19,10 @@ New
 
 >CesComboBox
 1. Add CesKeepPreviousSelection: After loading data, previousselection will select automatically
+2. Add CesSelectionFirstIfPreviusWasNull: After loading data, automatically select first item if previous value was null
+3. Add CesSelectionFirst: After loading data, automatically select first item
+4 Add ClearPreviousSelection():
+5. Add HasPreviousSelection():
 
 ***
 

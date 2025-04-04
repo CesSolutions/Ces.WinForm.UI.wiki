@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 4 Apr 2025</h1>
+
+Fix
+
+>CesComboBox
+1. Rename property name (mentioned in previous update)
+
+***
+
 <h1>Update : 3 Apr 2025</h1>
 
 New

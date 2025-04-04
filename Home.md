@@ -19,6 +19,7 @@ Fix
 
 >CesComboBox
 1. Rename property name (mentioned in previous update)
+2. Fix bugs
 
 ***
 

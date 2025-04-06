@@ -168,12 +168,15 @@ public CesDatePicker()
 ```
 
 <div dir="ltr">
-<p die="ltr">
+<p>
 Assigning "CesChildContainer" must be done after "InitializeComponent" method in constructor. You created your control based on "CesControlBase" so far. In new control you can implement new properties and add new features to your control. If you need to update "CesControlBase" elements, you can write your code in "Paint" event then call "GenerateBorder" method.
 </p>
-<p dir="ltr">
+<p>
 As mentioned above, you can use "CesControlBase" to create you own control to have "Border" and "Title". Just notice that you cant only add one control in you new control and if you need more control, you must add all of them to a "Panel" control and assign this panel to "CesChildContainer".
 </p>
+</div>
+
+<div dir="rtl">
 <p>
 حتما مقدار دهی ChildContainer باید بعد از متد InitializeComponent باشد. تا به اینجای کار شما کنترل سفارشی خود را برپایه CesControlBase ایجاد کرده اید. در کنترل جدید می تواند Peopertyهای خود را اضافه کنید و ویژگی های جددی به کنترل خود اضافه کنید. همچنین در صورت نیاز به بروزرسانی اجزای CesBaseControl می توانید متد Paint در کنترل جدید را کد نویسی کنید و در انتهای متد GenerateBorder را فراخوانی کنید.
 </p>

@@ -13,6 +13,24 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 16 Apr 2025</h1>
+
+New
+
+>CesComboBox
+1. Add CesDropDownOnFocus allow control to show popup automatically after got focused.
+
+Fix
+
+>CesLoadingScreen
+1. Rename to CesLoadScreen
+
+>CesComboBox
+1. Rename: CesSelectionFirstIfPreviusWasNull => CesSelectFirstIfPreviousWasNull
+2. Rename: CesSelectionFirst => CesSelectFirst
+
+***
+
 <h1>Update : 4 Apr 2025</h1>
 
 Fix

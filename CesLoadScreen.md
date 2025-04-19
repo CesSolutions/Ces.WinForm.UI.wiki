@@ -22,7 +22,7 @@
 <h1 dir="rtl">Methods / متدها</h1>
 
 <ul dir="ltr">
-<li><b>Create: </b>If you call this static method, new loading screen appear and method return an "Form" as result that end developer can dispose loading screen after operation ended. This method has two parameters:
+<li><b>Create: </b>If you call this static method, new load screen appear and method return an "Form" as a result that developer can dispose loading screen after operation ended. This method has two parameters:
 <ul>
 <li><b>control: </b>Loading screen will appear in front of this control. The control can be a form as well</li>
 <li><b>coverParentContainer: </b>Cover all area of parent control (container) in which current control exist</li>

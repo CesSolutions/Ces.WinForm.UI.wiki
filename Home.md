@@ -13,6 +13,22 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 6 May 2025</h1>
+
+New
+
+>CesGridView
+1. Refactor filtering box
+2. UI changed
+3. Selection box added
+
+Fix
+
+>CesGridView
+>CesListBox
+
+***
+
 <h1>Update : 16 Apr 2025</h1>
 
 New

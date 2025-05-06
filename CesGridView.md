@@ -9,7 +9,7 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 </p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/8ed99f29-9d47-4045-9a27-081d62791dfb"/>
+<img src="https://github.com/user-attachments/assets/aaba5180-0012-48c4-afdb-26ed6260bc64"/>
 </div>
 
 <h1>Properties / ویژگی ها</h1>

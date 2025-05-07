@@ -37,6 +37,16 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 <img src="https://github.com/user-attachments/assets/98abd770-a370-4287-84aa-973e6dead285" />
 </div>
 
+<p dir="ltr">
+If filtering result dose not return any value, following feature will appear to allow user to clear all filtering parameters and show original data. In previous version user must press Ctrl+D to remove all filtering paramters.
+</p>
+
+<p>
+چنانچه فیلترینگ مقداری را برنگرداند، گرید یک دکمه جهت لغو فیلترینگ نمایش خواهد داد. در نسخه قبلی باید با Ctrl+D این کار انجام میشد که این ویژگی حذف و قابلیت جدید در تصویر مشخص شده است.
+</p>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/e6e580d1-08b4-4507-a4c0-2383e6ba9033"/>
+</div>
 </div>
 
 <h1>CesGridFilterActionModeEnum</h1>

@@ -32,10 +32,25 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 </ul>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/11ca9a28-bfe6-4ec8-a077-7ec7cf5b58f1" />
+<p>White & Dark mode with CesRowSizeMode = Compact</p>
+<img src="https://github.com/user-attachments/assets/8fc95e0a-6b8a-4d4c-afaa-efb5c96b116e" />
+<img src="https://github.com/user-attachments/assets/b7510bd0-c321-4b28-b736-5157b5a45743" />
 </div>
 
 <div align="center">
+<p>White & Dark mode with CesRowSizeMode = Normal</p>
+<img src="https://github.com/user-attachments/assets/ec483807-e24e-4820-8ed2-82680202d991" />
+<img src="https://github.com/user-attachments/assets/32a62285-79c5-42d7-b44e-9a6388ad3e50" />
+</div>
+
+<div align="center">
+<p>White & Dark mode with CesRowSizeMode = Comfortable</p>
+<img src="https://github.com/user-attachments/assets/414ab203-1654-4903-8424-1fa7c42ca42e" />
+<img src="https://github.com/user-attachments/assets/436f4190-cdef-4221-8a83-d2dcadbd3b24" />
+</div>
+
+<div align="center">
+<p>Loading Mode</p>
 <img src="https://github.com/user-attachments/assets/98abd770-a370-4287-84aa-973e6dead285" />
 </div>
 

@@ -13,6 +13,25 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 8 May 2025</h1>
+
+New
+
+>CesGridView
+1. Add CesRowSizeMode to set row height in three size
+
+Fix
+
+>CesGridView
+1. Dark mode enabled
+2. Rename property from CesUseDarkHeader to CesDarkMode
+3. UI elements changed for "Between" filtering which needs two arguments
+
+>CesListBox
+1. Keep highlighted selected items when control scroll or resize
+
+***
+
 <h1>Update : 6 May 2025</h1>
 
 New

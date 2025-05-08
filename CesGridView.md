@@ -17,16 +17,18 @@ This control is inherited from .Net "DataGridView" and has all features and prop
 <li><b>CesDataSource : </b>Assign data source to control.</li>
 <li><b>CesEnableFiltering : </b>Value must be selected from "CesGridFilterActionModeEnum". Elements of this enum define which mouse click can open filter or sort dialog.</li>
 <li><b>CesSetAppearance : </b>If set value to true, control automatically set some UI properties according to "CesUserDarkHeader" property</li>
-<li><b>CesUseDarkHeader : </b>If set value to true, column and row header change to dark mode.</li>
+<li><b>CesDarkMode : </b>If set value to true, column and row header change to dark mode.</li>
 <li><b>CesLoadingMode : </b>If set value to true, loading screen appear in from of control</li>
+<li><b>CesRowSizeMode : </b>Row height of grid can be set from "CesGridViewRowSizeModeEnum"</li>
 </ul>
 
 <ul>
 <li><b>CesDataSource : </b>لیست داده ها باید از طریق این ویژگی به کنترل ارسال گردد.</li>
 <li><b>CesEnableFiltering : </b>این ویژگی امکان فیلتر کردن و مرتب کردن اطلاعات گرد را فراهم خواهد کرد و می تواند یک از گزینه های لیست شمارشی CesGridFilterActionModeEnum باشد.</li>
 <li><b>CesSetAppearance : </b>اگر مقدار این ویژگی برابر true باشد، کنترل ظاهر پیش فرض را تغییر خواهد داد.</li>
-<li><b>CesUseDarkHeader : </b>اگر مقدار این ویژگی برابر true باشد، در تنظیم ظاهر کنترل، عنوان ستون و سطر تیره خواهد شد.</li>
+<li><b>CesDarkMode : </b>اگر مقدار این ویژگی برابر true باشد، در تنظیم ظاهر کنترل، عنوان ستون و سطر تیره خواهد شد.</li>
 <li><b>CesLoadingMode : </b>اگر برابر true تنظیم شود که صفحه Loading در مقابل کنترل نمایش داده خواهد شد</li>
+<li><b>CesRowSizeMode : </b>ارتفاع ردیف‌ها می تواند یکی از مقادیر "CesGridViewRowSizeModeEnum" باشد</li>
 </ul>
 
 <div align="center">
@@ -57,6 +59,17 @@ public enum CesGridFilterActionModeEnum
     None,
     RightClick,
     LeftClick,
+}
+```
+
+<h1>CesGridViewRowSizeModeEnum</h1>
+
+```csharp
+public enum CesGridViewRowSizeModeEnum
+{
+    Compact = 20,
+    Normal = 30,
+    Comfortable = 38,
 }
 ```
 

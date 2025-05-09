@@ -13,6 +13,25 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 9 May 2025</h1>
+
+New
+
+>CesRowNumberColumn
+1. Add input paramter in constructor to define header text
+
+>CesButton
+1. Add new color template: LightGreen, LightOrange, LightRed
+
+Fix
+
+>Scrollbar
+1. Change default size of scroll bar 
+
+>CesListBox
+1. Border coler of popup window
+
+***
 <h1>Update : 8 May 2025</h1>
 
 New

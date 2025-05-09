@@ -8,7 +8,7 @@
 </p>
 
 <div align="center">
-<img src="https://github.com/CesSolutions/Ces.WinForm.UI/assets/74654532/4cb01121-5c86-424c-91e9-48c305c04f2f">
+<img src="https://github.com/user-attachments/assets/ddf8accb-e8a7-44ab-886d-4399a27e6a36">
 </div>
 
 <h1>Properties / ویژگی ها</h1>
@@ -40,11 +40,14 @@ public enum ColorTemplateEnum
     Silver,
     Light,
     Green,
+    LightGreen,
     Blue,
     LightSky,
     Red,
+    LightRed,
     Tomato,
     Orange,
+    LightOrange,
     Yellow,
     Gold,
     Purple,

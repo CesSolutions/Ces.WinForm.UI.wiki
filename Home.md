@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 10 May 2025</h1>
+
+Fix
+
+>CesComboBox
+1. Critical Fix Bug
+
+***
+
 <h1>Update : 9 May 2025</h1>
 
 New

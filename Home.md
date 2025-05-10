@@ -18,7 +18,7 @@ This project has been designed to create "Windows Form Application" UI component
 Fix
 
 >CesComboBox
-1. Critical Fix Bug
+1. Important bug fixed
 
 ***
 

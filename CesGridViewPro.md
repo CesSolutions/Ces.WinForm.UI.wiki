@@ -14,18 +14,18 @@ This control has made with combination of other dot net controls to create a gri
 
 <h1 dir="rtl">Properties / ویژگی ها</h1>
 <ul>
-<li><b>CesColumns : </b></li>
-<li><b>CesRowSizeMode : </b></li>
-<li><b>CesTheme : </b></li>
-<li><b>CesDataSource : </b></li>
-<li><b>CesEnableFilteringRow
-<li><b>CesHeaderHeight : </b></li>
-<li><b>CesHeaderTextAlignment
-<li><b>CesTitleTextAlignment : </b></li>
-<li><b>CesTitleVisible : </b></li>
-<li><b>CesTitle : </b></li>
-<li><b>CesTitleColor
-<li><b>CesEnableOptions : </b></li>
+<li><b>CesHeaders : </b>Return a list of all headers in grid. Header is type of CesColumnHeader.</li>
+<li><b>CesRowSizeMode : </b>Can be one of CesGridViewRowSizeModeEnum items</li>
+<li><b>CesTheme : </b>Set theme of control</li>
+<li><b>CesDataSource : </b>Data source to show in grid control.</li>
+<li><b>CesEnableFilteringRow : </b>Enable/Disable filtering row</li>
+<li><b>CesHeaderHeight : </b>Height of header can be set to any number by assigning int value to this property.</li>
+<li><b>CesHeaderTextAlignment : </b>Change header text alignment in column header</li>
+<li><b>CesTitleTextAlignment : </b>Change text alignment in title</li>
+<li><b>CesTitleVisible : </b>Set visibility of title</li>
+<li><b>CesTitle : </b>Set title for grid</li>
+<li><b>CesTitleColor : </b>Set color for title in grid</li>
+<li><b>CesEnableOptions : </b>Set visibility of option button in top-left corner</li>
 </ul>
 
 <ul dir="rtl">
@@ -33,13 +33,13 @@ This control has made with combination of other dot net controls to create a gri
 <li><b>CesRowSizeMode : </b></li>
 <li><b>CesTheme : </b></li>
 <li><b>CesDataSource : </b></li>
-<li><b>CesEnableFilteringRow
+<li><b>CesEnableFilteringRow : </b></li>
 <li><b>CesHeaderHeight : </b></li>
-<li><b>CesHeaderTextAlignment
+<li><b>CesHeaderTextAlignment : </b></li>
 <li><b>CesTitleTextAlignment : </b></li>
 <li><b>CesTitleVisible : </b></li>
 <li><b>CesTitle : </b></li>
-<li><b>CesTitleColor
+<li><b>CesTitleColor : </b></li>
 <li><b>CesEnableOptions : </b></li>
 </ul>
 

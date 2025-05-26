@@ -13,6 +13,34 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 26 May 2025</h1>
+
+New
+
+>CesGridView
+1. Add "CesTheme" property and remove "SetAppearance" & "DarkMode" 
+2. Add new filter type "Not Equal" & "Not Contain"
+
+>CesGridView2
+1. New grid view with filtering row feature
+
+>CesRowNumberColumn
+1. Add input paramter in constructor to define header text
+
+>CesButton
+1. Add white color to template
+
+Fix
+
+>GridView
+1. Remove "SetAppearance" property
+2. Remove "DarkMode" property and add "CesTheme"
+
+>CesBaseControl
+1. Icon position in title area
+
+***
+
 <h1>Update : 10 May 2025</h1>
 
 Fix

@@ -1,4 +1,136 @@
-در حال تهیه
+<h1 dir="rtl">Description / توضیح</h1>
 
+<p>
+This control has made with combination of other dot net controls to create a grid view with filtering row.
+</p>
 
-![CesGridViewPro](https://github.com/user-attachments/assets/2da43342-328a-421b-b8a9-240ab4c9c0dd)
+<p dir="rtl">
+این کنترل از ترکیب سایر کنترل‌های دات نت ایجاد شده و دارای یک ردیف جهت فیلترینگ گرید می باشد
+</p>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/2da43342-328a-421b-b8a9-240ab4c9c0dd"/>
+</div>
+
+<h1 dir="rtl">Properties / ویژگی ها</h1>
+<ul>
+<li><b>CesColumns : </b></li>
+<li><b>CesRowSizeMode : </b></li>
+<li><b>CesTheme : </b></li>
+<li><b>CesDataSource : </b></li>
+<li><b>CesEnableFilteringRow
+<li><b>CesHeaderHeight : </b></li>
+<li><b>CesHeaderTextAlignment
+<li><b>CesTitleTextAlignment : </b></li>
+<li><b>CesTitleVisible : </b></li>
+<li><b>CesTitle : </b></li>
+<li><b>CesTitleColor
+<li><b>CesEnableOptions : </b></li>
+</ul>
+
+<ul dir="rtl">
+<li><b>CesColumns : </b></li>
+<li><b>CesRowSizeMode : </b></li>
+<li><b>CesTheme : </b></li>
+<li><b>CesDataSource : </b></li>
+<li><b>CesEnableFilteringRow
+<li><b>CesHeaderHeight : </b></li>
+<li><b>CesHeaderTextAlignment
+<li><b>CesTitleTextAlignment : </b></li>
+<li><b>CesTitleVisible : </b></li>
+<li><b>CesTitle : </b></li>
+<li><b>CesTitleColor
+<li><b>CesEnableOptions : </b></li>
+</ul>
+
+<h1>Standard Grid Properties / ویژگی‌های استاندارد گرید</h1>
+<ul>
+<li><b>RowCount : </b></li>
+<li><b>Rows : </b></li>
+<li><b>SelectedRows : </b></li>
+<li><b>SelectedColumns : </b></li>
+<li><b>SelectedCells : </b></li>
+<li><b>CurrentRow : </b></li>
+<li><b>CurrentCellAddress
+<li><b>CurrentCell : </b></li>
+<li><b>ColumnCount : </b></li>
+<li><b>RowHeadersVisible : </b></li>
+<li><b>RowHeadersDefaultCellStyle : </b></li>
+<li><b>RowHeadersBorderStyle : </b></li>
+<li><b>ReadOnly : </b></li>
+<li><b>MultiSelect : </b></li>
+<li><b>RowHeadersWidth : </b></li>
+<li><b>GridColor : </b></li>
+<li><b>RowsDefaultCellStyle : </b></li>
+<li><b>ShowRowErrors : </b></li>
+<li><b>ShowCellToolTips : </b></li>
+<li><b>ShowCellErrors : </b></li>
+<li><b>SelectionMode : </b></li>
+<li><b>ScrollBars : </b></li>
+<li><b>RowTemplate : </b></li>
+<li><b>ShowEditingIcon : </b></li>
+<li><b>AutoSizeRowsMode : </b></li>
+<li><b>AutoSizeColumnsMode : </b></li>
+<li><b>AlternatingRowsDefaultCellStyle : </b></li>
+<li><b>AllowUserToResizeRows : </b></li>
+<li><b>AllowUserToResizeColumns : </b></li>
+<li><b>AllowUserToOrderColumns
+<li><b>AllowUserToDeleteRows : </b></li>
+<li><b>AllowUserToAddRows : </b></li>
+<li><b>DefaultCellStyle : </b></li>
+<li><b>Columns : </b></li>
+<li><b>CellBorderStyle : </b></li>
+</ul>
+
+<h1>CesGridViewRowSizeModeEnum</h1>
+
+```csharp
+    public enum CesGridViewRowSizeModeEnum : int
+    {
+        Compact = 20,
+        Normal = 30,
+        Comfortable = 38,
+    }
+```
+<h1 dir="rtl">Events / رویدادها</h1>
+
+<ul>
+<li><b>OptionsButtonClick : </b></li>
+</ul>
+
+<ul dir="rtl">
+<li><b>OptionsButtonClick : </b></li>
+</ul>
+
+<h1 dir="rtl">Grid Standard Events / رویدادهای استاندارد گرید</h1>
+
+```csharp
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellClick;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellContentClick;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellContentDoubleClick;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellDoubleClick;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellEnter;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellLeave;
+public event EventHandler<DataGridViewCellMouseEventArgs> GridViewCellMouseClick;
+public event EventHandler<DataGridViewCellMouseEventArgs> GridViewCellMouseDoubleClick;
+public event EventHandler<DataGridViewCellMouseEventArgs> GridViewCellMouseDown;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellMouseEnter;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellMouseLeave;
+public event EventHandler<DataGridViewCellMouseEventArgs> GridViewCellMouseUp;
+public event EventHandler<DataGridViewCellPaintingEventArgs> GridViewCellPainting;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellValidated;
+public event EventHandler<DataGridViewCellValidatingEventArgs> GridViewCellValidating;
+public event EventHandler<DataGridViewCellEventArgs> GridViewCellValueChanged;
+public event EventHandler<DataGridViewColumnEventArgs> GridViewColumnAdded;
+public event EventHandler<DataGridViewColumnEventArgs> GridViewColumnRemoved;
+public event EventHandler<KeyEventArgs> GridViewKeyDown;
+public event EventHandler<KeyPressEventArgs> GridViewKeyPress;
+public event EventHandler<KeyEventArgs> GridViewKeyUp;
+public event EventHandler<PaintEventArgs> GridViewPaint;
+public event EventHandler<EventArgs> GridViewSelectionChanged;
+public event EventHandler<DataGridViewRowEventArgs> GridViewUserAddedRow;
+public event EventHandler<DataGridViewRowEventArgs> GridViewUserDeletedRow;
+public event EventHandler<DataGridViewRowCancelEventArgs> GridViewUserDeletingRow;
+public event EventHandler<EventArgs> GridViewValidated;
+public event EventHandler<CancelEventArgs> GridViewValidating;
+```

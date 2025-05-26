@@ -29,18 +29,18 @@ This control has made with combination of other dot net controls to create a gri
 </ul>
 
 <ul dir="rtl">
-<li><b>CesColumns : </b></li>
-<li><b>CesRowSizeMode : </b></li>
-<li><b>CesTheme : </b></li>
-<li><b>CesDataSource : </b></li>
-<li><b>CesEnableFilteringRow : </b></li>
-<li><b>CesHeaderHeight : </b></li>
-<li><b>CesHeaderTextAlignment : </b></li>
-<li><b>CesTitleTextAlignment : </b></li>
-<li><b>CesTitleVisible : </b></li>
-<li><b>CesTitle : </b></li>
-<li><b>CesTitleColor : </b></li>
-<li><b>CesEnableOptions : </b></li>
+<li><b>CesHeaders : </b>لیتسی از عنوان ستون‌ها را بر می‌گرداند که از نوع CesColumnHeader می‌باشد</li>
+<li><b>CesRowSizeMode : </b>آین آیتم می‌توان یکی از اعضای لیست شمارشی CesGridViewRowSizeModeEnum باشد</li>
+<li><b>CesTheme : </b>تنظیم تم کنترل</li>
+<li><b>CesDataSource : </b>تخصیص منبع اطلاعات جهت نمایش اطلاعات در گرید</li>
+<li><b>CesEnableFilteringRow : </b>فعال/غیرفعال کردن ردیف فیلترینگ</li>
+<li><b>CesHeaderHeight : </b>تعیین ارتفاع عنوان ستون‌ها</li>
+<li><b>CesHeaderTextAlignment : </b>تعیین موقعیت متن عناون ستون</li>
+<li><b>CesTitleTextAlignment : </b>تعیین موقعیت عنوان گرید</li>
+<li><b>CesTitleVisible : </b>نمایش/عدم نمایش عنوان گرید</li>
+<li><b>CesTitle : </b>تعیین متن عنوان گرید</li>
+<li><b>CesTitleColor : </b>تعیین رنگ عنوان گرید</li>
+<li><b>CesEnableOptions : </b>فعال/غیرفعال کردن دکمه Option که در موقعیت چپ-بالا قرار دارد</li>
 </ul>
 
 <h1>Standard Grid Properties / ویژگی‌های استاندارد گرید</h1>

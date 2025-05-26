@@ -45,41 +45,41 @@ This control has made with combination of other dot net controls to create a gri
 
 <h1>Standard Grid Properties / ویژگی‌های استاندارد گرید</h1>
 <ul>
-<li><b>RowCount : </b></li>
-<li><b>Rows : </b></li>
-<li><b>SelectedRows : </b></li>
-<li><b>SelectedColumns : </b></li>
-<li><b>SelectedCells : </b></li>
-<li><b>CurrentRow : </b></li>
+<li><b>RowCount</b></li>
+<li><b>Rows</b></li>
+<li><b>SelectedRows</b></li>
+<li><b>SelectedColumns</b></li>
+<li><b>SelectedCells</b></li>
+<li><b>CurrentRow</b></li>
 <li><b>CurrentCellAddress
-<li><b>CurrentCell : </b></li>
-<li><b>ColumnCount : </b></li>
-<li><b>RowHeadersVisible : </b></li>
-<li><b>RowHeadersDefaultCellStyle : </b></li>
-<li><b>RowHeadersBorderStyle : </b></li>
-<li><b>ReadOnly : </b></li>
-<li><b>MultiSelect : </b></li>
-<li><b>RowHeadersWidth : </b></li>
-<li><b>GridColor : </b></li>
-<li><b>RowsDefaultCellStyle : </b></li>
-<li><b>ShowRowErrors : </b></li>
-<li><b>ShowCellToolTips : </b></li>
-<li><b>ShowCellErrors : </b></li>
-<li><b>SelectionMode : </b></li>
-<li><b>ScrollBars : </b></li>
-<li><b>RowTemplate : </b></li>
-<li><b>ShowEditingIcon : </b></li>
-<li><b>AutoSizeRowsMode : </b></li>
-<li><b>AutoSizeColumnsMode : </b></li>
-<li><b>AlternatingRowsDefaultCellStyle : </b></li>
-<li><b>AllowUserToResizeRows : </b></li>
-<li><b>AllowUserToResizeColumns : </b></li>
+<li><b>CurrentCell</b></li>
+<li><b>ColumnCount</b></li>
+<li><b>RowHeadersVisible</b></li>
+<li><b>RowHeadersDefaultCellStyle</b></li>
+<li><b>RowHeadersBorderStyle</b></li>
+<li><b>ReadOnly</b></li>
+<li><b>MultiSelect</b></li>
+<li><b>RowHeadersWidth</b></li>
+<li><b>GridColor</b></li>
+<li><b>RowsDefaultCellStyle</b></li>
+<li><b>ShowRowErrors</b></li>
+<li><b>ShowCellToolTips</b></li>
+<li><b>ShowCellErrors</b></li>
+<li><b>SelectionMode</b></li>
+<li><b>ScrollBars</b></li>
+<li><b>RowTemplate</b></li>
+<li><b>ShowEditingIcon</b></li>
+<li><b>AutoSizeRowsMode</b></li>
+<li><b>AutoSizeColumnsMode</b></li>
+<li><b>AlternatingRowsDefaultCellStyle</b></li>
+<li><b>AllowUserToResizeRows</b></li>
+<li><b>AllowUserToResizeColumns</b></li>
 <li><b>AllowUserToOrderColumns
-<li><b>AllowUserToDeleteRows : </b></li>
-<li><b>AllowUserToAddRows : </b></li>
-<li><b>DefaultCellStyle : </b></li>
-<li><b>Columns : </b></li>
-<li><b>CellBorderStyle : </b></li>
+<li><b>AllowUserToDeleteRows</b></li>
+<li><b>AllowUserToAddRows</b></li>
+<li><b>DefaultCellStyle</b></li>
+<li><b>Columns</b></li>
+<li><b>CellBorderStyle</b></li>
 </ul>
 
 <h1>CesGridViewRowSizeModeEnum</h1>
@@ -95,11 +95,11 @@ This control has made with combination of other dot net controls to create a gri
 <h1 dir="rtl">Events / رویدادها</h1>
 
 <ul>
-<li><b>OptionsButtonClick : </b></li>
+<li><b>OptionsButtonClick : </b>For option button can assign code to execute special actions</li>
 </ul>
 
 <ul dir="rtl">
-<li><b>OptionsButtonClick : </b></li>
+<li><b>OptionsButtonClick : </b>جهت اجرای دستورات ویژه، می‌توان برای رویداد کلیک دکمه Option کد نویسی کرد</li>
 </ul>
 
 <h1 dir="rtl">Grid Standard Events / رویدادهای استاندارد گرید</h1>

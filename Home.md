@@ -13,6 +13,20 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update : 30 May 2025</h1>
+
+New
+
+1. Add CesTheme to CesForm
+2. Add CesTheme to CesComboBox
+3. Add CesTheme to CesTextBox
+4. Add CesTheme to CesNumberInput
+5. Add CesTheme to CesGridView
+6. Add CesTheme to CesGridViewPro
+7. Add CesTheme to CesListBox
+
+***
+
 <h1>Update : 26 May 2025</h1>
 
 New

@@ -43,7 +43,7 @@ This control has made with combination of other dot net controls to create a gri
 <li><b>CesEnableOptions : </b>فعال/غیرفعال کردن دکمه Option که در موقعیت چپ-بالا قرار دارد</li>
 </ul>
 
-<h1>Standard Grid Properties / ویژگی‌های استاندارد گرید</h1>
+<h1 dir="rtl">Standard Grid Properties / ویژگی‌های استاندارد گرید</h1>
 <ul>
 <li><b>RowCount</b></li>
 <li><b>Rows</b></li>

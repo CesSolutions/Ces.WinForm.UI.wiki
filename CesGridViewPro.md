@@ -1,7 +1,7 @@
 <h1 dir="rtl">Description / توضیح</h1>
 
 <p>
-This control has made with combination of other dot net controls to create a grid view with filtering row.
+This control has been made with combination of other dot net controls to create a grid view with filtering row.
 </p>
 
 <p dir="rtl">

@@ -12,6 +12,21 @@ This project has been designed to create "Windows Form Application" UI component
 </div>
 
 ***
+<h1>Update : 9 June 2025</h1>
+
+New
+
+>CesGridView & CesGridViewPro
+1. Add "Clear" method to allow user clear grid data but keep headers
+
+
+Fix
+
+>GridView
+1. After loading data, "SelectionChanged" event dose not raise
+2. After loading data, "CurrentCell" & "CurrentRorw" is null
+
+***
 
 <h1>Update : 30 May 2025</h1>
 

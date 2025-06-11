@@ -10,6 +10,14 @@ This project has been designed to create "Windows Form Application" UI component
 </P>
 
 </div>
+***
+
+<h1>Update : 11 June 2025</h1>
+
+Fix
+
+> CesGridView
+1. Small Bug Fixed
 
 ***
 <h1>Update : 9 June 2025</h1>

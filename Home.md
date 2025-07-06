@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.18.7): 7 July 2025</h1>
+
+Fix
+
+> CesForm
+1. Maximize button restore previous size if trigger second time
+2. Resize form width and height by dragging right and bottom border
+
+***
+
 <h1>Update (v1.18.6): 11 June 2025</h1>
 
 Fix

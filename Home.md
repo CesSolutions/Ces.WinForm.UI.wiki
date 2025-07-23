@@ -13,6 +13,13 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.18.11): 23 July 2025</h1>
+
+> New 
+1. Add **PopupLocation** extension method as **public** to be accessible to user to use popup locator
+
+***
+
 <h1>Update (v1.18.10): 20 July 2025</h1>
 
 > Fix Bugs

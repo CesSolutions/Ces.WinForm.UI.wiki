@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.18.12): 24 July 2025</h1>
+
+> Fix Bugs
+1. CesComboBox: Manage CesSeelctionChangedEvent to raise once
+2. CesComboBox: Remove unneeded property and method.
+
+> New
+1. CesComboBox: Add CesStopCesSeelctionChangedEvent property to control event when developer needs
+
+***
+
 <h1>Update (v1.18.11): 23 July 2025</h1>
 
 > New 

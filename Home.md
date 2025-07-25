@@ -13,6 +13,13 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.18.13): 25 July 2025</h1>
+
+> Fix Bugs
+1. CesGridView
+
+***
+
 <h1>Update (v1.18.12): 24 July 2025</h1>
 
 > Fix Bugs

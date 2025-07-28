@@ -13,6 +13,21 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.19.0): 28 July 2025</h1>
+
+Fix
+
+>CesGridView & CesGridViewPro
+1. Fix filtering function for null value
+
+>CesCheckBox
+1. Null state works now
+
+>CesListBox
+1. Item height modified (More correct alignment inside container)
+
+***
+
 <h1>Update (v1.18.13): 25 July 2025</h1>
 
 > Fix Bugs

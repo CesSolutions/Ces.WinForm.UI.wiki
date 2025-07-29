@@ -13,6 +13,32 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.20.0): 29 July 2025</h1>
+
+Fix
+
+>Events
+1. If after update to current version and faced to event handler error, input paramter in second parameter must change from "object?" to "Event" type. CesListBox & CesComboBox have "CesSelectionChangeEvent".
+
+>CesGridView & CesGridViewPro
+1. Better and more accurate filtering box locationing
+2. Some bugs fixed
+
+>CesListBox
+1. Refactoring codes and better data manipulation
+2. Set scroll based existing data and prevent to show blank space at the bottom of list except items is less thant height.
+3. Some bugs fixed
+
+>Some bugs fixed
+
+New
+
+>CesComboBox
+1. Add CesShowImage property
+2. Add CesImageMember to set property name for show image next to each item
+
+***
+
 <h1>Update (v1.19.0): 28 July 2025</h1>
 
 Fix

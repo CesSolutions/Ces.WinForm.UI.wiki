@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.20.2): 31 July 2025</h1>
+
+Fix
+
+>CesGridViewPro
+1. Header visibility fixed
+
+
+***
+
 <h1>Update (v1.20.1): 29 July 2025</h1>
 
 Fix

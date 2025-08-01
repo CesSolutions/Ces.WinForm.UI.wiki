@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.21.4): 2 Aug 2025</h1>
+
+Fix
+
+>CesNavigationBar
+1. Concurrency issue solved when row selection occured
+
+***
+
 <h1>Update (v1.21.1): 1 Aug 2025</h1>
 
 Fix

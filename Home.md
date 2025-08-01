@@ -13,6 +13,31 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.21.0): 1 Aug 2025</h1>
+
+New 
+
+>CesGridViewPro
+1. Add "RowEntry" event
+
+Fix
+
+>CesTimePicker
+1. Fix Bugs. Show time format and show pointer in 24 format time
+2. Appearance modified
+
+>CesDatePicker2
+1. Appearance modified
+
+>CesForm
+1. Now entering value in text property will show in form title. CesTitle is obsolete.
+
+>CesNavigationBar
+1. Work with DataGridView, CesGridView, CesGridViewPro
+2. Move rows when user click on navigation buttons
+
+***
+
 <h1>Update (v1.20.2): 31 July 2025</h1>
 
 Fix

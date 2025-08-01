@@ -15,6 +15,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 <h1>Update (v1.21.0): 1 Aug 2025</h1>
 
+Fix
+
+>CesNavigationBar
+1. After navigating in grid, current index practically be selected and "**CurrentRow**" and "**CurrentCell**" has value. previously navigated row justgot highlighted.
+
+***
+
+<h1>Update (v1.21.0): 1 Aug 2025</h1>
+
 New 
 
 >CesGridViewPro

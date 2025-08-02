@@ -13,6 +13,22 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.22.0): 2 Aug 2025</h1>
+
+New 
+
+>CesGridView & CesGridViewPro
+1. Add "CesStopCerrentCellChangedEventInCurrentRow" to prevent redundant event raise if required.
+2. Stop redundant "CurrentCellChanged" while assigning datasource to control
+
+Fix
+
+>CesNavigationBar
+1. Fix bug when move "Next" & "Previous"
+2. Remove "Filter" & "Sort"
+
+***
+
 <h1>Update (v1.21.4): 2 Aug 2025</h1>
 
 Fix

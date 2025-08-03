@@ -13,6 +13,24 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.23.0): 3 Aug 2025</h1>
+
+New 
+
+>CesCalendar2
+1. Add "CesStartDateChanged", "CesEndDateChanged", "CesSelectionChanged" event.
+
+>CesGridViewPro
+1. Add "GridViewCerrentCellChanged" event.
+2. More accurate column width resizing.
+
+Fix
+
+>CesGridView 
+1. After data source assignment, "CurrentCellChanged" raise.
+
+***
+
 <h1>Update (v1.22.0): 2 Aug 2025</h1>
 
 New 

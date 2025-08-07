@@ -13,6 +13,30 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.24.0): 7 Aug 2025</h1>
+
+New 
+
+>CesGridViewPro
+1. Add "TitleColor" & "TitleFont" properties.
+2. Add "SetColumnColor" method.
+
+>CesLoadScreen
+1. Add more parameter to "Create" method to cover parent form.
+
+Fix
+
+>CesGridViewPro
+1. Resizing column based on header minimum size
+2. Title by deafult is not visible
+3. Prevent redundant SelectionChanged event
+4. Modify loading screen to conver parent container
+
+>CesLoadScreen
+1. Fix bugs. screen never show for controls which is invisible by property or beout of screen or behind of another object.
+
+***
+
 <h1>Update (v1.23.0): 3 Aug 2025</h1>
 
 New 

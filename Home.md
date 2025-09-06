@@ -13,6 +13,25 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.25.0): 6 Sep 2025</h1>
+
+New
+
+>CesTimePicker
+1. Add "CesTodayOnStartup" property to show current time when form is shown.
+
+Fix
+
+>CesProgressBar (Circular & Linear)
+1. Rename CesTotalValue to CesMaxValue
+2. Rename CesCurrentValue to CesValue
+3. Refactoring codes
+
+>CesTimePicker
+1. Fix error when user click on ok button without selecting hour or minute.
+
+***
+
 <h1>Update (v1.24.0): 7 Aug 2025</h1>
 
 New 

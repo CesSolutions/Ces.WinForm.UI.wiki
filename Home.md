@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.26.0): 15 Sep 2025</h1>
+
+New
+
+>CesGridView & CesGridViewPro
+1. DataTable & List<T> can be assign to CesDataSource
+2. Add "RemoveRow" method to remove current row from control (visually) and from DataSource
+
+***
+
 <h1>Update (v1.25.0): 6 Sep 2025</h1>
 
 New

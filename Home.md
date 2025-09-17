@@ -19,10 +19,7 @@ Fix
 
 >CesGridView & CesGridViewPro
 1. Refactor filtering feature.
-
->CesGridView & CesGridViewPro
-Remove
-1. Remove "CesClearColumnWhenCleanDataSource" property.
+2. "CesClearColumnWhenCleanDataSource" property removed.
 
 ***
 

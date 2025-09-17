@@ -13,6 +13,18 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.27.0): 17 Sep 2025</h1>
+
+Fix
+
+>CesGridView & CesGridViewPro
+1. Refactor filtering feature.
+
+Remove
+1. Remove "CesClearColumnWhenCleanDataSource" property.
+
+***
+
 <h1>Update (v1.26.0): 15 Sep 2025</h1>
 
 New

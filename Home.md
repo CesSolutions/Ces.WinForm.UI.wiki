@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.27.1): 26 Sep 2025</h1>
+
+Fix
+
+>CesGridView & CesGridViewPro
+1. Filtering date column
+
+***
+
 <h1>Update (v1.27.0): 17 Sep 2025</h1>
 
 Fix

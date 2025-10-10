@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.27.2): 10 Oct 2025</h1>
+
+New
+
+>CesNavigationBar
+1. Remove Fullscreen form from control feature
+2. Add CesFullscreenButtonClicked event
+
+***
+
 <h1>Update (v1.27.1): 26 Sep 2025</h1>
 
 Fix

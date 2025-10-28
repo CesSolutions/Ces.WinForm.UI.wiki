@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.28.0): 28 Oct 2025</h1>
+
+New
+
+>CesComboBox
+2. Add **GoTo** method to find item in **CesDataSource** by defining property name if item is a class type
+
+***
+
 <h1>Update (v1.27.2): 10 Oct 2025</h1>
 
 New

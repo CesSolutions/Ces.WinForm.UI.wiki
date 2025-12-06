@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.28.1): 6 Dec 2025</h1>
+
+Fix
+
+>CesGridViewPro
+2. Column width and positioning when control width changes.
+
+***
+
 <h1>Update (v1.28.0): 28 Oct 2025</h1>
 
 New

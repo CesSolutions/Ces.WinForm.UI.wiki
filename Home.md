@@ -18,7 +18,7 @@ This project has been designed to create "Windows Form Application" UI component
 Fix
 
 >CesGridViewPro
-2. Column width and positioning when control width changes.
+2. Column width and positioning fixed when control width changes.
 
 ***
 

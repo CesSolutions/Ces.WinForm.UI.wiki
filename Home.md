@@ -15,11 +15,6 @@ This project has been designed to create "Windows Form Application" UI component
 
 <h1>Update (v1.29.0): 13 Dec 2025</h1>
 
-New
-
->CesGridViewPro
-1. Add "CesFilterValue" property to add value to "CesHeaderColumn" programatically.
-
 Fix
 
 >CesGridViewPro

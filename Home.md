@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.29.1): 15 Dec 2025</h1>
+
+Fix
+
+>CesGridViewPro
+1. Control minimum column width while resizing by mouse.
+
+***
+
 <h1>Update (v1.29.0): 13 Dec 2025</h1>
 
 Fix

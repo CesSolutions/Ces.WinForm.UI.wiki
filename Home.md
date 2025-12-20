@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.29.2): 20 Dec 2025</h1>
+
+Fix
+
+>CesGridViewPro
+1. Restrict unncessary events when initializing control
+2. Set initial value for CesTitleFont for CesColumnHeader class
+3. Visibility of CesColumnHeader fixed when column visibility changes
+
+***
+
 <h1>Update (v1.29.1): 15 Dec 2025</h1>
 
 Fix

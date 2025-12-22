@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.29.3): 22 Dec 2025</h1>
+
+Fix
+
+>CesGridViewPro
+1. Use "SuspendLayout" & "ResumeLayout" to make performance better
+
+***
+
 <h1>Update (v1.29.2): 20 Dec 2025</h1>
 
 Fix

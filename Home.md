@@ -13,6 +13,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.29.4): 26 Dec 2025</h1>
+
+New
+
+>CesGridViewPro
+1. "CesLimitToColumnMinSize" added to manage column size based on user settings to limit width to minimum size.
+2. "CesRestoreColumnWidth" added to save column width that changes by user then restore after reloading data.
+
+***
+
 <h1>Update (v1.29.3): 22 Dec 2025</h1>
 
 Fix

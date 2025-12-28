@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.29.5): 28 Dec 2025</h1>
+
+Fix
+
+>CesGridViewPro
+1. Set initial column width after loading date by using "Cell Value Width" with regard to observe minimum size (75) if "CesLimitToColumnMinSize" set to false.
+
+***
+
 <h1>Update (v1.29.4): 26 Dec 2025</h1>
 
 New

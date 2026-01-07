@@ -13,6 +13,33 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.30.0): 7 Jan 2026</h1>
+
+New
+
+>CesGridViewPro
+1. "GridViewFilterAndSortCompleted" event added.
+2. "RightToLeft" property change layout direction.
+
+>CesComboBox
+1. "CesRightToLeft" property added.
+2. "CesTextAlignment" propery added.
+
+Fix
+
+>CesControlBase
+1. Change border default color to "ActiveCaption".
+
+>CesTextBox
+1. "GetValue" retuen 0 if "CesText" is empty (CesInputType = Number).
+
+>CesGridViewPro
+1. Change deafult border style to "None".
+2. Resize header & column width only by dragging grid column vertical line.
+3. Resize row header only by dragging grid row header vertical line.
+
+***
+
 <h1>Update (v1.29.5): 28 Dec 2025</h1>
 
 Fix

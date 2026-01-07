@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.30.1): 7 Jan 2026</h1>
+
+Fix
+
+>CesGridViewPro
+1. Bug fixed to control column arrangement when user filter rows.
+
+***
+
 <h1>Update (v1.30.0): 7 Jan 2026</h1>
 
 New

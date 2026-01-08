@@ -13,6 +13,15 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.30.2): 8 Jan 2026</h1>
+
+Fix
+
+>CesGridViewPro
+1. Faster loading data by restricting unnecessary header generator methods.
+
+***
+
 <h1>Update (v1.30.1): 7 Jan 2026</h1>
 
 Fix

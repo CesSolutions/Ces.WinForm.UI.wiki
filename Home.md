@@ -13,6 +13,40 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.31.0): 20 Feb 2026</h1>
+
+New
+
+>CesGridViewPro
+1. "CesFreezColumn" property added.
+
+Fix
+
+>CesGridView
+1. Keep "CellBorderStyle" when "RightToLeft" property set to yes.
+2. Some small bugs fixed.
+
+>CesGridViewPro
+1. Enable/Disable visibility of filtering row.
+2. Small changes to lessen unnecessary function for column resizing when loading data.
+
+>CesTextBox
+1. Change return type to decimal for number type input.
+2. Fix password char setter.
+
+>CesListBox
+1. "RightToLeft" property implemented.
+2. Focus cursor on search box.
+3. Suspend layout when scrolling.
+
+>CesComboBox
+1. "RightToLeft" property implemented.
+2. Control drop down action when control get focused.
+3. Focus cursor on search box after dropdown.
+4. Suspend layout when scrolling.
+
+***
+
 <h1>Update (v1.30.2): 8 Jan 2026</h1>
 
 Fix

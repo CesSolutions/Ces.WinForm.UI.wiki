@@ -13,6 +13,37 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.31.10): 27 May 2026</h1>
+
+New
+
+>CesDatePicker2
+1. Add "CesMaxSelectionCount" to set max dates that can be selected by user.
+
+>CesForm
+1. Add new "FixedSize" to "CesFormType" enum. Disable resizeing dialog form.
+
+Fix
+
+>CesDatePicker2
+1. Initial control with current date if "CesAlwayToday" set to true.
+2. Some small bug fixed.
+
+>CesGrisView
+1. Remove "AcceptButton" from filtering popup form.
+
+>CesGrisViewPro
+1. Stop execting extra "SelectionChanged" event when fitering data.
+
+>CesListBox
+1. Mouse event modified when use move mouse in blank area when list box item not filled all area.
+2. Remove deselected item from "CesSelectedItems" when "CesMultiSelect" is enabled.
+
+>CesForm
+1. Some small changes.
+
+***
+
 <h1>Update (v1.31.0): 20 Feb 2026</h1>
 
 New

@@ -13,6 +13,22 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.32.0): 13 Jul 2026</h1>
+
+New
+
+>CesGrisViewPro
+1. "GridViewCellBeginEdit", "GridViewCellFormatting", "GridViewColumnAdded", "GridViewColumnRemoved" events added.
+2. "CesReadOnly", "CesMultiSelect" properties Added.
+3. "CesThreeStateCheckBox" set "DataGridViewCheckBoxColumn" state in grid view
+
+Fix
+
+>CesGrisViewPro
+1. Change "Bool?" proeprty in datasource to "Bool" to show check box column in grid otherwise it shows a text column.
+
+***
+
 <h1>Update (v1.31.10): 27 May 2026</h1>
 
 New

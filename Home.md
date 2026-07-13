@@ -13,7 +13,7 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
-<h1>Update (v1.32.0): 13 Jul 2026</h1>
+<h1>Update (v1.32.1): 13 Jul 2026</h1>
 
 New
 

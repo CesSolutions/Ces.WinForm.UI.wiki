@@ -11,6 +11,16 @@ This project has been designed to create "Windows Form Application" UI component
 
 </div>
 
+
+***
+
+<h1>Update (v1.33.0): 28 Oct 2026</h1>
+
+New
+
+>CesCombobox
+1. "CesMultiColumnMode": Allow to show datasource as multicolum combobox and search value based on "CesDisplaymember" property.
+
 ***
 
 <h1>Update (v1.32.1): 13 Jul 2026</h1>

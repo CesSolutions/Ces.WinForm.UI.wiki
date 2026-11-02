@@ -11,6 +11,14 @@ This project has been designed to create "Windows Form Application" UI component
 
 </div>
 
+***
+
+<h1>Update (v1.33.1): 2 Nov 2026</h1>
+
+Fix
+
+>CesCombobox
+1. Some modification
 
 ***
 

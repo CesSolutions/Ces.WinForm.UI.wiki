@@ -13,6 +13,17 @@ This project has been designed to create "Windows Form Application" UI component
 
 ***
 
+<h1>Update (v1.33.2): 4 Nov 2026</h1>
+
+New
+
+>CesCombobox
+1. Now user can enter string value in control then press enter to find item in datasource. By this action, control execure "CesGotoDisplayMember" to find exact item in "CesDisplayMember" property then set "CesSelectedItem" by founded item otherwise null.
+2. "CesLock": Disable dropdown menu and user cannot enter value manually to find item
+
+
+***
+
 <h1>Update (v1.33.1): 2 Nov 2026</h1>
 
 Fix
